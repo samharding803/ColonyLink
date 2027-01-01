@@ -3,7 +3,7 @@
   <name>Colony Link</name>
   <author>Sam</author>
   <packageId>sam.colonylink</packageId>
-  <modVersion>1.10.0</modVersion>
+  <modVersion>1.10.2</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
