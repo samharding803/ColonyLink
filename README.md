@@ -15,13 +15,13 @@ It is a home-made mod that has had little testing. Try it on a throwaway colony 
 
 ## Install (Windows)
 
-1. Download the zip from [Releases](https://github.com/samharding803/ColonyLink/releases) and close RimWorld.
+1. Download [ColonyLink-1.10.0.zip](https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.0.zip) and close RimWorld. Its newest parts have only been checked outside the game so far.
 2. Copy the `ColonyLink` folder from the zip into RimWorld's `Mods` folder. In Steam: right-click RimWorld > Manage > Browse local files.
 3. Subscribe to [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077). In the game, turn on Harmony first, then Colony Link, and restart.
 4. For the chat, install [Node.js](https://nodejs.org) and either Claude Code or Codex, and sign in with your own account.
 5. Press **Chat** in the bottom bar and write something.
 
-"Code > Download ZIP" on this page gives the source only, which does not run by itself.
+Use that zip and not "Code > Download ZIP" on this page, which is the source and does not run by itself.
 
 More is in [Tools/SETUP.txt](Tools/SETUP.txt).
 
