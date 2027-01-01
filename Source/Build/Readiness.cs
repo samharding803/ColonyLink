@@ -14,7 +14,7 @@ namespace ColonyLink
     // Can this be built now: research, skill, material and power, all in one answer.
     public static class Readiness
     {
-        [Command("ready", "can it be built now {what: building or floor, or list: [{what, count?, stuff?}] for a whole room such as walls, door and cooler}: research, construction skill and who has it, material against stock, power against what is spare", "Read")]
+        [Command("ready", "can it be built now {x?, z?: planned connection for the whole request, what: building or floor, or list: [{what, count?, stuff?}] for a whole room such as walls, door and cooler}: research, construction skill and who has it, material against stock, power against what is spare", "Read")]
         public static object Ready(Args a)
         {
             Map m = CurrentMap();
@@ -23,6 +23,8 @@ namespace ColonyLink
             var need = new Dictionary<ThingDef, int>();
             var rows = new List<object>();
             float watts = 0f;
+            if (Has(a, "x") != Has(a, "z"))
+                throw new ArgumentException("supply both x and z for the planned connection");
             int skill = 0;
             var research = new HashSet<ResearchProjectDef>();
             foreach (Args part in parts)
@@ -45,7 +47,7 @@ namespace ColonyLink
                     research.UnionWith(d.researchPrerequisites.Where(r => !r.IsFinished));
                 skill = Mathf.Max(skill, d.constructionSkillPrerequisite);
                 float w = (d as ThingDef)?.GetCompProperties<CompProperties_Power>()?.PowerConsumption ?? 0f;
-                watts += w * count;
+                watts += Mathf.Max(0f, w) * count; // A planned generator is not generating yet.
                 rows.Add(d.defName + (stuff == null ? "" : " of " + stuff.defName) + " x" + count + (w == 0f ? "" : ", " + (w > 0f ? "uses " + w : "makes up to " + -w) + "W each"));
             }
 
@@ -59,9 +61,39 @@ namespace ColonyLink
                 missing.Add("construction switched on for " + able[0].LabelShort);
             foreach (var c in need.Where(c => Kit.Stock(c.Key, m) < c.Value))
                 missing.Add(c.Value - Kit.Stock(c.Key, m) + " more " + c.Key.label);
-            PowerState power = PowerState.Of(m);
-            if (watts > 0f && watts > power.Spare)
-                missing.Add(Mathf.CeilToInt(watts - Mathf.Max(0f, power.Spare)) + "W more power");
+            string power = null;
+            if (watts > 0f)
+            {
+                bool site = Has(a, "x");
+                var nets = m.powerNetManager.AllNetsListForReading
+                    .Where(n => n.powerComps.Count > 0 || n.batteryComps.Count > 0).ToList();
+                PowerNet net = site
+                    ? PowerConnectionMaker.BestTransmitterForConnector(Kit.Cell(a, m), m, new List<PowerNet>())?.PowerNet
+                    : nets.Count == 1 ? nets[0] : null;
+                power = Mathf.CeilToInt(watts) + "W required";
+                if (net == null)
+                {
+                    missing.Add(site ? "no connection at the planned cell" : nets.Count == 0
+                        ? "a powered grid" : "multiple grids; supply x,z to check the intended connection");
+                    power += "; supply unverified";
+                }
+                else
+                {
+                    var on = net.powerComps.Where(c => c.PowerOn).ToList();
+                    float made = on.Sum(c => Mathf.Max(0f, c.PowerOutput));
+                    float used = on.Sum(c => Mathf.Max(0f, -c.PowerOutput));
+                    float variable = on.Where(c => c is CompPowerPlantWind || c is CompPowerPlantSolar)
+                        .Sum(c => Mathf.Max(0f, c.PowerOutput));
+                    float deficit = Planning.Shortfall(watts, made, used);
+                    if (deficit > 0f)
+                        missing.Add(Mathf.CeilToInt(deficit) + "W more generation on this grid now");
+                    power += (site ? "; target grid" : "; only grid, placement unverified")
+                        + ": " + Mathf.RoundToInt(made - used) + "W spare now, "
+                        + Mathf.RoundToInt(net.CurrentStoredEnergy()) + "Wd stored; "
+                        + Mathf.RoundToInt(made - variable - used - watts)
+                        + "W margin after build without current wind/solar. Snapshot, not guaranteed.";
+                }
+            }
             return new Row
             {
                 ["ready"] = missing.Count == 0,
@@ -70,7 +102,7 @@ namespace ColonyLink
                 ["material"] = need.ToDictionary(c => c.Key.defName, c => (object)(c.Value + " (have " + Kit.Stock(c.Key, m) + ")")),
                 ["skillNeeded"] = skill,
                 ["builders"] = able.Take(4).Select(p => (object)(p.LabelShort + " " + p.skills.GetSkill(SkillDefOf.Construction).Level)).ToList(),
-                ["power"] = watts == 0f ? null : "uses " + Mathf.RoundToInt(watts) + "W; the colony has " + Mathf.RoundToInt(power.Spare) + "W spare now and " + Mathf.RoundToInt(power.Stored) + "Wd stored",
+                ["power"] = power,
                 ["note"] = "the place itself is not checked; build with preview:true does that"
             };
         }

@@ -16,7 +16,7 @@ function table(name) {
 }
 
 function sections() {
-  const all = {};
+  const all = { ...require('./mechanics').topics };
   for (const part of fs.readFileSync(path.join(folder, 'concepts.md'), 'utf8').split(/^## /m).slice(1)) {
     const title = /^\[?([^\]\n]+)/.exec(part)[1].trim();
     all[title] = '## ' + part.trim();

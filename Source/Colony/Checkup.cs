@@ -89,9 +89,9 @@ namespace ColonyLink
             PowerState power = PowerState.Of(m);
             int broken = m.listerBuildings.allBuildingsColonist.Count(b => b.TryGetComp<CompBreakdownable>()?.BrokenDown == true);
             if (power.Nets > 0)
-                Add("power", (power.Dark > 0 ? 40f : 0f) + (power.Spare < 0f ? 25f * (power.Stored > -power.Spare / 2f ? 0.4f : 1f) : 0f) + broken * 8f + (power.Batteries ? 0f : 10f),
-                    "makes " + Mathf.RoundToInt(power.Make) + "W, uses " + Mathf.RoundToInt(power.Use) + "W, " + Mathf.RoundToInt(power.Stored) + "Wd stored" + (power.Dark > 0 ? "; " + power.Dark + " machines get no power" : "") + (broken > 0 ? "; " + broken + " broken down" : ""),
-                    power.Spare < 0f ? "build another generator or switch things off" : null, broken > 0 ? "repair what broke (each takes a component)" : null, "keep turrets and freezers on batteries behind a switch");
+                Add("power", (power.Dark > 0 ? 40f : 0f) + power.WorstDeficitRisk + broken * 8f + (power.Batteries ? 0f : 10f),
+                    power.Nets + " grid(s), " + power.Deficits + " in deficit. Total generation " + Mathf.RoundToInt(power.Make) + "W, uses " + Mathf.RoundToInt(power.Use) + "W, " + Mathf.RoundToInt(power.Stored) + "Wd stored" + (power.Dark > 0 ? "; " + power.Dark + " machines get no power" : "") + (broken > 0 ? "; " + broken + " broken down" : ""),
+                    power.Deficits > 0 ? "check power per grid before adding generation or switching things off" : null, broken > 0 ? "repair what broke (each takes a component)" : null, "keep turrets and freezers on batteries behind a switch");
 
             // Gear
             var ragged = people.Where(p => p.apparel != null && p.apparel.WornApparel.Any(x => x.def.useHitPoints && x.HitPoints < x.MaxHitPoints * 0.5f)).ToList();

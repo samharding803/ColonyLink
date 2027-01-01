@@ -20,7 +20,7 @@ namespace ColonyLink
             return p.def.plant.harvestYieldAffectedByDifficulty ? full * Find.Storyteller.difficulty.cropYieldFactor : full;
         }
 
-        [Command("harvest-nearest", "find and order the nearest ripe plants in one step {find?: plant or product such as berries, healroot or wood (trees need find), count?: plants, default 20, want?: stop when this much product is ordered, x,z?: near here, default your people, radius?, preview?: true}; skips what is unseen, out of reach, in growing zones or ordered already, and says who will do it", "Act")]
+        [Command("harvest-nearest", "find and order the nearest ripe plants in one step {find?: plant or product such as berries, healroot or wood (trees need find), count?: plants, default 20, want?: stop when this much product is ordered, id?: center on this colonist (not a worker assignment), or x,z?: near here, default group center, radius?, preview?: true}; skips what is unseen, out of reach, in growing zones or ordered already, and says who will do it", "Act")]
         public static object Nearest(Args a)
         {
             Map m = CurrentMap();
@@ -33,7 +33,13 @@ namespace ColonyLink
                 throw new InvalidOperationException("nobody of yours on this map can harvest");
             var workers = people.Where(p => p.workSettings?.WorkIsActive(WorkTypeDefOf.PlantCutting) == true).ToList();
             var walkers = workers.Count > 0 ? workers : people;
-            IntVec3 near = Has(a, "x") ? Kit.Cell(a, m) : new IntVec3((int)people.Average(p => p.Position.x), 0, (int)people.Average(p => p.Position.z));
+            bool at = Has(a, "x") || Has(a, "z");
+            if (at && (Has(a, "id") || !Has(a, "x") || !Has(a, "z")))
+                throw new ArgumentException("use either id or both x and z");
+            Pawn center = Has(a, "id") ? Kit.Pawn(a) : null;
+            if (center != null && !people.Contains(center))
+                throw new ArgumentException("choose a mobile colonist on this map");
+            IntVec3 near = center != null ? center.Position : at ? Kit.Cell(a, m) : new IntVec3((int)people.Average(p => p.Position.x), 0, (int)people.Average(p => p.Position.z));
             var tools = new Designator[] { new Designator_PlantsHarvest(), new Designator_PlantsHarvestWood() };
 
             int already = 0, blocked = 0, outside = 0;
@@ -55,15 +61,22 @@ namespace ColonyLink
                 }
 
                 Designator tool = tools.FirstOrDefault(t => t.CanDesignateThing(p).Accepted);
-                if (tool == null || !walkers.Any(w => w.CanReach(p, Verse.AI.PathEndMode.Touch, Danger.Some)))
+                if (tool == null)
                 {
                     blocked++;
                     continue;
                 }
 
-                if (!walkers.Any(w => p.Position.InAllowedArea(w)))
+                var allowed = walkers.Where(w => p.Position.InAllowedArea(w)).ToList();
+                if (allowed.Count == 0)
                 {
                     outside++;
+                    continue;
+                }
+
+                if (!allowed.Any(w => w.CanReach(p, Verse.AI.PathEndMode.Touch, Danger.Some)))
+                {
+                    blocked++;
                     continue;
                 }
 
@@ -94,6 +107,7 @@ namespace ColonyLink
                 ["plants"] = chosen.GroupBy(p => p.def.label).ToDictionary(g => g.Key, g => (object)g.Count()),
                 ["expect"] = products.ToDictionary(p => p.Key, p => (object)Mathf.RoundToInt(p.Value)),
                 ["near"] = Kit.At(near),
+                ["nearPawn"] = center?.ThingID,
                 ["farthest"] = Mathf.RoundToInt(far),
                 ["alreadyOrdered"] = already > 0 ? already : (object)null,
                 ["outsideAllowedAreas"] = outside > 0 ? outside : (object)null,
