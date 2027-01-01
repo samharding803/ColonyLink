@@ -20,7 +20,7 @@ namespace ColonyLink
         static readonly HashSet<string> Shared = new HashSet<string>
         {
             "draft", "move", "attack", "stop", "equip", "wear", "drop",
-            "designate", "build", "build-area", "copy-area", "floor", "install",
+            "designate", "harvest-nearest", "build", "build-area", "copy-area", "floor", "install",
             "zone-create", "zone-edit", "zone-set", "area-edit", "plan-set",
             "bill-set", "bill-copy", "bill-move", "bill-remove", "storage-set", "storage-link",
             "work-set", "schedule-set", "assign-set", "pawn-set", "policy-set", "owner-set",
@@ -120,6 +120,11 @@ namespace ColonyLink
             if (Foreign(m))
                 throw new InvalidOperationException("this map belongs to another player (" + m.ParentFaction.Name + "); use map-switch to go to your own");
         }
+
+        /// <summary>In words, what orders can be given on this map in multiplayer.</summary>
+        internal static string Limits(Map m) => broken != null ? "only look: " + broken : Foreign(m)
+            ? "this is the map of another player (" + m.ParentFaction.Name + "): here only " + string.Join(", ", Anywhere) + " for the player's own people; use map-switch for their own map"
+            : "look, and give orders for the player's own faction, which go to all players. In multiplayer these do not work: " + string.Join(", ", Instead.Keys) + ", and the trade, caravan, design, stage, station and window commands";
 
         /// <summary>Sends an order to all players. Null: it concerns only this player and runs here.</summary>
         internal static Later Route(CommandAttribute info, string cmd, Args args)

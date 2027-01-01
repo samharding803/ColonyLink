@@ -15,7 +15,8 @@ namespace ColonyLink
         {
             None,
             Alerts,
-            Colony
+            Colony,
+            Usage
         }
 
         const float Line = 24f, Space = 4f;
@@ -32,6 +33,8 @@ namespace ColonyLink
                     return 38f + Line * (3 + KindRows);
                 case Panel.Colony:
                     return Coop.On ? 14f + Line * 4 : 34f + Line * (OrderRows + 4);
+                case Panel.Usage:
+                    return 14f + Line * Usage.Lines.Count;
                 default:
                     return 0f;
             }
@@ -43,6 +46,8 @@ namespace ColonyLink
             Verse.Text.Font = GameFont.Small;
             if (p == Panel.Alerts)
                 Alerts(r.ContractedBy(6f, 4f));
+            else if (p == Panel.Usage)
+                UsageLines(r.ContractedBy(6f, 4f));
             else
                 Colony(r.ContractedBy(6f, 4f));
         }
@@ -91,6 +96,15 @@ namespace ColonyLink
                 HelperBar.Press(Story.OpenBook);
             if (before != (s.speakUp, s.advice, s.story, s.alertsOff))
                 s.Write();
+        }
+
+        static void UsageLines(Rect r)
+        {
+            TooltipHandler.TipRegion(r, "What the chat uses of your Claude or ChatGPT plan. A model call is one step of an answer. Reread is text the assistant saw before, which counts for much less than new text.");
+            Verse.Text.Font = GameFont.Tiny;
+            for (int i = 0; i < Usage.Lines.Count; i++)
+                Widgets.Label(new Rect(r.x, r.y + i * Line, r.width, Line), Short(Usage.Lines[i], r.width));
+            Verse.Text.Font = GameFont.Small;
         }
 
         static void Colony(Rect r)

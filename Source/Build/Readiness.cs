@@ -1,0 +1,85 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using RimWorld;
+using UnityEngine;
+using Verse;
+using static ColonyLink.Arguments;
+
+namespace ColonyLink
+{
+    using Args = IDictionary<string, object>;
+    using Row = Dictionary<string, object>;
+
+    // Can this be built now: research, skill, material and power, all in one answer.
+    public static class Readiness
+    {
+        [Command("ready", "can it be built now {what: building or floor, or list: [{what, count?, stuff?}] for a whole room such as walls, door and cooler}: research, construction skill and who has it, material against stock, power against what is spare", "Read")]
+        public static object Ready(Args a)
+        {
+            Map m = CurrentMap();
+            var parts = Has(a, "list") ? Items(a["list"]).Select(x => x as Args ?? new Row { ["what"] = x }).ToList() : new List<Args> { a };
+            var missing = new List<object>();
+            var need = new Dictionary<ThingDef, int>();
+            var rows = new List<object>();
+            float watts = 0f;
+            int skill = 0;
+            var research = new HashSet<ResearchProjectDef>();
+            foreach (Args part in parts)
+            {
+                string name = Text(part, "what") ?? throw new ArgumentException("missing what");
+                BuildableDef d = Find(name);
+                int count = Mathf.Clamp(Int(part, "count", 1), 1, 10000);
+                ThingDef stuff = null;
+                if (d.MadeFromStuff)
+                {
+                    var allowed = GenStuff.AllowedStuffsFor(d).ToList();
+                    string asked = Text(part, "stuff");
+                    // Without a choice, the material there is most of.
+                    stuff = asked == null ? allowed.OrderByDescending(x => Kit.Stock(x, m)).FirstOrDefault() : allowed.FirstOrDefault(x => x.defName.Equals(asked, StringComparison.OrdinalIgnoreCase) || x.label.Equals(asked, StringComparison.OrdinalIgnoreCase)) ?? allowed.FirstOrDefault(x => Kit.Match(asked, x.defName, x.label)) ?? throw new ArgumentException(d.label + " cannot be made of " + asked + "; it can be " + string.Join(", ", allowed.Take(20).Select(x => x.defName)));
+                }
+
+                foreach (var c in d.CostListAdjusted(stuff))
+                    need[c.thingDef] = (need.TryGetValue(c.thingDef, out int had) ? had : 0) + c.count * count;
+                if (d.researchPrerequisites != null)
+                    research.UnionWith(d.researchPrerequisites.Where(r => !r.IsFinished));
+                skill = Mathf.Max(skill, d.constructionSkillPrerequisite);
+                float w = (d as ThingDef)?.GetCompProperties<CompProperties_Power>()?.PowerConsumption ?? 0f;
+                watts += w * count;
+                rows.Add(d.defName + (stuff == null ? "" : " of " + stuff.defName) + " x" + count + (w == 0f ? "" : ", " + (w > 0f ? "uses " + w : "makes up to " + -w) + "W each"));
+            }
+
+            foreach (ResearchProjectDef r in research)
+                missing.Add("research " + r.label + " (" + Mathf.RoundToInt(r.CostApparent - r.ProgressApparent) + " points left" + (r.PrerequisitesCompleted ? "" : ", other research first") + ")");
+            var builders = m.mapPawns.FreeColonistsSpawned.Where(p => !p.Downed && !p.WorkTypeIsDisabled(WorkTypeDefOf.Construction)).OrderByDescending(p => p.skills.GetSkill(SkillDefOf.Construction).Level).ToList();
+            var able = builders.Where(p => p.skills.GetSkill(SkillDefOf.Construction).Level >= skill).ToList();
+            if (able.Count == 0)
+                missing.Add("a builder with construction " + skill + (builders.Count == 0 ? "" : "; the best is " + builders[0].LabelShort + " with " + builders[0].skills.GetSkill(SkillDefOf.Construction).Level));
+            else if (!able.Any(p => p.workSettings?.WorkIsActive(WorkTypeDefOf.Construction) == true))
+                missing.Add("construction switched on for " + able[0].LabelShort);
+            foreach (var c in need.Where(c => Kit.Stock(c.Key, m) < c.Value))
+                missing.Add(c.Value - Kit.Stock(c.Key, m) + " more " + c.Key.label);
+            PowerState power = PowerState.Of(m);
+            if (watts > 0f && watts > power.Spare)
+                missing.Add(Mathf.CeilToInt(watts - Mathf.Max(0f, power.Spare)) + "W more power");
+            return new Row
+            {
+                ["ready"] = missing.Count == 0,
+                ["missing"] = missing.Count == 0 ? null : missing,
+                ["parts"] = rows,
+                ["material"] = need.ToDictionary(c => c.Key.defName, c => (object)(c.Value + " (have " + Kit.Stock(c.Key, m) + ")")),
+                ["skillNeeded"] = skill,
+                ["builders"] = able.Take(4).Select(p => (object)(p.LabelShort + " " + p.skills.GetSkill(SkillDefOf.Construction).Level)).ToList(),
+                ["power"] = watts == 0f ? null : "uses " + Mathf.RoundToInt(watts) + "W; the colony has " + Mathf.RoundToInt(power.Spare) + "W spare now and " + Mathf.RoundToInt(power.Stored) + "Wd stored",
+                ["note"] = "the place itself is not checked; build with preview:true does that"
+            };
+        }
+
+        static BuildableDef Find(string name)
+        {
+            var all = DefDatabase<ThingDef>.AllDefsListForReading.Cast<BuildableDef>().Concat(DefDatabase<TerrainDef>.AllDefsListForReading).Where(d => d.BuildableByPlayer).ToList();
+            return all.FirstOrDefault(d => d.defName.Equals(name, StringComparison.OrdinalIgnoreCase)) ?? all.FirstOrDefault(d => name.Equals(d.label, StringComparison.OrdinalIgnoreCase))
+                ?? throw new ArgumentException("nothing to build is called " + name + "; close: " + string.Join(", ", all.Where(d => Kit.Match(name, d.defName, d.label)).Take(12).Select(d => d.defName)));
+        }
+    }
+}

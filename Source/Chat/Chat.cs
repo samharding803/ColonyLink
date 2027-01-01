@@ -92,6 +92,8 @@ namespace ColonyLink
         {
             r["colony"] = Memory.Colony;
             r["memory"] = Memory.AsText();
+            r["now"] = Kit.Try(Snapshot.Now);
+            r["people"] = Kit.Try(Snapshot.People);
             return r;
         }
 

@@ -27,6 +27,11 @@ COLONY LINK - SETUP
    makes it do that by itself, which uses your plan. Nothing is sent before you write in the chat for the first time.
    The assistant's notes about each colony are in %LOCALAPPDATA%\ColonyLink\colonies on this computer.
 
+What the chat uses
+   Press Usage in the chat window for the last answer, today and the last 7 days: model calls, tokens and seconds. A model call is one step
+   of an answer. "Reread" is text the assistant saw before and counts for much less than new text. It is kept in
+   %LOCALAPPDATA%\ColonyLink\chat\usage.json on this computer.
+
 Standing orders
    Ask for one in the chat, such as "keep 4 meals for each person" or "keep 300 wood". The mod then does it by itself and uses
    nothing of your plan. Colony at the top of the chat has a switch for each.

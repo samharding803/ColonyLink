@@ -15,7 +15,7 @@ namespace ColonyLink
 
         public static void Did(string cmd, bool act, bool ok)
         {
-            if (cmd == "listen" || cmd == "wait" || cmd == "chat" || cmd == "help")
+            if (cmd == "listen" || cmd == "wait" || cmd == "chat" || cmd == "help" || cmd == "usage-report")
                 return;
             now = (act ? "Assistant: " : "Assistant is looking: ") + cmd;
             since.Restart();

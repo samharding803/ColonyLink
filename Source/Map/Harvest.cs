@@ -1,0 +1,106 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using RimWorld;
+using UnityEngine;
+using Verse;
+using static ColonyLink.Arguments;
+
+namespace ColonyLink
+{
+    using Args = IDictionary<string, object>;
+    using Row = Dictionary<string, object>;
+
+    // Finds the nearest plants worth harvesting and orders them, so nobody has to search, sort and check by hand.
+    public static class Harvest
+    {
+        static float Yield(Plant p)
+        {
+            float full = p.def.plant.harvestYield * (0.5f + 0.5f * Mathf.InverseLerp(p.def.plant.harvestMinGrowth, 1f, p.Growth)) * Mathf.Lerp(0.5f, 1f, (float)p.HitPoints / p.MaxHitPoints);
+            return p.def.plant.harvestYieldAffectedByDifficulty ? full * Find.Storyteller.difficulty.cropYieldFactor : full;
+        }
+
+        [Command("harvest-nearest", "find and order the nearest ripe plants in one step {find?: plant or product such as berries, healroot or wood (trees need find), count?: plants, default 20, want?: stop when this much product is ordered, x,z?: near here, default your people, radius?, preview?: true}; skips what is unseen, out of reach, in growing zones or ordered already, and says who will do it", "Act")]
+        public static object Nearest(Args a)
+        {
+            Map m = CurrentMap();
+            string find = Text(a, "find");
+            bool preview = Bool(a, "preview") == true;
+            int most = Mathf.Clamp(Int(a, "count", Has(a, "want") ? 500 : 20), 1, 500);
+            float want = Has(a, "want") ? (float)Kit.Num(a["want"]) : float.MaxValue, radius = Has(a, "radius") ? (float)Kit.Num(a["radius"]) : float.MaxValue;
+            var people = m.mapPawns.FreeColonistsSpawned.Where(p => !p.Downed && !p.DevelopmentalStage.Baby()).OrderBy(p => p.thingIDNumber).ToList();
+            if (people.Count == 0)
+                throw new InvalidOperationException("nobody of yours on this map can harvest");
+            var workers = people.Where(p => p.workSettings?.WorkIsActive(WorkTypeDefOf.PlantCutting) == true).ToList();
+            var walkers = workers.Count > 0 ? workers : people;
+            IntVec3 near = Has(a, "x") ? Kit.Cell(a, m) : new IntVec3((int)people.Average(p => p.Position.x), 0, (int)people.Average(p => p.Position.z));
+            var tools = new Designator[] { new Designator_PlantsHarvest(), new Designator_PlantsHarvestWood() };
+
+            int already = 0, blocked = 0, outside = 0;
+            float total = 0f, far = 0f;
+            var chosen = new List<Plant>();
+            var products = new Dictionary<string, float>();
+            var ripe = m.listerThings.ThingsInGroup(ThingRequestGroup.Plant).OfType<Plant>()
+                .Where(p => p.HarvestableNow && !p.Blighted && p.def.plant.harvestedThingDef != null && (find == null ? p.def.plant.harvestTag == "Standard" : Kit.Match(find, p.def.defName, p.def.label, p.def.plant.harvestedThingDef.defName, p.def.plant.harvestedThingDef.label)))
+                .Where(p => Kit.Seen(p) && p.Position.DistanceTo(near) <= radius && !(m.zoneManager.ZoneAt(p.Position) is Zone_Growing))
+                .OrderBy(p => p.Position.DistanceToSquared(near)).ThenBy(p => p.thingIDNumber);
+            foreach (Plant p in ripe)
+            {
+                if (chosen.Count >= most || total >= want)
+                    break;
+                if (m.designationManager.DesignationOn(p, DesignationDefOf.HarvestPlant) != null)
+                {
+                    already++;
+                    continue;
+                }
+
+                Designator tool = tools.FirstOrDefault(t => t.CanDesignateThing(p).Accepted);
+                if (tool == null || !walkers.Any(w => w.CanReach(p, Verse.AI.PathEndMode.Touch, Danger.Some)))
+                {
+                    blocked++;
+                    continue;
+                }
+
+                if (!walkers.Any(w => p.Position.InAllowedArea(w)))
+                {
+                    outside++;
+                    continue;
+                }
+
+                if (!preview)
+                {
+                    tool.DesignateThing(p);
+                    if (m.designationManager.DesignationOn(p, DesignationDefOf.HarvestPlant) == null)
+                    {
+                        blocked++;
+                        continue;
+                    }
+                }
+
+                chosen.Add(p);
+                float yield = Yield(p);
+                string product = p.def.plant.harvestedThingDef.label;
+                total += yield;
+                products[product] = (products.TryGetValue(product, out float had) ? had : 0f) + yield;
+                far = Mathf.Max(far, p.Position.DistanceTo(near));
+            }
+
+            if (chosen.Count == 0)
+                throw new ArgumentException("nothing new to harvest" + (find == null ? "" : " for " + find) + " near " + Kit.At(near) + (already > 0 ? "; " + already + " ordered already" : "") + (outside > 0 ? "; " + outside + " are outside everyone's allowed area" : "") + (blocked > 0 ? "; " + blocked + " cannot be reached or ordered" : ""));
+            return new Row
+            {
+                ["preview"] = preview ? true : (object)null,
+                [preview ? "would" : "ordered"] = chosen.Count,
+                ["plants"] = chosen.GroupBy(p => p.def.label).ToDictionary(g => g.Key, g => (object)g.Count()),
+                ["expect"] = products.ToDictionary(p => p.Key, p => (object)Mathf.RoundToInt(p.Value)),
+                ["near"] = Kit.At(near),
+                ["farthest"] = Mathf.RoundToInt(far),
+                ["alreadyOrdered"] = already > 0 ? already : (object)null,
+                ["outsideAllowedAreas"] = outside > 0 ? outside : (object)null,
+                ["outOfReach"] = blocked > 0 ? blocked : (object)null,
+                ["workers"] = workers.Count > 0 ? string.Join(", ", workers.Select(p => p.LabelShort)) : "nobody has plant cutting on; set it with work-set",
+                ["checked"] = preview ? null : "each order was seen on the map after giving it"
+            };
+        }
+    }
+}

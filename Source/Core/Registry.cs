@@ -29,10 +29,12 @@ namespace ColonyLink
             return d;
         }
 
-        [Command("help", "list commands {find?: word in the name or help, name?: one command in full}", "Read", Menu = true)]
+        [Command("help", "list commands {find?: word in the name or help, name?: one command in full, names?: several in full}", "Read", Menu = true)]
         public static object Help(IDictionary<string, object> args)
         {
             string name = Arguments.Text(args, "name"), find = Arguments.Text(args, "find");
+            if (Arguments.Has(args, "names"))
+                return Arguments.Items(args["names"]).Select(n => Find(n?.ToString())).Distinct().ToDictionary(e => e.Info.Name, e => (object)e.Info.Help);
             if (name != null)
             {
                 Entry e = Find(name);

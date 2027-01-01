@@ -26,7 +26,7 @@ namespace ColonyLink
         const float Better = 1.15f, UsualRange = 20f;
 
         static Pawn Holder(Thing t) => (t.ParentHolder as Pawn_EquipmentTracker)?.pawn;
-        static bool Fights(Pawn p) => !p.WorkTagIsDisabled(WorkTags.Violent) && !p.DevelopmentalStage.Juvenile() && p.equipment != null && p.skills != null && !p.IsQuestLodger();
+        internal static bool Fights(Pawn p) => !p.WorkTagIsDisabled(WorkTags.Violent) && !p.DevelopmentalStage.Juvenile() && p.equipment != null && p.skills != null && !p.IsQuestLodger();
 
         /// <summary>Damage each second at a usual distance, before the person's own skill.</summary>
         static float Power(Thing t)
@@ -56,7 +56,7 @@ namespace ColonyLink
             return Power(t) * (0.4f + skill / 12f) * fit;
         }
 
-        static List<(Pawn p, Thing t, Thing now)> Best(Map m)
+        internal static List<(Pawn p, Thing t, Thing now)> Best(Map m)
         {
             var people = m.mapPawns.FreeColonistsSpawned.Where(p => Fights(p) && !p.Downed).ToList();
             var pool = m.listerThings.ThingsInGroup(ThingRequestGroup.Weapon).Where(t => t is ThingWithComps && !t.IsForbidden(Faction.OfPlayer) && !t.Position.Fogged(m) && !t.IsBurning()).Concat(people.Select(p => (Thing)p.equipment.Primary).Where(t => t != null)).ToList();

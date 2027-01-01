@@ -69,8 +69,55 @@ const claude = {
     // The usage covers every step of the turn, so one step of it is about how long the chat is now.
     const u = j.usage || {};
     state.size = Math.round(((u.input_tokens || 0) + (u.cache_read_input_tokens || 0) + (u.cache_creation_input_tokens || 0)) / Math.max(1, j.num_turns || 1));
+    state.used = { calls: j.num_turns || 1, fresh: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0), reread: u.cache_read_input_tokens || 0, out: u.output_tokens || 0 };
     if (j.is_error) throw new Error(String(j.result || 'Claude reported a problem.').slice(0, 400));
     return j.result;
+  },
+};
+
+// Codex writes each model call with its tokens into a log of its own for every chat. Only the numbers of our own chat are read.
+const codexLog = {
+  files: {},
+  find(session) {
+    if (!session || !/^[\w-]+$/.test(session)) return null;
+    if (this.files[session]) return this.files[session];
+    const walk = (dir, deep) => {
+      let list;
+      try { list = fs.readdirSync(dir, { withFileTypes: true }); } catch { return null; }
+      // The newest day first.
+      for (const x of list.sort((a, b) => (a.name < b.name ? 1 : -1))) {
+        if (x.isDirectory() && deep < 3) { const f = walk(path.join(dir, x.name), deep + 1); if (f) return f; }
+        if (x.isFile() && x.name.endsWith(session + '.jsonl')) return path.join(dir, x.name);
+      }
+      return null;
+    };
+    const file = walk(path.join(process.env.CODEX_HOME || path.join(os.homedir(), '.codex'), 'sessions'), 0);
+    if (file) this.files[session] = file;
+    return file;
+  },
+  size(session) { try { return fs.statSync(this.find(session)).size; } catch { return 0; } },
+  /** What was used since the log had that size, or null when the log is not there or looks different. */
+  read(session, from) {
+    try {
+      const text = fs.readFileSync(this.find(session)).subarray(from).toString('utf8');
+      const used = { calls: 0, fresh: 0, reread: 0, out: 0 };
+      let size = 0, total = -1;
+      for (const line of text.split('\n')) {
+        if (!line.includes('"token_count"')) continue;
+        let info;
+        try { info = JSON.parse(line).payload.info; } catch { continue; }
+        // The same numbers are written again when only the plan's limits changed.
+        if (!info || !info.last_token_usage || info.total_token_usage.total_tokens === total) continue;
+        total = info.total_token_usage.total_tokens;
+        const u = info.last_token_usage, cached = u.cached_input_tokens || 0;
+        used.calls++;
+        used.fresh += (u.input_tokens || 0) - cached;
+        used.reread += cached;
+        used.out += u.output_tokens || 0;
+        size = u.input_tokens || 0;
+      }
+      return used.calls ? { used, size } : null;
+    } catch { return null; }
   },
 };
 
@@ -89,18 +136,25 @@ const codex = {
       // chat.js starts long chats fresh between answers; this keeps one very long answer in check as well.
       '-c', 'model_auto_compact_token_limit=100000'];
     const args = state.session ? [...common, 'resume', state.session, '-'] : [...common, '-'];
+    const before = codexLog.size(state.session);
     const r = await ask(this.command, args, tell ? rules + '\n\n' + question : question, folder);
     if (r.code === 0) state.rules = told;
     // What was asked, looked up and answered stays in the chat; a token is about four characters. Pictures count for little.
     state.size = (Number.isFinite(state.size) ? state.size : state.session ? 30000 : 10000) + Math.round((question.length + r.out.replace(/[A-Za-z0-9+/=]{2000,}/g, '').length) / 4);
-    let answer = null, problem = null;
+    let answer = null, problem = null, calls = 1, busy = 0;
     for (const line of r.out.split('\n')) {
       let e;
       try { e = JSON.parse(line); } catch { continue; }
       if (e.type === 'thread.started' && e.thread_id) state.session = e.thread_id;
+      // Tools started together belong to one step. This count is used when Codex's own log cannot be read.
+      if (e.type === 'item.started' && e.item && e.item.type === 'mcp_tool_call' && busy++ === 0) calls++;
+      if (e.type === 'item.completed' && e.item && e.item.type === 'mcp_tool_call' && busy > 0) busy--;
       if (e.type === 'item.completed' && e.item && e.item.type === 'agent_message') answer = e.item.text;
       if (e.type === 'turn.failed' || e.type === 'error') problem = (e.error && e.error.message) || e.message;
     }
+    const counted = codexLog.read(state.session, before);
+    state.used = counted ? counted.used : { calls, guess: true };
+    if (counted) state.size = counted.size; // how long the chat really is, instead of the guess above
     if (answer === null) throw new Error(String(problem || r.err || 'ChatGPT gave no answer.').trim().slice(0, 400));
     return answer;
   },

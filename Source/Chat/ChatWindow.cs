@@ -202,6 +202,7 @@ namespace ColonyLink
             if (Current.ProgramState == ProgramState.Playing)
                 Fold(new Rect(r.xMax - 70f, r.y + 4f, 70f, 21f), "Colony", ChatPanels.Panel.Colony);
             Fold(new Rect(r.xMax - 70f, r.y + 25f, 70f, 21f), "Alerts", ChatPanels.Panel.Alerts);
+            Fold(new Rect(r.xMax - 144f, r.y + 25f, 70f, 21f), "Usage", ChatPanels.Panel.Usage);
             Chat.Tell(ChatHelper.Problem());
             string state = Chat.State;
             Verse.Text.Font = GameFont.Tiny;
@@ -216,7 +217,7 @@ namespace ColonyLink
 
             float from = trouble ? 86f : 0f;
             GUI.color = state == "Listening" ? Color.green : state == "Thinking" ? Color.yellow : Color.gray;
-            Widgets.Label(new Rect(r.x + from, r.y + 26f, r.width - 74f - from, 20f), trouble && state == "Not connected" ? "" : state == "Listening" ? "Listening" : state == "Thinking" ? "Working on it..." : state == "Starting" ? "Starting..." : LinkMod.Settings.autoHelper ? "Write something to start the chat." : "Not connected. Start the chat helper on this computer.");
+            Widgets.Label(new Rect(r.x + from, r.y + 26f, r.width - 148f - from, 20f), trouble && state == "Not connected" ? "" : state == "Listening" ? "Listening" : state == "Thinking" ? "Working on it..." : state == "Starting" ? "Starting..." : LinkMod.Settings.autoHelper ? "Write something to start the chat." : "Not connected. Start the chat helper on this computer.");
             GUI.color = Color.white;
             Verse.Text.Font = GameFont.Small;
             float top = 48f + PanelHeight;
