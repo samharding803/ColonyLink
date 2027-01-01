@@ -16,12 +16,12 @@ namespace ColonyLink
         public static object Prisoner(Args a)
         {
             Pawn p = Kit.Pawn(a);
-            if (!p.IsPrisonerOfColony && !p.IsSlaveOfColony)
+            if (!Kit.Prisoner(p) && !Kit.Slave(p))
                 throw new ArgumentException(p.LabelShort + " is not your prisoner or slave");
             var modes = DefDatabase<PrisonerInteractionModeDef>.AllDefsListForReading.Where(d => Allowed(p, d)).ToList();
             if (Has(a, "mode"))
             {
-                if (p.IsSlaveOfColony)
+                if (Kit.Slave(p))
                     p.guest.slaveInteractionMode = Kit.Def<SlaveInteractionModeDef>(Text(a, "mode"), "slave mode");
                 else
                 {
@@ -44,7 +44,7 @@ namespace ColonyLink
                 }
 
             Row r = PawnCommands.Sheet(p, new HashSet<string> { "bio" });
-            if (p.IsPrisonerOfColony)
+            if (Kit.Prisoner(p))
             {
                 r["modes"] = modes.Select(d => (object)(d.defName + (d.isNonExclusiveInteraction ? p.guest.IsInteractionEnabled(d) ? " (extra, on)" : " (extra)" : ""))).ToList();
                 r["breakoutEveryDays"] = Kit.Try(() => PrisonBreakUtility.InitiatePrisonBreakMtbDays(p));

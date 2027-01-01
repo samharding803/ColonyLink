@@ -90,6 +90,12 @@ namespace ColonyLink
             List<object> whole = together ? ids.Select(Selected).ToList() : null;
             if (whole != null && whole.Any(o => o is WorldObject))
                 throw new ArgumentException("together works on things and zones of one map");
+            if (Coop.On)
+                foreach (string id in ids)
+                    if (Selected(id) is Thing t)
+                        Coop.Check(t.MapHeld, t);
+                    else if (Selected(id) is WorldObject)
+                        throw new InvalidOperationException("in multiplayer the buttons of world objects are left to the player");
             foreach (string id in together ? ids.Take(1) : ids)
             {
                 var all = together ? GizmosOf(whole) : Gizmos(Selected(id));

@@ -12,14 +12,16 @@ namespace ColonyLink
             public readonly string Name;
             public readonly float Seconds; // real seconds between two runs; 0: every frame
             public readonly bool Playing; // only with a colony open and nothing loading
+            public readonly bool Acts; // changes the colony, so it rests in multiplayer, where the other games would not follow
             public readonly Action Run;
             public float Next;
-            public Watcher(string name, float seconds, bool playing, Action run)
+            public Watcher(string name, float seconds, bool playing, Action run, bool acts = false)
             {
                 Name = name;
                 Seconds = seconds;
                 Playing = playing;
                 Run = run;
+                Acts = acts;
             }
         }
 
@@ -30,19 +32,19 @@ namespace ColonyLink
             new Watcher("loading a practice copy", 0f, false, Practice.EveryFrame),
             new Watcher("designs", 0f, false, Designs.EveryFrame),
             new Watcher("pictures for the story", 0f, false, Story.EveryFrame),
-            new Watcher("practice", 0.5f, true, Practice.Check),
-            new Watcher("standing orders", 0.5f, true, Standing.Check),
+            new Watcher("practice", 0.5f, true, Practice.Check, true),
+            new Watcher("standing orders", 0.5f, true, Standing.Check, true),
             new Watcher("buttons", 0.7f, false, HelperBar.Check),
-            new Watcher("battle stations", 1f, true, Stations.Check),
+            new Watcher("battle stations", 1f, true, Stations.Check, true),
             new Watcher("restart for mods", 1f, false, ModCommands.Check),
-            new Watcher("weapons", 1.5f, true, Weapons.Check),
-            new Watcher("building designs", 1.5f, true, Designs.Check),
+            new Watcher("weapons", 1.5f, true, Weapons.Check, true),
+            new Watcher("building designs", 1.5f, true, Designs.Check, true),
             new Watcher("trouble", 2f, false, Lookout.Check),
-            new Watcher("work spread", 2f, true, Crew.Check),
+            new Watcher("work spread", 2f, true, Crew.Check, true),
             new Watcher("story", 3f, true, Story.Check),
-            new Watcher("trade list", 5f, true, TradeList.Check),
+            new Watcher("trade list", 5f, true, TradeList.Check, true),
             new Watcher("goals", 10f, true, Goals.Check),
-            new Watcher("base plan", 15f, true, Stages.Check)
+            new Watcher("base plan", 15f, true, Stages.Check, true)
         };
 
         /// <summary>True with a colony open and nothing loading.</summary>
@@ -52,12 +54,12 @@ namespace ColonyLink
         public static void EveryFrame()
         {
             float now = Time.realtimeSinceStartup;
-            bool playing = Playing;
+            bool playing = Playing, together = Coop.On;
             int due = -1;
             for (int i = 0; i < all.Length; i++)
             {
                 Watcher w = all[i];
-                if (w.Playing && !playing)
+                if (w.Playing && !playing || w.Acts && together)
                     continue;
                 if (w.Seconds == 0f)
                     Run(i);

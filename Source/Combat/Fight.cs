@@ -82,7 +82,7 @@ namespace ColonyLink
                 bool letter = threats >= 0 && Events.Threats != threats;
                 if (now == null)
                 {
-                    foreach (Map m in Find.Maps)
+                    foreach (Map m in Kit.OwnMaps())
                     {
                         if (!m.mapPawns.AnyColonistSpawned)
                             continue;
@@ -129,7 +129,7 @@ namespace ColonyLink
                 Pawn p = f.Key;
                 if (p.Spawned && f.Value.End != "killed")
                     f.Value.Last = p.Position;
-                f.Value.End = p.Dead ? "killed" : p.IsPrisonerOfColony || p.Downed && p.MapHeld != null ? "down or captured" : p.MapHeld == null ? "got away" : Leaving(p) ? "running away" : fighting.Contains(p) ? "still fighting" : "no longer fighting";
+                f.Value.End = p.Dead ? "killed" : Kit.Prisoner(p) || p.Downed && p.MapHeld != null ? "down or captured" : p.MapHeld == null ? "got away" : Leaving(p) ? "running away" : fighting.Contains(p) ? "still fighting" : "no longer fighting";
                 if (p.Dead && p.Corpse != null && p.Corpse.Spawned)
                     f.Value.Last = p.Corpse.Position;
             }

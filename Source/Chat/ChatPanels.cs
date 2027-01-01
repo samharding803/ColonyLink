@@ -31,7 +31,7 @@ namespace ColonyLink
                 case Panel.Alerts:
                     return 38f + Line * (3 + KindRows);
                 case Panel.Colony:
-                    return 34f + Line * (OrderRows + 4);
+                    return Coop.On ? 14f + Line * 4 : 34f + Line * (OrderRows + 4);
                 default:
                     return 0f;
             }
@@ -96,6 +96,16 @@ namespace ColonyLink
         static void Colony(Rect r)
         {
             Goal(new Rect(r.x, r.y, r.width, Line));
+            if (Coop.On)
+            {
+                Verse.Text.Font = GameFont.Tiny;
+                GUI.color = Color.gray;
+                Widgets.Label(new Rect(r.x, r.y + Line, r.width, 3 * Line), "Standing orders, work spread, battle stations and Best weapons rest in multiplayer, because the other players' games would not follow. Ask in the chat instead: orders given there go to all players.");
+                GUI.color = Color.white;
+                Verse.Text.Font = GameFont.Small;
+                return;
+            }
+
             Orders(new Rect(r.x, r.y + Line, r.width, OrderRows * Line));
             float y = r.y + Line * (OrderRows + 1) + Space;
             Widgets.DrawLineHorizontal(r.x, y, r.width);

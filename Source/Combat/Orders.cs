@@ -76,6 +76,7 @@ namespace ColonyLink
         public static object Attack(Args a)
         {
             Thing t = Kit.Get(Text(a, "target"));
+            Coop.Check(t);
             bool melee = Bool(a, "melee") ?? false;
             var did = new List<object>();
             var not = new Row();

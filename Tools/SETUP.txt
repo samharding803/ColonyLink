@@ -73,6 +73,13 @@ Mods
    It cannot download, switch or remove a mod by itself: a window asks you each time. Mod lists are in %LOCALAPPDATA%\ColonyLink.
    The chat also works at the main menu, with the Chat button at the top right.
 
+Playing together (the Multiplayer mod)
+   The chat can give orders there too: building, zones, bills, work, drafting and so on. They go to everyone's game at the same moment.
+   Everyone in the game needs the same version of Colony Link.
+   It only works with your own colony. The people, buildings and home map of another player are off limits.
+   Left to you: game speed, trading, caravans and answering windows. Standing orders, the work spread, battle stations,
+   Best weapons and building designs rest until you play alone again.
+
 What it can do
    Only what you could do by hand. The helper can use the RimWorld tools and nothing else in Claude.
    Codex can also read files on this computer, but not change them.

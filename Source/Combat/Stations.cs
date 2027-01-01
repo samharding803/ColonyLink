@@ -248,7 +248,7 @@ namespace ColonyLink
                 var s = o as Args ?? throw new ArgumentException("spots are objects");
                 Pawn p = Kit.Pawn(s);
                 IntVec3 c = Kit.Cell(s, m);
-                if (!p.IsColonist && !p.IsSlaveOfColony && !p.IsColonyMech)
+                if (!p.IsColonist && !Kit.Slave(p) && !p.IsColonyMech)
                     throw new ArgumentException(p.LabelShort + " does not fight for you");
                 if (!c.Standable(m))
                     throw new ArgumentException("nobody can stand at " + Kit.At(c));
@@ -300,7 +300,7 @@ namespace ColonyLink
             store.Need();
             Plan plan = Named(Text(a, "name") ?? (Here.Count == 1 ? Here[0].Name : throw new ArgumentException("missing name")));
             Map m = Find.CurrentMap;
-            var all = m.mapPawns.AllPawnsSpawned.Where(p => p.IsColonist || p.IsSlaveOfColony || p.IsColonyMech).ToList();
+            var all = m.mapPawns.AllPawnsSpawned.Where(p => p.IsColonist || Kit.Slave(p) || p.IsColonyMech).ToList();
             var taken = new HashSet<IntVec3>();
             var sent = new Row();
             var not = new List<object>();
@@ -372,7 +372,7 @@ namespace ColonyLink
             }
             else
                 SwapBack(m);
-            var l = m.mapPawns.AllPawnsSpawned.Where(p => p.Drafted && p.drafter != null && (p.IsColonist || p.IsSlaveOfColony || p.IsColonyMech) && (called.Contains(p.ThingID) || Bool(a, "all") == true)).ToList();
+            var l = m.mapPawns.AllPawnsSpawned.Where(p => p.Drafted && p.drafter != null && (p.IsColonist || Kit.Slave(p) || p.IsColonyMech) && (called.Contains(p.ThingID) || Bool(a, "all") == true)).ToList();
             foreach (Pawn p in l)
                 p.drafter.Drafted = false;
             called.Clear();

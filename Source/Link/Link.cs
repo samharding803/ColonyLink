@@ -241,12 +241,7 @@ namespace ColonyLink
             {
                 r.Wait = null;
                 result = null;
-                while (e is TargetInvocationException && e.InnerException != null)
-                    e = e.InnerException;
-                bool expected = e is ArgumentException || e is InvalidOperationException || e is TimeoutException || e is FormatException;
-                error = expected ? e.Message : e.GetType().Name + ": " + e.Message;
-                if (!expected)
-                    Note.Warn("[Colony Link] " + cmd + " failed: " + e);
+                error = Explain(e, cmd);
             }
 
             Activity.Did(cmd, Registry.All.TryGetValue(cmd, out var entry) && entry.Info.Act, error == null);
@@ -325,19 +320,39 @@ namespace ColonyLink
                 throw new InvalidOperationException(cmd + " changes something; send it as an order");
             if (!e.Info.Menu && (Current.ProgramState != ProgramState.Playing || Verse.Find.CurrentMap == null && !Verse.Find.WorldObjects.Caravans.Any()))
                 throw new InvalidOperationException("no colony is loaded; see status");
-            if (e.Info.Act && !e.Info.Always)
+            if (e.Info.Act && !e.Info.Always && LinkMod.Settings.readOnly)
+                throw new InvalidOperationException("the player set Colony Link to look only");
+
+            if (e.Info.Act && Coop.On)
             {
-                if (LinkMod.Settings.readOnly)
-                    throw new InvalidOperationException("the player set Colony Link to look only");
-                if (ModsConfig.IsActive("rwmt.multiplayer"))
-                    throw new InvalidOperationException("the Multiplayer mod is on, so Colony Link only looks");
+                Later sent = Coop.Route(e.Info, cmd, args);
+                if (sent != null)
+                    return sent;
             }
 
             if (e.Info.Test)
                 TestTools.Check();
+            return Carry(cmd, args, true);
+        }
+
+        /// <summary>What an error means for whoever gave the order; only real faults go into the log.</summary>
+        internal static string Explain(Exception e, string what)
+        {
+            while (e is TargetInvocationException && e.InnerException != null)
+                e = e.InnerException;
+            if (e is ArgumentException || e is InvalidOperationException || e is TimeoutException || e is FormatException)
+                return e.Message;
+            Note.Warn("[Colony Link] " + what + " failed: " + e);
+            return e.GetType().Name + ": " + e.Message;
+        }
+
+        /// <summary>Carries a command out in this game. Listening: pass on what the game says on the screen, which is only for the player who asked.</summary>
+        internal static object Carry(string cmd, IDictionary<string, object> args, bool listening)
+        {
+            Registry.Entry e = Registry.Find(cmd);
             var zones = new Dictionary<string, string>();
             ZoneIds(args, zones);
-            bool listen = e.Info.Act && !e.Info.Menu && !(cmd == "tick");
+            bool listen = listening && e.Info.Act && !e.Info.Menu && !(cmd == "tick");
             if (listen)
                 Said.Clear();
             object result = Undo.Watch(cmd, args, e.Run);

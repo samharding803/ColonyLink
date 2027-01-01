@@ -36,11 +36,11 @@ namespace ColonyLink
 
         // Spots are there at once, without a blueprint, and can be taken away at once too.
         static IEnumerable<Thing> Spots(Map m) => m.listerBuildings.allBuildingsColonist.Where(t => t.def.BuildableByPlayer && t.def.GetStatValueAbstract(StatDefOf.WorkToBuild, t.Stuff) == 0f);
-        /// <summary>Runs a command and notes what it added to the map.</summary>
+        /// <summary>Runs a command and notes what it added to the map. Not in multiplayer, where each game would remember something else.</summary>
         public static object Watch(string cmd, Args a, Func<Args, object> run)
         {
             Map m = Find.CurrentMap;
-            if (!Watched.Contains(cmd) || m == null || Bool(a, "preview") == true)
+            if (Coop.On || !Watched.Contains(cmd) || m == null || Bool(a, "preview") == true)
                 return run(a);
             var things = new HashSet<Thing>(Planned(m).Concat(Spots(m)));
             var marks = new HashSet<Designation>(m.designationManager.AllDesignations);

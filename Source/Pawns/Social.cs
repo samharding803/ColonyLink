@@ -85,7 +85,7 @@ namespace ColonyLink
         }
 
         static List<object> Relations(Pawn me, Pawn other) => me.GetRelations(other).OrderByDescending(r => r.importance).Select(r => (object)r.GetGenderSpecificLabel(other)).ToList();
-        static string Status(Pawn p) => p.IsPrisonerOfColony ? "prisoner" : p.IsSlaveOfColony ? "slave" : "colonist";
+        static string Status(Pawn p) => Kit.Prisoner(p) ? "prisoner" : Kit.Slave(p) ? "slave" : "colonist";
         internal static List<Pawn> People(IDictionary<string, object> args)
         {
             Map map = CurrentMap();

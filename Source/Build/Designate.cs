@@ -53,6 +53,8 @@ namespace ColonyLink
         {
             Map m = CurrentMap();
             string o = Text(a, "order") ?? throw new ArgumentException("missing order");
+            if (Coop.On && !Tools.ContainsKey(o))
+                throw new ArgumentException("orders in multiplayer: " + string.Join(", ", Tools.Keys));
             Designator d = Tools.TryGetValue(o, out var make) ? make() : Extra().FirstOrDefault(x => string.Equals(x.Label, o, StringComparison.OrdinalIgnoreCase)) ?? throw new ArgumentException("orders: " + string.Join(", ", Tools.Keys) + "; from the build menu: " + string.Join(", ", Extra().Select(x => x.Label).Distinct()));
             bool preview = Bool(a, "preview") ?? false;
             string find = Text(a, "find"), why = null;
@@ -73,6 +75,8 @@ namespace ColonyLink
                 l.Add(t.ThingID);
             }
 
+            // What belongs to another player is left alone, whatever the game would allow.
+            AcceptanceReport Can(Thing t) => Coop.Foreign(t) ? "belongs to another player" : d.CanDesignateThing(t);
             bool Young(Thing t) => grown > 0f && (!(t is Plant p) || p.def.plant.isStump || p.Growth < grown - 0.0001f);
             var done = new HashSet<Thing>();
             var told = new HashSet<Thing>();
@@ -104,7 +108,7 @@ namespace ColonyLink
                         continue;
                     }
 
-                    var ok = d.CanDesignateThing(t);
+                    var ok = Can(t);
                     if (!ok.Accepted)
                     {
                         Refuse(t, ok);
@@ -137,7 +141,7 @@ namespace ColonyLink
 
                             if (!Kit.Seen(t) || t is Blight || find != null && !Kit.Match(find, t.def.defName, t.LabelNoCount, t is Plant ill && ill.Blighted ? "blighted" : null) || Young(t))
                                 continue;
-                            var can = d.CanDesignateThing(t);
+                            var can = Can(t);
                             if (!can.Accepted)
                             {
                                 // Without find most things in an area are not meant, so only those already ordered are worth telling.

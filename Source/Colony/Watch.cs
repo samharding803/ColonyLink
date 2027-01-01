@@ -71,16 +71,16 @@ namespace ColonyLink
             project = Find.ResearchManager.GetProject()?.defName;
         }
 
-        static IEnumerable<Pawn> People => Find.Maps.SelectMany(m => m.mapPawns.FreeColonistsSpawned).Concat(Find.Maps.SelectMany(m => m.mapPawns.SlavesOfColonySpawned)).Distinct();
+        static IEnumerable<Pawn> People => Kit.OwnMaps().SelectMany(m => m.mapPawns.FreeColonistsSpawned).Concat(Kit.OwnMaps().SelectMany(m => m.mapPawns.SlavesOfColonySpawned)).Distinct();
 
         static HashSet<int> Who(Func<Pawn, bool> f) => new HashSet<int>(People.Where(f).Select(p => p.thingIDNumber));
         static bool Bleeding(Pawn p) => p.health.hediffSet.BleedRateTotal > 0.1f;
         static bool Hungry(Pawn p) => p.needs?.food != null && p.needs.food.CurCategory >= HungerCategory.UrgentlyHungry;
         static bool Idle(Pawn p) => !p.Drafted && !p.Downed && p.mindState.IsIdle && p.Awake();
-        static int Enemies() => Find.Maps.Sum(m => m.mapPawns.AllPawnsSpawned.Count(p => !p.Downed && !Kit.Mine(p) && p.HostileTo(Faction.OfPlayer) && Kit.Seen(p)));
+        static int Enemies() => Kit.OwnMaps().Sum(m => m.mapPawns.AllPawnsSpawned.Count(p => !p.Downed && !Kit.Mine(p) && p.HostileTo(Faction.OfPlayer) && Kit.Seen(p)));
         // Enemies that came close to one of your people, so a fight can be led from its start.
-        static IEnumerable<Pawn> Near() => Find.Maps.SelectMany(m => m.mapPawns.AllPawnsSpawned.Where(p => !p.Downed && !Kit.Mine(p) && p.HostileTo(Faction.OfPlayer) && Kit.Seen(p) && m.mapPawns.FreeColonistsSpawned.Any(c => c.Position.InHorDistOf(p.Position, 30f))));
-        static int Fires() => Find.Maps.Sum(m => m.listerThings.ThingsOfDef(ThingDefOf.Fire).Count(Kit.Seen));
+        static IEnumerable<Pawn> Near() => Kit.OwnMaps().SelectMany(m => m.mapPawns.AllPawnsSpawned.Where(p => !p.Downed && !Kit.Mine(p) && p.HostileTo(Faction.OfPlayer) && Kit.Seen(p) && m.mapPawns.FreeColonistsSpawned.Any(c => c.Position.InHorDistOf(p.Position, 30f))));
+        static int Fires() => Kit.OwnMaps().Sum(m => m.listerThings.ThingsOfDef(ThingDefOf.Fire).Count(Kit.Seen));
         static string New(HashSet<int> before, Func<Pawn, bool> f)
         {
             Pawn p = People.FirstOrDefault(x => f(x) && !before.Contains(x.thingIDNumber));
@@ -129,7 +129,7 @@ namespace ColonyLink
                 return "fire";
             if (kinds.Contains("research") && project != null && Find.ResearchManager.GetProject()?.defName != project)
                 return "research finished: " + project;
-            if (kinds.Contains("built") && !Find.Maps.Any(m => m.listerThings.ThingsInGroup(ThingRequestGroup.Blueprint).Concat(m.listerThings.ThingsInGroup(ThingRequestGroup.BuildingFrame)).Any(b => b.Faction == Faction.OfPlayer)))
+            if (kinds.Contains("built") && !Kit.OwnMaps().Any(m => m.listerThings.ThingsInGroup(ThingRequestGroup.Blueprint).Concat(m.listerThings.ThingsInGroup(ThingRequestGroup.BuildingFrame)).Any(b => b.Faction == Faction.OfPlayer)))
                 return "everything ordered is built";
             if (kinds.Contains("healthy") && !People.Any(p => p.health.HasHediffsNeedingTend() || p.health.hediffSet.hediffs.Any(h => h.Visible && h.TryGetComp<HediffComp_Immunizable>()is HediffComp_Immunizable c && !c.FullyImmune)))
                 return "nobody needs care";

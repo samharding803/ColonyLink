@@ -41,7 +41,7 @@ namespace ColonyLink
             if (set.Any(x => x.n < 0 || x.n > 4))
                 throw new ArgumentException("priority is 0-4");
             foreach (Pawn p in who)
-                if (p.workSettings == null || !p.IsColonist && !p.IsSlaveOfColony)
+                if (p.workSettings == null || !p.IsColonist && !Kit.Slave(p))
                     throw new ArgumentException(p.LabelShort + " does not work for you");
             if (!Manual && set.Any(x => x.n > 1))
                 Current.Game.playSettings.useWorkPriorities = true;

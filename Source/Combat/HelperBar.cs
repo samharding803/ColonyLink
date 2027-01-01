@@ -30,7 +30,7 @@ namespace ColonyLink
         static List<(string, Action)> Wanted()
         {
             var l = new List<(string, Action)>();
-            if (Current.ProgramState != ProgramState.Playing || Find.CurrentMap == null || !LinkMod.Settings.enabled || LongEventHandler.AnyEventNowOrWaiting)
+            if (Current.ProgramState != ProgramState.Playing || Find.CurrentMap == null || !LinkMod.Settings.enabled || Coop.On || LongEventHandler.AnyEventNowOrWaiting)
                 return l;
             if (Find.WindowStack.WindowOfType<Dialog_Trade>() != null)
             {

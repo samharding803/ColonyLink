@@ -83,7 +83,7 @@ namespace ColonyLink
                 Pawn p = __instance;
                 if (Current.ProgramState != ProgramState.Playing || !p.Dead || dead.Count > 0 && dead[dead.Count - 1].text.EndsWith(p.ThingID))
                     return;
-                bool mine = p.Faction == Faction.OfPlayer || p.IsPrisonerOfColony;
+                bool mine = p.Faction == Faction.OfPlayer || Kit.Prisoner(p);
                 if (!mine && (!p.RaceProps.Humanlike || p.Corpse == null || !Kit.Seen(p.Corpse)))
                     return;
                 string who = p.LabelShort + (mine ? p.RaceProps.Humanlike ? "" : " (your " + p.kindDef.label + ")" : " (" + (p.Faction?.Name ?? "no faction") + ")");
@@ -95,7 +95,7 @@ namespace ColonyLink
                 {
                     Deaths++;
                     LastDeath = p.LabelShort;
-                    Memory.Log(p.LabelShort + (p.IsPrisonerOfColony ? ", a prisoner," : "") + " died" + (p.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.BloodLoss)?.Severity >= 0.95f ? " of blood loss" : "") + ".");
+                    Memory.Log(p.LabelShort + (Kit.Prisoner(p) ? ", a prisoner," : "") + " died" + (p.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.BloodLoss)?.Severity >= 0.95f ? " of blood loss" : "") + ".");
                 }
             }
             catch (Exception e)

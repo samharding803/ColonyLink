@@ -68,6 +68,7 @@ namespace ColonyLink
                 throw new InvalidOperationException(Find.WorldTargeter.IsTargeting || Find.TilePicker.Active ? "the game waits for a place on the world; use world-target" : "the game is not waiting for a target");
             Map map = CurrentMap();
             LocalTargetInfo info = Has(a, "id") ? new LocalTargetInfo(Kit.Get(Text(a, "id"))) : new LocalTargetInfo(Kit.Cell(a, map));
+            Coop.Check(info.Thing);
             if (info.Thing == null && info.Cell.Fogged(map))
                 throw new ArgumentException("you cannot see that cell");
             var tp = t.targetingSource?.targetParams ?? (TargetingParameters)typeof(Targeter).GetField("targetParams", Any).GetValue(t);

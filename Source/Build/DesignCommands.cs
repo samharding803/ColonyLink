@@ -122,6 +122,8 @@ namespace ColonyLink
         [Command("design-build", "order everything in the open design, once the player said yes; where rock is in the way it is marked for mining first, and the rest follows by itself as the rock goes", "Act")]
         public static object Build(Args a)
         {
+            if (Coop.On)
+                throw new InvalidOperationException("building a design does not work in multiplayer; ask for the rooms in the chat instead");
             if (DebugSettings.godMode)
                 throw new InvalidOperationException("turn god mode off first");
             Draft d = Open;

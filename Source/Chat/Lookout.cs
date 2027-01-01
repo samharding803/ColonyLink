@@ -94,9 +94,9 @@ namespace ColonyLink
                 Happened("threat " + threats, 0, true, "A threat has just arrived: " + Events.LastThreat + ".");
             }
 
-            foreach (Map m in Find.Maps.ToList())
+            foreach (Map m in Kit.OwnMaps().ToList())
                 Look(m, tick);
-            foreach (Pawn p in Kit.Pawns().Where(p => !p.Dead && !p.Suspended && p.RaceProps.Humanlike && (p.IsColonist || p.IsSlaveOfColony)).Distinct().ToList())
+            foreach (Pawn p in Kit.Pawns().Where(p => !p.Dead && !p.Suspended && p.RaceProps.Humanlike && (p.IsColonist || Kit.Slave(p))).Distinct().ToList())
                 Look(p, tick);
 
             foreach (string k in list.Keys.ToList())

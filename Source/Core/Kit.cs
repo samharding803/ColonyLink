@@ -29,7 +29,10 @@ namespace ColonyLink
         }
 
         public static bool Known(ThingDef d) => !Find.HiddenItemsManager.Hidden(d);
-        public static bool Mine(Thing t) => t.Faction == Faction.OfPlayer || t is Pawn p && (p.IsPrisonerOfColony || p.IsSlaveOfColony);
+        public static bool Mine(Thing t) => t.Faction == Faction.OfPlayer || t is Pawn p && (Prisoner(p) || Slave(p));
+        // The game counts the prisoners and slaves of every player as "of the colony"; these are only your own.
+        public static bool Prisoner(Pawn p) => p.IsPrisonerOfColony && !Coop.Foreign(p.HostFaction);
+        public static bool Slave(Pawn p) => p.IsSlaveOfColony && !Coop.Foreign(p.Faction);
         // Things by id on any map, in inventories, beds, caskets and caravans.
         public static Thing Get(string id)
         {
@@ -85,17 +88,22 @@ namespace ColonyLink
             l.Add(c.x + "," + c.z);
         }
 
+        /// <summary>The maps to search, the one in view first. A shared order belongs to one map and leaves the others alone.</summary>
         public static IEnumerable<Map> Maps()
         {
             Map c = Find.CurrentMap;
             if (c != null)
                 yield return c;
+            if (Coop.Carrying)
+                yield break;
             foreach (Map m in Find.Maps)
                 if (m != c)
                     yield return m;
         }
 
-        public static IEnumerable<Pawn> Pawns() => Maps().SelectMany(m => m.mapPawns.AllPawns.ToList()).Concat(Find.WorldObjects.Caravans.Where(c => c.IsPlayerControlled).SelectMany(c => c.PawnsListForReading));
+        public static IEnumerable<Pawn> Pawns() => Maps().SelectMany(m => m.mapPawns.AllPawns.ToList()).Concat(Find.WorldObjects.Caravans.Where(c => c.IsPlayerControlled && !Coop.Carrying).SelectMany(c => c.PawnsListForReading));
+        /// <summary>All maps but the homes of other players.</summary>
+        public static IEnumerable<Map> OwnMaps() => Find.Maps.Where(m => !Coop.Foreign(m));
         // A pawn by id, or by name for your own people.
         public static Pawn FindPawn(string id, bool must = true)
         {
@@ -106,7 +114,7 @@ namespace ColonyLink
             {
                 if (key.Is(p) && (Mine(p) || Seen(p)))
                     return p;
-                if ((p.IsColonist || p.IsPrisonerOfColony || p.IsSlaveOfColony || p.IsColonyMech) && string.Equals(p.LabelShort, id, StringComparison.OrdinalIgnoreCase))
+                if ((p.IsColonist || Prisoner(p) || Slave(p) || p.IsColonyMech) && string.Equals(p.LabelShort, id, StringComparison.OrdinalIgnoreCase))
                 {
                     found = p;
                     named++;
@@ -117,12 +125,13 @@ namespace ColonyLink
                 return found;
             if (named > 1)
                 throw new ArgumentException("several people are named " + id + "; use the id");
-            return must ? throw new ArgumentException("no pawn " + id + " in sight") : null;
+            return must ? throw new ArgumentException("no pawn " + id + " in sight" + (Coop.Carrying ? " on this map; use map-switch for another" : "")) : null;
         }
 
         public static Pawn Pawn(Args a, string k = "id") => FindPawn(Text(a, k) ?? throw new ArgumentException("missing " + k));
         public static Pawn Commanded(Pawn p)
         {
+            Coop.Check(p);
             if (!p.Spawned)
                 throw new ArgumentException(p.LabelShort + " is not on a map");
             if (p.Dead || p.Downed)

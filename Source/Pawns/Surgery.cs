@@ -51,6 +51,7 @@ namespace ColonyLink
         public static object SurgerySet(Args a)
         {
             Pawn p = Kit.Pawn(a);
+            Coop.Check(p);
             if (Has(a, "remove"))
             {
                 int i = Int(a, "remove");

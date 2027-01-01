@@ -197,7 +197,7 @@ namespace ColonyLink
             };
         }
 
-        [Command("slaughter-set", "auto-slaughter limits {animal: e.g. Dromedary, total?, males?, youngMales?, females?, youngFemales?, pregnant?, bonded?, preview?: true only lists who would be killed}; -1 means no limit; pauses the game when it marks any animal", "Act")]
+        [Command("slaughter-set", "auto-slaughter limits {animal: e.g. Dromedary, total?, males?, youngMales?, females?, youngFemales?, pregnant?, bonded?, preview?: true only lists who would be killed}; -1 means no limit; pauses the game when it marks any animal, but not in multiplayer", "Act")]
         public static object SlaughterSet(IDictionary<string, object> args)
         {
             Map map = CurrentMap();
@@ -245,7 +245,7 @@ namespace ColonyLink
                 (c.maxTotal, c.maxMales, c.maxMalesYoung, c.maxFemales, c.maxFemalesYoung, c.allowSlaughterPregnant, c.allowSlaughterBonded) = old;
                 map.autoSlaughterManager.Notify_ConfigChanged();
             }
-            else if (marked.Count > 0 && args.Keys.Any(k => k == "total" || k == "males" || k == "youngMales" || k == "females" || k == "youngFemales" || k == "pregnant" || k == "bonded"))
+            else if (!Coop.On && marked.Count > 0 && args.Keys.Any(k => k == "total" || k == "males" || k == "youngMales" || k == "females" || k == "youngFemales" || k == "pregnant" || k == "bonded"))
             {
                 SaveCommands.Pause(marked.Count + " " + c.animal.label + " marked for slaughter");
                 row["paused"] = true;

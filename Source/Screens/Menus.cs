@@ -107,7 +107,8 @@ namespace ColonyLink
             Map map = who[0].MapHeld ?? throw new ArgumentException("not on a map");
             if (map != Find.CurrentMap)
                 Current.Game.CurrentMap = map;
-            IntVec3 c = Has(a, "on") ? Kit.Get(Text(a, "on")).PositionHeld : Kit.Cell(a, map);
+            Thing on = Has(a, "on") ? Kit.Get(Text(a, "on")) : null;
+            IntVec3 c = on?.PositionHeld ?? Kit.Cell(a, map);
             Find.Selector.ClearSelection();
             foreach (Pawn p in who)
                 Find.Selector.Select(p, false);
@@ -119,6 +120,14 @@ namespace ColonyLink
         [Command("order", "choose from a pawn's right-click menu {id or ids, on?: thing id, or x,z, choose: text or part of it}: rescue, capture, tend, prioritize work, use, pick up, trade, enter and so on; queue?: true adds it after what they do now", "Act")]
         public static object Order(Args a)
         {
+            if (Coop.On)
+            {
+                foreach (Pawn p in Kit.People(a))
+                    Coop.Check(Kit.Commanded(p).Map, p);
+                if (Has(a, "on"))
+                    Coop.Check(Kit.Get(Text(a, "on")));
+            }
+
             var opts = RightClick(a, out var who);
             FloatMenuOption o = PickOption(opts, Text(a, "choose") ?? throw new ArgumentException("missing choose; options: " + string.Join(" | ", MenuRows(opts))));
             string label = Kit.Clean(o.Label);
@@ -126,6 +135,9 @@ namespace ColonyLink
             Queued(Bool(a, "queue") ?? false, () => o.Chosen(true, null));
             if (who.Count() == 1 && Said.Refusal() is string no)
                 throw new InvalidOperationException("the game refused \"" + label + "\": " + no);
+            // In multiplayer the order comes back from the host a moment later, so there is nothing to see yet.
+            if (Coop.On)
+                return After(new Row { ["chose"] = label, ["next"] = "sent to all players; look at the pawn to see what they do" });
             // Some choices open a window or a target instead; otherwise a person without a new job did not take the order.
             var idle = Find.Targeter.IsTargeting || Open().Any(w => !(w is MainTabWindow)) ? new List<object>() : who.Where(p => p.Spawned && p.CurJob == before[p].Item1 && p.jobs?.jobQueue.Count == before[p].Item2).Select(p => (object)p.LabelShort).ToList();
             return After(new Row { ["chose"] = label, ["noNewJob"] = idle.Count > 0 ? idle : null, ["now"] = who.Take(5).ToDictionary(p => p.LabelShort, p => Kit.Try(() => p.GetJobReport())) });

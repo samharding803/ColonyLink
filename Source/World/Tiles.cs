@@ -110,7 +110,7 @@ namespace ColonyLink
         }
 
         static object Near(PlanetTile t, int n) => Find.WorldObjects.Settlements.Where(s => s.Tile != t && s.Tile.Layer == t.Layer).Select(s => (s, d: W.grid.ApproxDistanceInTiles(t, s.Tile))).OrderBy(x => x.d).Take(n).Select(x => (object)(Kit.Clean(x.s.Label) + " (" + x.s.Faction?.Name + ", " + Relation(x.s.Faction) + ") " + Mathf.RoundToInt(x.d) + " tiles, tile " + Kit.At(x.s.Tile))).ToList();
-        static string Relation(Faction f) => f == null ? "none" : f.IsPlayer ? "you" : Faction.OfPlayerSilentFail == null ? f.def.permanentEnemy ? "always hostile" : "unknown" : f.PlayerRelationKind + " " + f.PlayerGoodwill;
+        static string Relation(Faction f) => f == null ? "none" : f == Faction.OfPlayerSilentFail ? "you" : f.IsPlayer ? "another player" : Faction.OfPlayerSilentFail == null ? f.def.permanentEnemy ? "always hostile" : "unknown" : f.PlayerRelationKind + " " + f.PlayerGoodwill;
         [Command("world-find", "search the world for tiles {biome?, hills?: Flat|SmallHills|LargeHills|Mountainous, minC?, maxC?: average temperature, growAll?: grows all year, stone?: granite, river?, road?: true|false, coast?, caves?, feature?: part of a feature name, near?: tile, within?: tiles, from?: at least this many tiles from any settlement, limit?: default 15}", "Read", Menu = true)]
         public static object FindTiles(Args a)
         {

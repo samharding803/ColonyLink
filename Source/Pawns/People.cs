@@ -25,7 +25,7 @@ namespace ColonyLink
             "schedule",
             "assign"
         };
-        static string Kind(Pawn p) => p.IsPrisonerOfColony ? "prisoner" : p.IsSlaveOfColony ? "slave" : p.IsColonyMech ? "mech" : p.Faction == Faction.OfPlayer ? p.RaceProps.Humanlike ? "colonist" : "animal" : p.HostileTo(Faction.OfPlayer) ? "enemy" : p.Faction != null ? "visitor" : "wild";
+        static string Kind(Pawn p) => Kit.Prisoner(p) ? "prisoner" : Kit.Slave(p) ? "slave" : p.IsColonyMech ? "mech" : p.Faction == Faction.OfPlayer ? p.RaceProps.Humanlike ? "colonist" : "animal" : Coop.Foreign(p) ? "another player's" : p.HostileTo(Faction.OfPlayer) ? "enemy" : p.Faction != null ? "visitor" : "wild";
         static IEnumerable<Pawn> Group(string who, Map m)
         {
             IEnumerable<Pawn> all = m.mapPawns.AllPawns.Where(p => p.SpawnedOrAnyParentSpawned && (Kit.Mine(p) || Kit.Seen(p)));
@@ -34,11 +34,11 @@ namespace ColonyLink
                 case "colonists":
                     return all.Where(p => p.IsColonist && !p.IsSlave);
                 case "prisoners":
-                    return all.Where(p => p.IsPrisonerOfColony);
+                    return all.Where(p => Kit.Prisoner(p));
                 case "slaves":
-                    return all.Where(p => p.IsSlaveOfColony);
+                    return all.Where(p => Kit.Slave(p));
                 case "mine":
-                    return all.Where(p => p.IsColonist || p.IsPrisonerOfColony || p.IsSlaveOfColony);
+                    return all.Where(p => p.IsColonist || Kit.Prisoner(p) || Kit.Slave(p));
                 case "animals":
                     return all.Where(p => p.Faction == Faction.OfPlayer && p.IsAnimal);
                 case "mechs":
@@ -132,7 +132,7 @@ namespace ColonyLink
                 r["kind"] = p.KindLabel;
                 r["gender"] = p.gender.ToString();
                 r["age"] = p.ageTracker.AgeBiologicalYears;
-                r["faction"] = p.Faction?.IsPlayer == true ? null : p.Faction?.Name;
+                r["faction"] = p.Faction == Faction.OfPlayer ? null : p.Faction?.Name;
                 r["xenotype"] = Kit.Try(() => p.genes?.XenotypeLabel);
                 r["title"] = Kit.Try(() => p.royalty?.MostSeniorTitle?.Label);
                 if (p.story != null)
@@ -146,10 +146,10 @@ namespace ColonyLink
                     r["cannotDo"] = Kit.Try(() => p.GetDisabledWorkTypes(true).Select(w => (object)w.labelShort).ToList());
                 if (mine && p.ideo?.Ideo != null)
                     r["belief"] = p.ideo.Ideo.name + " " + Kit.Pct(p.ideo.Certainty) + "%" + (p.ideo.Ideo.GetRole(p)is Precept_Role role ? ", " + role.LabelForPawn(p) : "");
-                if (p.guest != null && (p.IsPrisonerOfColony || p.IsSlaveOfColony))
+                if (p.guest != null && (Kit.Prisoner(p) || Kit.Slave(p)))
                     r["guest"] = new Row
                     {
-                        ["mode"] = p.IsPrisonerOfColony ? p.guest.ExclusiveInteractionMode?.defName : p.guest.slaveInteractionMode?.defName,
+                        ["mode"] = Kit.Prisoner(p) ? p.guest.ExclusiveInteractionMode?.defName : p.guest.slaveInteractionMode?.defName,
                         ["resistance"] = p.guest.resistance,
                         ["will"] = p.guest.will,
                         ["recruitable"] = p.guest.Recruitable

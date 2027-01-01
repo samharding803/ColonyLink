@@ -56,7 +56,7 @@ namespace ColonyLink
                 ["population"] = i.overallPopulation.ToString(),
                 ["tiles"] = W.grid.TilesCount,
                 ["mapSize"] = i.initialMapSize.x,
-                ["factions"] = Find.FactionManager.AllFactionsVisible.Where(f => !f.IsPlayer).Select(f => (object)(f.Name + " (" + f.def.label + ", " + f.def.techLevel + ", " + Relation(f) + ", " + Find.WorldObjects.Settlements.Count(s => s.Faction == f) + " bases)")).ToList()
+                ["factions"] = Find.FactionManager.AllFactionsVisible.Where(f => f != RimWorld.Faction.OfPlayerSilentFail).Select(f => (object)(f.Name + " (" + f.def.label + ", " + f.def.techLevel + ", " + Relation(f) + ", " + Find.WorldObjects.Settlements.Count(s => s.Faction == f) + " bases)")).ToList()
             };
         }
     }

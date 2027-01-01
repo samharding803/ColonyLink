@@ -93,6 +93,7 @@ namespace ColonyLink
                 ["testing"] = TestTools.On ? (object)true : null,
                 ["practice"] = Practice.On ? (object)true : null,
                 ["lookOnly"] = LinkMod.Settings.readOnly ? (object)true : null,
+                ["multiplayer"] = Coop.On ? "orders go to all players; yours are only your own faction, never the colony of another player. Time, windows, trade, caravans and what the mod does by itself are left to the player" : null,
                 ["loading"] = LongEventHandler.AnyEventNowOrWaiting ? (object)true : null
             };
             if (Current.ProgramState != ProgramState.Playing)

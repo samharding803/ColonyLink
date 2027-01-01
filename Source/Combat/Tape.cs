@@ -47,7 +47,7 @@ namespace ColonyLink
             var foes = Fight.Foes(Map);
             foreach (Pawn p in Map.mapPawns.AllPawnsSpawned)
             {
-                bool mine = p.IsColonist || p.IsSlaveOfColony || p.IsColonyMech;
+                bool mine = p.IsColonist || Kit.Slave(p) || p.IsColonyMech;
                 if (!index.TryGetValue(p, out short n))
                 {
                     if (!mine && !Fight.Active(p))
