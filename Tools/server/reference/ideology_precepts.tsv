@@ -1,0 +1,174 @@
+defName	label	dlc	issue	impact	needsMeme	conflictsMeme	statEffects	thoughts(mood)	refusesTo	other
+AgeReversal_Demanded	Demanded	Ideology	AgeReversal	Medium	Transhumanist			AgeReversalDemanded -4/-7/-10		
+AnimalConnection_Strong	strong	Ideology	AnimalConnection	Medium	AnimalPersonhood		TameAnimalChance x2, BondAnimalChanceFactor x2			
+AnimalSlaughter_Disapproved	disapproved	Ideology	AnimalSlaughter	Low	NaturePrimacy/AnimalPersonhood	HumanPrimacy		SlaughteredAnimal_Disapproved -5; SlaughteredAnimal_Know_Disapproved_Mood -1; SlaughteredAnimal_Know_Disapproved opinion -3		
+AnimalSlaughter_Horrible	horrible	Ideology	AnimalSlaughter	Medium	NaturePrimacy/AnimalPersonhood	HumanPrimacy		SlaughteredAnimal_Horrible -15; SlaughteredAnimal_Know_Horrible_Mood -2; SlaughteredAnimal_Know_Horrible opinion -5		
+AnimalSlaughter_Prohibited	prohibited	Ideology	AnimalSlaughter	High	NaturePrimacy/AnimalPersonhood	HumanPrimacy		SlaughteredAnimal_Know_Prohibited opinion -10; SlaughteredAnimal_Know_Prohibited_Mood -4	SlaughteredAnimal	
+AnimalVenerated	venerated	Ideology	AnimalsVenerated	Medium				TameVeneratedAnimalDied -5; AteVeneratedAnimalMeat -8; VeneratedAnimalsOnMapOrCaravan 1/2/3/4/5	SlaughteredVeneratedAnimal, HuntedVeneratedAnimal	
+Apostasy_Abhorrent	abhorrent	Ideology	Apostasy	Low	Loyalist/Proselytizer	Guilty	CertaintyLossFactor x0.4	ChangedIdeo_Know_Abhorrent opinion -30; IsApostate_Abhorrent_Social opinion -10		
+Apostasy_Disapproved	disapproved	Ideology	Apostasy	Low	Loyalist/Proselytizer	Guilty	CertaintyLossFactor x0.8	ChangedIdeo_Know_Disapproved opinion -8; IsApostate_Disapproved_Social opinion -3		
+Apostasy_Horrible	horrible	Ideology	Apostasy	Low	Loyalist/Proselytizer	Guilty	CertaintyLossFactor x0.6	ChangedIdeo_Know_Horrible opinion -15; IsApostate_Horrible_Social opinion -5		
+AutonomousWeapons_Disapproved	disapproved	Ideology	AutonomousWeapons	Medium	NaturePrimacy			HasAutomatedTurrets_Disapproved -4		
+AutonomousWeapons_Horrible	horrible	Ideology	AutonomousWeapons	High	NaturePrimacy			HasAutomatedTurrets_Horrible -8		
+AutonomousWeapons_Prohibited	prohibited	Ideology	AutonomousWeapons	High	NaturePrimacy			HasAutomatedTurrets_Prohibited -12	BuiltAutomatedTurret	
+BioSculpter_Despised	despised	Ideology	Biosculpting	Low				BioSculpterDespised -8		
+Biosculpting_Accelerated	Accelerated	Ideology	Biosculpting	Medium	Transhumanist					
+Blind_Psysense	strong	Ideology	BlindPsysense	Low	Blindsight					
+Blinding_Horrible	horrible	Ideology	Blindness	Low		Blindsight		BlindingCeremony_Know_Horrible -2		
+Blindness_Elevated	elevated	Ideology	Blindness	High	Blindsight			Blindness_Elevated_Blind 10; Blindness_Elevated_HalfBlind 1; Blindness_Elevated_NonBlind -3; Blindness_Elevated_Blind_Social opinion 20; Blindness_Elevated_HalfBlind_Social opinion 5; Blindness_Elevated_NonBlind_Social opinion -3; Blindness_ArtificialBlind 2; BlindingCeremony_Self_Elevated 5		
+Blindness_Respected	respected	Ideology	Blindness	Medium	Blindsight			Blindness_Respected_Blind 5; Blindness_Respected_Blind_Social opinion 10; Blindness_Respected_NonBlind_Social opinion -2; Blindness_ArtificialBlind 2; BlindingCeremony_Self_Respected 3		
+Blindness_Sublime	sublime	Ideology	Blindness	High	Blindsight			Blindness_Sublime_Blind 15; Blindness_Sublime_HalfBlind -1; Blindness_Sublime_NonBlind -6; Blindness_Sublime_Blind_Social opinion 30; Blindness_Sublime_HalfBlind_Social opinion 5; Blindness_Sublime_NonBlind_Social opinion -5; Blindness_ArtificialBlind 2; BlindingCeremony_Self_Sublime 6		
+Bloodfeeders_Revered	revered	Biotech	Bloodfeeders	Medium				Bloodfeeders_Revered_Opinion_Bloodfeeder opinion 20; BloodfeederDied_Revered -2; Bloodfeeder_ReveredBloodfeeder 4; BloodfeederColonist_Revered -2/-1/2		
+Bloodfeeders_Reviled	reviled	Biotech	Bloodfeeders	Medium				Bloodfeeders_Reviled_Opinion_Bloodfeeder opinion -40; BloodfeederDied_Reviled 5; Bloodfeeder_ReviledBloodfeeder -12; BloodfeederColonist_Reviled -8	PropagateBloodfeederGene	
+BodyMod_Abhorrent	abhorrent	Ideology	BodyModification	High	FleshPurity	Transhumanist		InstalledProsthetic_Abhorrent -30; InstalledProsthetic_Know_Abhorrent opinion -10; HasProsthetic_Abhorrent -18; HasProsthetic_Abhorrent_Social opinion -5		
+BodyMod_Approved	approved	Ideology	BodyModification	Medium	Transhumanist	FleshPurity		HasNoProsthetic_Disapproved -3; HasProsthetic_Approved 1/1/2/2/3/3; HasNoProsthetic_Disapproved_Social opinion -3		
+BodyMod_Disapproved	disapproved	Ideology	BodyModification	Medium	FleshPurity	Transhumanist		InstalledProsthetic_Disapproved -5; InstalledProsthetic_Know_Disapproved opinion -5; HasProsthetic_Disapproved -4; HasProsthetic_Disapproved_Social opinion -3		
+Bonding_Disapproved	disapproved	Ideology	Bonding	Low	HumanPrimacy				Bonded	
+Cannibalism_Abhorrent	abhorrent	Ideology	Cannibalism	Low				AteHumanMeat_Abhorrent -20; AteHumanMeat_Know_Abhorrent opinion -10; ButcheredHuman_Abhorrent -12; ButcheredHuman_Know_Abhorrent -5; ButcheredHuman_Know_Abhorrent_Opinion opinion -20; HumanLeatherApparel_Abhorrent -2/-4/-6/-8		
+Cannibalism_Acceptable	acceptable	Ideology	Cannibalism	Low	PainIsVirtue					
+Cannibalism_Disapproved	disapproved	Ideology	Cannibalism	Low	PainIsVirtue			AteHumanMeat_Disapproved -5; AteHumanMeat_Know_Disapproved opinion -3; ButcheredHuman_Disapproved -3; ButcheredHuman_Know_Disapproved -1; ButcheredHuman_Know_Disapproved_Opinion opinion -5; HumanLeatherApparel_Disapproved -1/-2/-3/-4		
+Cannibalism_Horrible	horrible	Ideology	Cannibalism	Low				AteHumanMeat_Horrible -12; AteHumanMeat_Know_Horrible opinion -5; ButcheredHuman_Horrible -6; ButcheredHuman_Know_Horrible -3; ButcheredHuman_Know_Horrible_Opinion opinion -10; HumanLeatherApparel_Horrible -2/-3/-5/-6		
+Cannibalism_Preferred	preferred	Ideology	Cannibalism	Medium				AteHumanMeat_Preferred 2; NoRecentHumanMeat_Preferred -2; HumanLeatherApparel_Preferred 1/2/3/4		
+Cannibalism_RequiredRavenous	required (ravenous)	Ideology	Cannibalism	High	Cannibal			AteNonCannibalFood_Abhorrent -4; AteNonCannibalFood_Know_Abhorrent opinion -5; AteHumanMeat_RequiredRavenous 6; NoRecentHumanMeat_RequiredRavenous -8; HumanLeatherApparel_RequiredRavenous 2/4/6/8		
+Cannibalism_RequiredStrong	required (strong)	Ideology	Cannibalism	High	Cannibal			AteNonCannibalFood_Horrible -2; AteNonCannibalFood_Know_Horrible opinion -3; AteHumanMeat_RequiredStrong 4; NoRecentHumanMeat_RequiredStrong -4; HumanLeatherApparel_RequiredStrong 2/3/5/6		
+Charity_Essential	essential	Ideology	Charity	High	Guilty	Supremacist/PainIsVirtue		CharityRefused_Essential_Beggars -8; CharityRefused_Essential_Beggars_Betrayed -12; CharityRefused_Essential_Pilgrims -8; CharityRefused_Essential_Pilgrims_Betrayed -12; CharityRefused_Essential_WandererJoins -8; CharityRefused_Essential_ShuttleCrashRescue -8; CharityRefused_Essential_RefugeePodCrash -8; CharityRefused_Essential_HospitalityRefugees -8; CharityRefused_Essential_IntroWimp -8; CharityRefused_Essential_ThreatReward_Joiner -8; CharityFulfilled_Essential_Beggars 4; CharityFulfilled_Essential_WandererJoins 4; CharityFulfilled_Essential_ShuttleCrashRescue 4; CharityFulfilled_Essential_RefugeePodCrash 4; CharityFulfilled_Essential_HospitalityRefugees 4; CharityFulfilled_Essential_IntroWimp 4; CharityFulfilled_Essential_ThreatReward_Joiner 4		
+Charity_Important	important	Ideology	Charity	Medium	Guilty	Supremacist/PainIsVirtue		CharityRefused_Important_Beggars -4; CharityRefused_Important_Beggars_Betrayed -8; CharityRefused_Important_Pilgrims -4; CharityRefused_Important_Pilgrims_Betrayed -8; CharityRefused_Important_WandererJoins -4; CharityRefused_Important_ShuttleCrashRescue -4; CharityRefused_Important_RefugeePodCrash -4; CharityRefused_Important_HospitalityRefugees -4; CharityRefused_Important_IntroWimp -4; CharityRefused_Important_ThreatReward_Joiner -4; CharityFulfilled_Important_Beggars 2; CharityFulfilled_Important_WandererJoins 2; CharityFulfilled_Important_ShuttleCrashRescue 2; CharityFulfilled_Important_RefugeePodCrash 2; CharityFulfilled_Important_HospitalityRefugees 2; CharityFulfilled_Important_IntroWimp 2; CharityFulfilled_Important_ThreatReward_Joiner 2		
+Charity_Worthwhile	worthwhile	Ideology	Charity	Low	Guilty	Supremacist/PainIsVirtue		CharityRefused_Worthwhile_Beggars -2; CharityRefused_Worthwhile_Beggars_Betrayed -6; CharityRefused_Worthwhile_Pilgrims -2; CharityRefused_Worthwhile_Pilgrims_Betrayed -6; CharityRefused_Worthwhile_WandererJoins -2; CharityRefused_Worthwhile_RefugeePodCrash -2; CharityRefused_Worthwhile_HospitalityRefugees -2; CharityRefused_Worthwhile_IntroWimp -2; CharityRefused_Worthwhile_ThreatReward_Joiner -2; CharityFulfilled_Worthwhile_Beggars 1; CharityFulfilled_Worthwhile_WandererJoins 1; CharityFulfilled_Worthwhile_RefugeePodCrash 1; CharityFulfilled_Worthwhile_HospitalityRefugees 1; CharityFulfilled_Worthwhile_IntroWimp 1; CharityFulfilled_Worthwhile_ThreatReward_Joiner 1		
+ChildLabor_Disapproved	disapproved	Biotech	ChildLabor	Low	Individualist		LearningRateFactor +0.2	ChildLabor_Encouraged_ChildAssignedWork -3		
+ChildLabor_Encouraged	encouraged	Biotech	ChildLabor	Medium	Collectivist			ChildLabor_Encouraged_ChildAssignedRecreation -3		
+Comfort_Ignored	ignored	Ideology	Comfort	Medium	PainIsVirtue					
+Corpses_DontCare	don't care	Ideology	Corpses	Low	PainIsVirtue/Cannibal/Supremacist/Raider/Inhuman					
+Darklight_Preferred	darklight preferred	Ideology	Lighting	High	Darkness	Blindsight		Darklight_Preferred_BlindingLight -8; Darklight_Preferred_IndoorLight -4; Darklight_Preferred_Darklight 4		
+DarknessCombat_Preferred	Preferred	Ideology	DarknessCombat	High	Darkness	Blindsight	ShootingAccuracyOutdoorsDarkOffset +0.25, ShootingAccuracyOutdoorsLitOffset -0.2, ShootingAccuracyIndoorsDarkOffset +0.25, ShootingAccuracyIndoorsLitOffset -0.2, MeleeHitChanceOutdoorsDarkOffset +0.1, MeleeHitChanceOutdoorsLitOffset -0.1, MeleeHitChanceIndoorsDarkOffset +0.1, MeleeHitChanceIndoorsLitOffset -0.1, MeleeDodgeChanceOutdoorsDarkOffset +0.1, MeleeDodgeChanceOutdoorsLitOffset -0.1, MeleeDodgeChanceIndoorsDarkOffset +0.1, MeleeDodgeChanceIndoorsLitOffset -0.1			
+DrugUse_Essential	essential	Ideology	DrugUse	High	HighLife		DrugSellPriceImprovement +0.1, DrugHarvestYield x1.5, DrugSynthesisSpeed x1.5	HighLife 3/-10		
+DrugUse_MedicalOnly	medical only	Ideology	DrugUse	Medium	Collectivist	HighLife		IngestedRecreationalDrug_Horrible -15; IngestedRecreationalDrug_Know_Horrible opinion -5; AdministeredRecreationalDrug_Horrible -15; AdministeredRecreationalDrug_Know_Horrible opinion -5	IngestedRecreationalDrug, AdministeredRecreationalDrug	
+DrugUse_MedicalOrSocial	medical or social only	Ideology	DrugUse	Low	Collectivist	HighLife		IngestedHardDrug_Horrible -15; IngestedHardDrug_Know_Horrible opinion -8; AdministeredHardDrug_Horrible -15; AdministeredHardDrug_Know_Horrible opinion -8	IngestedHardDrug, AdministeredHardDrug	
+DrugUse_Prohibited	prohibited	Ideology	DrugUse	High	FleshPurity/Collectivist	HighLife		IngestedDrug_Horrible -15; IngestedDrug_Know_Horrible opinion -3; AdministeredDrug_Horrible -15; AdministeredDrug_Know_Horrible opinion -3	IngestedDrug, AdministeredDrug	
+Eclipse_Beautiful	Beautiful	Ideology	Eclipse	Low	Darkness	Blindsight		Eclipse_Beautiful 5		
+Execution_Abhorrent	always abhorrent	Ideology	Execution	Low	Individualist	PainIsVirtue		InnocentPrisonerDied_Abhorrent -20; ExecutedPrisoner_Know_Abhorrent opinion -25; InnocentPrisonerDied_Know_Abhorrent opinion -25; ExecutedColonist_Know_Abhorrent_Mood -3/-4/-6/-7/-7; ExecutedGuest_Know_Abhorrent_Mood -3/-4/-6/-7/-7; ExecutedGuest_Know_Abhorrent_Mood -3/-4/-6/-7/-7; InnocentPrisonerDied_Know_Abhorrent_Mood -7	ExecutedPrisoner	
+Execution_DontCare	don't care	Ideology	Execution	Low						
+Execution_Horrible	always horrible	Ideology	Execution	Low	Individualist	PainIsVirtue/Cannibal		ExecutedPrisoner_Horrible -15; InnocentPrisonerDied_Horrible -15; ExecutedPrisoner_Know_Horrible opinion -15; InnocentPrisonerDied_Know_Horrible opinion -15; KnowPrisonerDiedInnocent -5; KnowColonistExecuted -2/-3/-5/-6/-6; KnowGuestExecuted -2/-3/-5/-6/-6; KnowGuestExecuted -2/-3/-5/-6/-6		
+Execution_HorribleIfInnocent	horrible if innocent	Ideology	Execution	Low		Cannibal		ExecutedPrisonerInnocent_Horrible -15; InnocentPrisonerDied_Horrible -15; ExecutedPrisonerInnocent_Know_Horrible opinion -30; InnocentPrisonerDied_Know_Horrible opinion -15; KnowPrisonerDiedInnocent -5; KnowColonistExecuted -2/-3/-5/-6/-6; KnowGuestExecuted -2/-3/-5/-6/-6; KnowGuestExecuted -2/-3/-5/-6/-6		
+Execution_Required	required	Ideology	Execution	Medium	Supremacist/PainIsVirtue			ExecutedPrisoner_Respected 10; PrisonerDied_Respected 10; ExecutedPrisoner_Know_Respected opinion 15; PrisonerDied_Know_Respected opinion 15; Execution_Know_Respected_Mood 3; Execution_Know_Respected_Mood 3; NoRecentExecution -3		
+Execution_RespectedIfGuilty	respected if guilty	Ideology	Execution	Low	PainIsVirtue/Collectivist			ExecutedPrisonerGuilty_Respected 10; ExecutedPrisonerGuilty_Know_Respected opinion 20; ExecutedPrisonerGuilty_Know_Respected_Mood 3		
+Fishing_Disapproved	disapproved	Odyssey	Fishing	Low			FishingSpeed -0.25, FishingYield -0.10	SlaughteredFish_Disapproved -4; SlaughteredFish_Know_Disapproved_Mood -2; SlaughteredFish_Know_Disapproved opinion -5		
+Fishing_Prohibited	prohibited	Odyssey	Fishing	Medium	AnimalPersonhood			SlaughteredFish_Know_Prohibited opinion -10; SlaughteredFish_Know_Prohibited_Mood -4	SlaughteredFish	
+Fishing_Sacred	sacred	Odyssey	Fishing	Low			FishingYield +0.10	SlaughteredFish_Sacred_NoFish -4; SlaughteredFish_Sacred 2		
+FungusEating_Despised	despised	Ideology	FungusEating	Low				AteFungus_Despised -6; AteFungusAsIngredient_Despised -3		
+FungusEating_Preferred	preferred	Ideology	FungusEating	Low	Tunneler/Darkness			AteFungus_Preferred 3; AteFungusAsIngredient_Preferred 3; AteNonFungusPlant_Despised -5; AteNonFungusMealWithPlants_Despised -3		
+GauranlenConnection_Strong	strong	Ideology	GauranlenConnection	High	TreeConnection		PruningSpeed +0.25	GauranlenConnectionDesired 3/-1/-2/-4/-6		
+GrowthVat_Essential	essential	Biotech	GrowthVat	Medium	Transhumanist			GrowthVat_Essential_Pregnant -5; GrowthVat_Essential_ChildNotInGrowthVat -2		
+GrowthVat_Prohibited	prohibited	Biotech	GrowthVat	Medium	FleshPurity			GrowthVat_Prohibited_GrowthVatInColony -3; GrowthVat_Prohibited_ChildInGrowthVat -8; GrowthVat_Prohibited_ChildNotInGrowthVat 1	BuildSpecificDef	
+IdeoDiversity_Abhorrent	intense bigotry	Ideology	IdeoDiversity	Medium				IdeoDiversity_Abhorrent -3/-6/-9; IdeoDiversity_Abhorrent_Social opinion -25; IdeoDiversity_Abhorrent_Uniform 3; IdeoLeaderResentmentAbhorrent -5; IdeoDiverity_Abhorrent_AltarSharing -4; IdeoDiversity_Abhorrent_StyleDominance 5/-4; IdeoDiversity_Abhorrent_ParticipatedInOthersRitual -6		
+IdeoDiversity_Approved	appreciated	Ideology	IdeoDiversity	Low	Individualist			IdeoDiversity_Approved 1/2/3; IdeoDiversity_Approved_StyleDominance 2		
+IdeoDiversity_Disapproved	mild bigotry	Ideology	IdeoDiversity	Low				IdeoDiversity_Disapproved -1/-2/-3; IdeoDiversity_Disapproved_Social opinion -5; IdeoDiversity_Disapproved_Uniform 1; IdeoLeaderResentmentDisapproved -3; IdeoDiverity_Disapproved_AltarSharing -1; IdeoDiversity_Disapproved_StyleDominance 3/-2; IdeoDiversity_Disapproved_ParticipatedInOthersRitual -3		
+IdeoDiversity_Exalted	exalted	Ideology	IdeoDiversity	Medium	Individualist			IdeoDiversity_Exalted 3/6/9; IdeoDiversity_Exalted_StyleDominance 4		
+IdeoDiversity_Horrible	moderate bigotry	Ideology	IdeoDiversity	Low				IdeoDiversity_Horrible -2/-4/-6; IdeoDiversity_Horrible_Social opinion -15; IdeoDiversity_Horrible_Uniform 2; IdeoLeaderResentmentHorrible -4; IdeoDiverity_Horrible_AltarSharing -2; IdeoDiversity_Horrible_StyleDominance 4/-3; IdeoDiversity_Horrible_ParticipatedInOthersRitual -4		
+IdeoDiversity_Respected	highly appreciated	Ideology	IdeoDiversity	Low	Individualist			IdeoDiversity_Respected 2/4/6; IdeoDiversity_Respected_StyleDominance 3		
+IdeoDiversity_Standard	neutral	Ideology	IdeoDiversity	Low				IdeoLeaderResentmentStandard -2; IdeoDiversity_Standard_StyleDominance 2		
+IdeoRelic	relic	Ideology	IdeoRelic	Medium						
+IdeoRole_AnimalsSpecialist	Animals specialist	Ideology	IdeoRole	Medium	AnimalPersonhood/Rancher			IdeoRoleApparelRequirementNotMet -4		ability AnimalCalm, no Crafting/Cooking/PlantWork/Constructing/Mining
+IdeoRole_Leader	leader	Ideology	IdeoRole	Medium				IdeoRoleApparelRequirementNotMet -4		certaintyLossFactor 0.5, activationBelieverCount 3, deactivationBelieverCount 1, ability LeaderSpeech/WorkDrive/CombatCommand/Trial
+IdeoRole_MedicalSpecialist	medical specialist	Ideology	IdeoRole	Medium	FleshPurity/Blindsight			IdeoRoleApparelRequirementNotMet -4		ability ImmunityDrive, no Violent
+IdeoRole_MeleeSpecialist	melee specialist	Ideology	IdeoRole	Medium	Raider/Supremacist			IdeoRoleApparelRequirementNotMet -4		ability BerserkTrance, no Crafting/Cooking/PlantWork/Mining/Constructing/Hunting/Shooting
+IdeoRole_MiningSpecialist	mining specialist	Ideology	IdeoRole	Medium	Darkness/Tunneler			IdeoRoleApparelRequirementNotMet -4		ability MiningCommand, no Animals/Crafting/Cooking/PlantWork/Constructing
+IdeoRole_Moralist	moral guide	Ideology	IdeoRole	Medium				IdeoRoleApparelRequirementNotMet -4		certaintyLossFactor 0.5, activationBelieverCount 3, deactivationBelieverCount 1, ability Convert/Counsel/Reassure/ConversionRitual/PreachHealth
+IdeoRole_PlantSpecialist	plants specialist	Ideology	IdeoRole	Medium	HighLife/NaturePrimacy/TreeConnection			IdeoRoleApparelRequirementNotMet -4		ability FarmingCommand, no Animals/Crafting/Cooking/Constructing/Mining
+IdeoRole_ProductionSpecialist	production specialist	Ideology	IdeoRole	Medium	HumanPrimacy			IdeoRoleApparelRequirementNotMet -4		ability ProductionCommand, no ManualDumb/Animals/Cooking/PlantWork/Mining
+IdeoRole_ResearchSpecialist	research specialist	Ideology	IdeoRole	Medium	Transhumanist			IdeoRoleApparelRequirementNotMet -4		ability ResearchCommand, no ManualDumb/Animals/Cooking/PlantWork/Mining
+IdeoRole_ShootingSpecialist	shooting specialist	Ideology	IdeoRole	Medium	Raider/Supremacist			IdeoRoleApparelRequirementNotMet -4		ability MarksmanCommand, no Crafting/Cooking/PlantWork/Mining/Constructing
+Indoors_Acceptable	preferred	Ideology	Indoors	Medium	Tunneler/Shipborn					
+Inhumanizing_Required	required	Anomaly	Inhumanizing	High				Inhumanizing_Required_Human -8		
+InsectMeatEating_Loved	loved	Ideology	InsectMeat	Medium	Tunneler			AteInsectMeat_Loved 6; AteInsectMeatAsIngredient_Loved 6		
+KillingInnocentAnimals_Abhorrent	abhorrent	Ideology	KillingInnocentAnimals	High	NaturePrimacy/AnimalPersonhood	HumanPrimacy		KilledInnocentAnimal_Know_Abhorrent opinion -15; KilledInnocentAnimal_Know_Abhorrent_Mood -4	KilledInnocentAnimal	
+KillingInnocentAnimals_Disapproved	disapproved	Ideology	KillingInnocentAnimals	Medium	NaturePrimacy/AnimalPersonhood	HumanPrimacy		KilledInnocentAnimal_Disapproved -5; KilledInnocentAnimal_Know_Disapproved opinion -5; KilledInnocentAnimal_Know_Disapproved_Mood -1		
+KillingInnocentAnimals_Horrible	horrible	Ideology	KillingInnocentAnimals	High	NaturePrimacy/AnimalPersonhood	HumanPrimacy		KilledInnocentAnimal_Horrible -15; KilledInnocentAnimal_Know_Horrible opinion -10; KilledInnocentAnimal_Know_Horrible_Mood -2		
+Lovin_FreeApproved	free and approved	Ideology	Lovin	Medium	Individualist			Lovin_Know_Approved opinion 5		
+Lovin_Horrible	horrible	Ideology	Lovin	High	PainIsVirtue			GotLovin_Abhorrent -30; Lovin_Know_Abhorrent opinion -20; GotLovin_Disapproved -5; Lovin_Know_Disapproved opinion -5	SharedBed_NonSpouse	
+Lovin_Prohibited	prohibited	Ideology	Lovin	High	PainIsVirtue			GotLovin_Abhorrent -30; Lovin_Know_Abhorrent opinion -20	SharedBed	
+Lovin_SpouseOnly_Mild	spouse only (mild)	Ideology	Lovin	Low				GotLovin_Disapproved -5; Lovin_Know_Disapproved opinion -5	SharedBed_NonSpouse	
+Lovin_SpouseOnly_Moderate	spouse only (moderate)	Ideology	Lovin	Low				GotLovin_Horrible -15; Lovin_Know_Horrible opinion -10	SharedBed_NonSpouse	
+Lovin_SpouseOnly_Strict	spouse only (strict)	Ideology	Lovin	Low				GotLovin_Abhorrent -30; Lovin_Know_Abhorrent opinion -20	SharedBed_NonSpouse	
+MeatEating_Abhorrent	abhorrent	Ideology	MeatEating	High				AteMeat_Abhorrent -24; AteMeat_Know_Abhorrent opinion -15		
+MeatEating_Disapproved	disapproved	Ideology	MeatEating	Medium				AteMeat_Disapproved -4; AteMeat_Know_Disapproved opinion -5		
+MeatEating_Horrible	horrible	Ideology	MeatEating	High				AteMeat_Horrible -12; AteMeat_Know_Horrible opinion -10		
+MeatEating_NonMeat_Abhorrent	vegetarian abhorrent	Ideology	MeatEating	High		AnimalPersonhood		AteNonMeat_Abhorrent -16; AteNonMeat_Know_Abhorrent opinion -15		
+MeatEating_NonMeat_Disapproved	vegetarian disliked	Ideology	MeatEating	Medium		AnimalPersonhood		AteNonMeat_Disapproved -4; AteNonMeat_Know_Disapproved opinion -5		
+MeatEating_NonMeat_Horrible	vegetarian hated	Ideology	MeatEating	High		AnimalPersonhood		AteNonMeat_Horrible -10; AteNonMeat_Know_Horrible opinion -10		
+MiningYield_High	high	Ideology	MiningYield	Medium	Tunneler		MiningYield +0.1			
+Mining_Disapproved	disapproved	Ideology	Mining	Medium	NaturePrimacy	HumanPrimacy/Tunneler		Mined_Disapproved -3; MineableDestroyed_Disapproved -3; Mined_Know_Disapproved opinion -5; Mined_Know_Disapproved_Mood -1		
+Mining_Horrible	horrible	Ideology	Mining	High	NaturePrimacy	HumanPrimacy/Tunneler		Mined_Horrible -20; MineableDestroyed_Horrible -20; Mined_Know_Horrible opinion -10; Mined_Know_Horrible_Mood -2		
+Mining_Prohibited	prohibited	Ideology	Mining	High	NaturePrimacy	HumanPrimacy/Tunneler		MineableDestroyed_Prohibited -40; Mined_Know_Prohibited opinion -15; Mined_Know_Prohibited_Mood -4	Mined	
+NeuralSupercharge_Preferred	preferred	Ideology	NeuralSupercharge	Medium	Transhumanist			NeedNeuralSupercharge -6		
+NobleDespisedWeapons	noble and despised	Ideology	Weapons	Medium				KillWithNobleWeapon 3; UsedDespisedWeapon -5; WieldingNobleOrDespisedWeapon 3/-5		
+Nomadic_Preferred	desired	Odyssey	Nomadic	Medium			CaravanBonusSpeedFactor +0.3	ResettledRecently 4/2/-3/-6		
+Nudity_Female_CoveringAnythingButGroinDisapproved	pants at most	Ideology	Nudity_Female	High				AnyBodyPartButGroinCovered_Disapproved_Female -4; AnyBodyPartButGroinCovered_Disapproved_Social_Female opinion -5; GroinUncovered_Disapproved_Female -4; GroinUncovered_Disapproved_Social_Female opinion -10		
+Nudity_Female_Mandatory	fully nude	Ideology	Nudity_Female	High	MaleSupremacy			AnyBodyPartCovered_Disapproved_Female -4; AnyBodyPartCovered_Disapproved_Social_Female opinion -5		
+Nudity_Female_NoRules	no rules	Ideology	Nudity_Female	Low	Individualist					
+Nudity_Female_UncoveredGroinChestHairOrFaceDisapproved	totally covered	Ideology	Nudity_Female	High	MaleSupremacy			GroinChestHairOrFaceUncovered_Disapproved_Female -4; GroinChestHairOrFaceUncovered_Disapproved_Social_Female opinion -10		
+Nudity_Female_UncoveredGroinChestOrHairDisapproved	pants, shirt, and hat	Ideology	Nudity_Female	Medium	MaleSupremacy			GroinChestOrHairUncovered_Disapproved_Female -4; GroinChestOrHairUncovered_Disapproved_Social_Female opinion -10		
+Nudity_Female_UncoveredGroinDisapproved	pants	Ideology	Nudity_Female	Low				GroinUncovered_Disapproved_Female -4; GroinUncovered_Disapproved_Social_Female opinion -10		
+Nudity_Female_UncoveredGroinOrChestDisapproved	pants and shirt	Ideology	Nudity_Female	Low				GroinOrChestUncovered_Disapproved_Female -4; GroinOrChestUncovered_Disapproved_Social_Female opinion -10		
+Nudity_Male_CoveringAnythingButGroinDisapproved	pants at most	Ideology	Nudity_Male	High				AnyBodyPartButGroinCovered_Disapproved_Male -4; AnyBodyPartButGroinCovered_Disapproved_Social_Male opinion -5; GroinUncovered_Disapproved_Male -4; GroinUncovered_Disapproved_Social_Male opinion -10		
+Nudity_Male_Mandatory	fully nude	Ideology	Nudity_Male	High	FemaleSupremacy			AnyBodyPartCovered_Disapproved_Male -4; AnyBodyPartCovered_Disapproved_Social_Male opinion -5		
+Nudity_Male_NoRules	no rules	Ideology	Nudity_Male	Low	Individualist					
+Nudity_Male_UncoveredGroinChestHairOrFaceDisapproved	totally covered	Ideology	Nudity_Male	High	FemaleSupremacy			GroinChestHairOrFaceUncovered_Disapproved_Male -4; GroinChestHairOrFaceUncovered_Disapproved_Social_Male opinion -10		
+Nudity_Male_UncoveredGroinChestOrHairDisapproved	pants, shirt, and hat	Ideology	Nudity_Male	Medium	FemaleSupremacy			GroinChestOrHairUncovered_Disapproved_Male -4; GroinChestOrHairUncovered_Disapproved_Social_Male opinion -10		
+Nudity_Male_UncoveredGroinDisapproved	pants	Ideology	Nudity_Male	Low				GroinUncovered_Disapproved_Male -4; GroinUncovered_Disapproved_Social_Male opinion -10		
+Nudity_Male_UncoveredGroinOrChestDisapproved	pants and shirt	Ideology	Nudity_Male	Low				GroinOrChestUncovered_Disapproved_Male -4; GroinOrChestUncovered_Disapproved_Social_Male opinion -10		
+NutrientPasteEating_DontMind	don't mind	Ideology	NutrientPasteEating	Low	Transhumanist/Inhuman/Shipborn					
+OrganUse_Abhorrent	totally abhorrent	Ideology	OrganUse	Medium	FleshPurity			HarvestedOrgan_Abhorrent -30; HarvestedOrgan_Know_Abhorrent opinion -30; HarvestedOrgan_Know_Abhorrent_Mood -10; TradedOrgan_Abhorrent -30; TradedOrgan_Know_Abhorrent opinion -30; TradedOrgan_Know_Abhorrent_Mood -4; InstalledOrgan_Abhorrent -30; InstalledOrgan_Know_Abhorrent opinion -15; InstalledOrgan_Know_Abhorrent_Mood -4		
+OrganUse_Acceptable	acceptable	Ideology	OrganUse	Low	Cannibal/Raider/Collectivist					
+OrganUse_HorribleNoSell	no harvest or sell	Ideology	OrganUse	Low	FleshPurity			HarvestedOrgan_Horrible -15; HarvestedOrgan_Know_Horrible opinion -20; HarvestedOrgan_Know_Horrible_Mood -4; SoldOrgan_Disapproved -8; SoldOrgan_Know_Horrible_Mood -2; SoldOrgan_Know_Disapproved opinion -10		
+OrganUse_HorribleSellOK	no harvest	Ideology	OrganUse	Low	Cannibal/Raider/Collectivist			HarvestedOrgan_Horrible -15; HarvestedOrgan_Know_Horrible opinion -20; HarvestedOrgan_Know_Horrible_Mood -4		
+Pain_Idealized	idealized	Ideology	Pain	Medium	PainIsVirtue/Guilty			Pain_Idealized 3/5/7/9		
+PreferredXenotype	preferred	Biotech	PreferredXenotypes	Medium				PreferredXenotype opinion 10/opinion -30; PreferredXenotypeMakeup 2/-2/-3/-4; SelfDislikedXenotype -6	BecomeNonPreferredXenotype	
+Proselytizing_Frequently	frequent	Ideology	Proselytizing	Medium	Proselytizer		SocialIdeoSpreadFrequencyFactor x7			
+Proselytizing_Occasionally	occasional	Ideology	Proselytizing	Low	Proselytizer		SocialIdeoSpreadFrequencyFactor x3			
+Proselytizing_Sometimes	sometimes	Ideology	Proselytizing	Low	Proselytizer		SocialIdeoSpreadFrequencyFactor x5			
+PsychicRituals_Abhorrent	abhorrent	Anomaly	PsychicRituals	High				PsychicRitualPerformed_Abhorrent -4; InvolvedInPsychicRitual_Abhorrent -12; InvolvedInPsychicRitual_Social_Abhorrent opinion -20	InvolvedInPsychicRitual	
+PsychicRituals_Disapproved	disapproved	Anomaly	PsychicRituals	Medium			PsychicRitualQualityOffset -0.1	PsychicRitualPerformed_Disapproved -2; InvolvedInPsychicRitual_Disapproved -6; InvolvedInPsychicRitual_Social_Disapproved opinion -10		
+PsychicRituals_Exalted	exalted	Anomaly	PsychicRituals	Medium			PsychicRitualQualityOffset +0.1	InvolvedInPsychicRitual_Exalted 3; InvolvedInPsychicRitual_Social_Exalted opinion 10; NoPsychicRituals -3		
+Raiding_Required	required	Ideology	Raiding	High			WorkSpeedGlobal -0.16	RecentConquest_Required 12/-12; ParticipatedInRaid_Required 6		
+Raiding_Respected	respected	Ideology	Raiding	High			WorkSpeedGlobal -0.08	RecentConquest_Respected 6/-6; ParticipatedInRaid_Respected 3		
+Ranching_Central	central	Ideology	Ranching	Medium	Rancher		AnimalProductsSellImprovement +0.1, PlantWorkSpeed x0.70, TameAnimalChance x1.2, AnimalGatherYield x1.2, ButcheryFleshEfficiency x1.2, AnimalsLearningFactor x2.0	Ranching_Central_AnimalMassPerCapita -3/-2/-1/1/2/3; Ranching_SowedPlant -4		
+Research_ExtremelySlow	extremely slow	Ideology	Research	High			ResearchSpeed x0.25			
+Research_Fast	fast	Ideology	Research	Low			ResearchSpeed x1.25			
+Research_None	not allowed	Ideology	Research	High					Researching	
+Research_Normal	normal	Ideology	Research	Low						
+Research_Slow	slow	Ideology	Research	Medium			ResearchSpeed x0.75			
+Research_VeryFast	very fast	Ideology	Research	Medium			ResearchSpeed x1.5			
+Research_VerySlow	very slow	Ideology	Research	High			ResearchSpeed x0.5			
+RoughLiving_Welcomed	welcomed	Ideology	RoughLiving	Medium	TreeConnection/PainIsVirtue					
+Scarification_Extreme	extreme	Ideology	Scarification	High	PainIsVirtue			Scarification_Extreme 3/-3/-3; Scarification_Extreme_Opinion opinion 10/opinion -10/opinion -5; ScarificationCeremony_Self_Extreme 6		
+Scarification_Heavy	heavy	Ideology	Scarification	High	PainIsVirtue			Scarification_Heavy 2/-2/-2; Scarification_Heavy_Opinion opinion 5/opinion -5/opinion -3; ScarificationCeremony_Self_Heavy 5		
+Scarification_Horrible	horrible	Ideology	Scarification	Low		PainIsVirtue		ScarificationCeremony_Know_Horrible -2		
+Scarification_Minor	minor	Ideology	Scarification	Medium	PainIsVirtue			Scarification_Minor 1/-1/-1; Scarification_Minor_Opinion opinion 3/opinion -3/opinion -2; ScarificationCeremony_Self_Minor 3		
+Skullspike_Desired	desired	Ideology	Skullspike	Low	PainIsVirtue/Supremacist/Raider			Skullspike_Desired 1/2/3		
+Skullspike_Disapproved	disapproved	Ideology	Skullspike	Low		PainIsVirtue/Supremacist/Raider		Skullspike_Disapproved -1/-2/-3		
+SlabBed_Preferred	preferred	Ideology	SlabBed	Medium	PainIsVirtue			SlabBed_Preferred 2		
+Slavery_Abhorrent	abhorrent	Ideology	Slavery	Low	Guilty/Individualist	Raider		Slavery_Abhorrent_SlavesInColony -3; SoldSlave_Know_Abhorrent opinion -20; EnslavedPrisoner_Know_Abhorrent opinion -20; SoldSlave_Know_Abhorrent_Mood -10	SoldSlave, EnslavedPrisoner	
+Slavery_Acceptable	acceptable	Ideology	Slavery	Low						
+Slavery_Disapproved	disapproved	Ideology	Slavery	Low	Guilty/Individualist	Raider		Slavery_Disapproved_SlavesInColony -1; SoldSlave_Disapproved -5; EnslavedPrisoner_Disapproved -5; SoldSlave_Know_Disapproved opinion -5; EnslavedPrisoner_Know_Disapproved opinion -5; SoldSlave_Know_Disapproved_Mood -2; EnslavedPrisoner_Know_Disapproved_Mood -2		
+Slavery_Honorable	honorable	Ideology	Slavery	High	Supremacist/Collectivist/PainIsVirtue	Guilty/Individualist		Slavery_Honorable_SlavesInColony 1; Slavery_Honorable_NoSlavesInColony -2; SoldSlave_Honorable 4; EnslavedPrisoner_Honorable 4; SoldSlave_Know_Honorable opinion 10; EnslavedPrisoner_Know_Honorable opinion 10; SoldSlave_Know_Honorable_Mood 2; EnslavedPrisoner_Know_Honorable_Mood 2		
+Slavery_Horrible	horrible	Ideology	Slavery	Low	Guilty/Individualist	Raider		Slavery_Horrible_SlavesInColony -2; SoldSlave_Horrible -10; EnslavedPrisoner_Horrible -10; SoldSlave_Know_Horrible opinion -10; EnslavedPrisoner_Know_Horrible opinion -10; SoldSlave_Know_Horrible_Mood -3; EnslavedPrisoner_Know_Horrible_Mood -3		
+SleepAccelerator_Preferred	preferred	Ideology	SleepAccelerator	Medium	Transhumanist			SleptUsingSleepAccelerator 3		
+SpaceHabitat_Preferred	preferred	Odyssey	SpaceHabitat	Medium				SpaceHabitat_Mood -2/4		
+SpouseCount_Female_MaxFour	four or fewer	Ideology	SpouseCount_Female	Medium	FemaleSupremacy				GotMarried_SpouseCount_FiveOrMore	
+SpouseCount_Female_MaxThree	three or fewer	Ideology	SpouseCount_Female	Medium	FemaleSupremacy				GotMarried_SpouseCount_Four, GotMarried_SpouseCount_FiveOrMore	
+SpouseCount_Female_MaxTwo	two or fewer	Ideology	SpouseCount_Female	Medium	FemaleSupremacy				GotMarried_SpouseCount_Three, GotMarried_SpouseCount_Four, GotMarried_SpouseCount_FiveOrMore	
+SpouseCount_Female_Unlimited	unlimited	Ideology	SpouseCount_Female	Medium	FemaleSupremacy					
+SpouseCount_Male_MaxFour	four or fewer	Ideology	SpouseCount_Male	Medium	MaleSupremacy				GotMarried_SpouseCount_FiveOrMore	
+SpouseCount_Male_MaxThree	three or fewer	Ideology	SpouseCount_Male	Medium	MaleSupremacy				GotMarried_SpouseCount_Four, GotMarried_SpouseCount_FiveOrMore	
+SpouseCount_Male_MaxTwo	two or fewer	Ideology	SpouseCount_Male	Medium	MaleSupremacy				GotMarried_SpouseCount_Three, GotMarried_SpouseCount_Four, GotMarried_SpouseCount_FiveOrMore	
+SpouseCount_Male_Unlimited	unlimited	Ideology	SpouseCount_Male	Medium	MaleSupremacy					
+Temperature_Tough	tough	Ideology	Temperature	Medium	TreeConnection/PainIsVirtue/Shipborn					
+TreeCutting_Disapproved	disapproved	Ideology	TreeCutting	Medium	NaturePrimacy	HumanPrimacy		CutTree_Disapproved -5; CutTree_Know_Disapproved opinion -3; CutTree_Know_Disapproved_Mood -1; MinifiedTreeDied_Know_Disapproved_Mood -1		
+TreeCutting_Horrible	horrible	Ideology	TreeCutting	High	NaturePrimacy	HumanPrimacy		CutTree_Horrible -10; CutTree_Know_Horrible opinion -5; CutTree_Know_Horrible_Mood -2; MinifiedTreeDied_Know_Horrible_Mood -2		
+TreeCutting_Prohibited	prohibited	Ideology	TreeCutting	High	NaturePrimacy	HumanPrimacy		CutTree_Know_Prohibited opinion -10; CutTree_Know_Prohibited_Mood -4; MinifiedTreeDied_Know_Prohibited_Mood -4	CutTree	
+Trees_Desired	desired	Ideology	Trees	Medium	TreeConnection			TreesDesired 9/8/7/6/5/4/3/2/4/2/-1/-2/-3/-4/-5; TreeDensityReduced -2/-5/-8/-10/-13/-16/-20		
+VoidStudy_Efficient	efficient	Anomaly	VoidStudy	Low			StudyEfficiency x1.25			
+VoidStudy_Inefficient	inefficient	Anomaly	VoidStudy	Low			StudyEfficiency x0.75			
+VoidStudy_VeryEfficient	very efficient	Anomaly	VoidStudy	Medium			StudyEfficiency x1.5			
+VoidStudy_VeryInefficient	very inefficient	Anomaly	VoidStudy	Medium			StudyEfficiency x0.5			
+WorkDrive_Tripled	tripled	Ideology	WorkDrive	Low	Collectivist					

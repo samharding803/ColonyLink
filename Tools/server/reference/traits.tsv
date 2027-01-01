@@ -1,0 +1,74 @@
+defName	degree	label	dlc	statEffects	skillGains
+Abrasive	0	abrasive	Core	CertaintyLossFactor x0.5	
+AnnoyingVoice	0	annoying voice	Core		
+Ascetic	0	ascetic	Core	CertaintyLossFactor x0.5	
+Asexual	0	asexual	Core		
+Beauty	2	beautiful	Core	PawnBeauty 2	
+Beauty	1	pretty	Core	PawnBeauty 1	
+Beauty	-1	ugly	Core	PawnBeauty -1	
+Beauty	-2	staggeringly ugly	Core	PawnBeauty -2	
+Bisexual	0	bisexual	Core		
+Bloodlust	0	bloodlust	Core		
+BodyMastery	0	body mastery	Anomaly		
+BodyPurist	0	body purist	Core		
+Brawler	0	brawler	Core	MeleeHitChance 4	Melee 4, Shooting -10
+Cannibal	0	cannibal	Core		
+CreepyBreathing	0	creepy breathing	Core		
+Delicate	0	delicate	Biotech	IncomingDamageFactor x1.15	
+DislikesMen	0	misandrist	Core		
+DislikesWomen	0	misogynist	Core		
+Disturbing	0	disturbing	Anomaly		
+DrugDesire	2	chemical fascination	Core		
+DrugDesire	1	chemical interest	Core		
+DrugDesire	-1	teetotaler	Core		
+FastLearner	0	fast learner	Core	GlobalLearningFactor 0.75	
+Gay	0	gay	Core		
+Gourmand	0	gourmand	Core		Cooking 4
+GreatMemory	0	great memory	Core		
+Greedy	0	greedy	Core		
+Immunity	1	super-immune	Core	ImmunityGainSpeed 0.30	
+Immunity	-1	sickly	Core		Medicine 4
+Industriousness	2	industrious	Core	WorkSpeedGlobal 0.35	
+Industriousness	1	hard worker	Core	WorkSpeedGlobal 0.20	
+Industriousness	-1	lazy	Core	WorkSpeedGlobal -0.20	
+Industriousness	-2	slothful	Core	WorkSpeedGlobal -0.35	
+Jealous	0	jealous	Core		
+Joyous	0	joyous	Anomaly		
+Kind	0	kind	Core	CertaintyLossFactor x2	
+Masochist	0	masochist	Core		
+NaturalMood	2	sanguine	Core		
+NaturalMood	1	optimist	Core		
+NaturalMood	-1	pessimist	Core		
+NaturalMood	-2	depressive	Core		
+Nerves	2	iron-willed	Core	MentalBreakThreshold -0.18, CertaintyLossFactor x0.25	
+Nerves	1	steadfast	Core	MentalBreakThreshold -0.09, CertaintyLossFactor x0.5	
+Nerves	-1	nervous	Core	MentalBreakThreshold 0.08, CertaintyLossFactor x2	
+Nerves	-2	volatile	Core	MentalBreakThreshold 0.15, CertaintyLossFactor x3	
+Neurotic	1	neurotic	Core	WorkSpeedGlobal 0.20, MentalBreakThreshold 0.08	
+Neurotic	2	very neurotic	Core	WorkSpeedGlobal 0.40, MentalBreakThreshold 0.14	
+NightOwl	0	night owl	Core		
+Nimble	0	nimble	Core	MeleeDodgeChance 15, PawnTrapSpringChance x0.1	
+Nudist	0	nudist	Core		
+Occultist	0	occultist	Anomaly	StudyEfficiency 1, EntityStudyRate 0.5	
+PerfectMemory	0	perfect memory	Anomaly		
+PsychicSensitivity	2	psychically hypersensitive	Core	PsychicSensitivity 0.8	
+PsychicSensitivity	1	psychically sensitive	Core	PsychicSensitivity 0.4	
+PsychicSensitivity	-1	psychically dull	Core	PsychicSensitivity -0.5	
+PsychicSensitivity	-2	psychically deaf	Core	PsychicSensitivity -1	
+Psychopath	0	psychopath	Core	CertaintyLossFactor x0.5	
+Pyromaniac	0	pyromaniac	Core		
+QuickSleeper	0	quick sleeper	Core	RestRateMultiplier 0.50	
+Recluse	0	recluse	Biotech		
+ShootingAccuracy	1	careful shooter	Core	AimingDelayFactor 0.25, ShootingAccuracyPawn 5	
+ShootingAccuracy	-1	trigger-happy	Core	AimingDelayFactor -0.5, ShootingAccuracyPawn -5	
+SlowLearner	0	slow learner	Core	GlobalLearningFactor -0.75, CertaintyLossFactor x0.5	
+SpeedOffset	-1	slowpoke	Core	MoveSpeed -0.2	
+SpeedOffset	1	fast walker	Core	MoveSpeed 0.2	
+SpeedOffset	2	jogger	Core	MoveSpeed 0.4	
+TooSmart	0	too smart	Core	GlobalLearningFactor 0.75, MentalBreakThreshold 0.12, CertaintyLossFactor x0.5	
+TorturedArtist	0	tortured artist	Core		
+Tough	0	tough	Core	IncomingDamageFactor x0.5	
+Transhumanist	0	body modder	Core		
+Undergrounder	0	undergrounder	Core		
+VoidFascination	0	void fascination	Anomaly		
+Wimp	0	wimp	Core	PainShockThreshold -0.50, CertaintyLossFactor x2	

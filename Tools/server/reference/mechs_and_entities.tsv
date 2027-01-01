@@ -1,0 +1,42 @@
+defName	label	dlc	kind	combatPower	bodySize	healthScale	moveSpeed	sharp	blunt	heat	attacks	weapon	abilities	bandwidth	work	gestateFrom	gestationCycles	research	containment	bioferriteDensity	value
+Bulbfreak	bulbfreak	Anomaly	Fleshbeast	360	3.5	0.3	3.8				tentacle 7 per 2s; tentacle 7 per 2s; tentacle 7 per 2s; tentacle 7 per 2s; tentacle 7 per 2s; head 3 per 2s								75	2	
+Chimera	chimera	Anomaly	EntityFlesh	135	2.15	3	3.6				left claw 17 per 2s; right claw 17 per 2s; Bite 23.6 per 2.6s; head 11 per 2s								70	1.5	
+Devourer	devourer	Anomaly	EntityFlesh	250	4	7.2	3.5	0.5	0.3	0.2	left fin 8 per 2s; right fin 8 per 2s; teeth 15 per 2.5s		ConsumeLeap_Devourer						90	1	
+Dreadmeld	dreadmeld	Anomaly	Fleshbeast	650	5	10	1.5				left spike 14 per 2s; right spike 14 per 2s; head 3 per 2s										
+Drone_Hunter	hunter drone	Odyssey	Drone	75	0.7	0.35	3.4	0.25	0.05	1.50	shell spike 6 per 2.6s										1200
+Drone_Sentry	sentry drone	Odyssey	Drone	75	1	1.3	2.9	0.45	0.15	1.50	shell spike 6 per 2.6s	SentryDroneGunShortRange									1200
+Drone_Wasp	wasp	Odyssey	Drone	25	0.25	0.35	5.8	0.25	0.05	1.50	stinger 6 per 2.4s										1200
+Fingerspike	fingerspike	Anomaly	Fleshbeast	25	0.6	0.5	5.1				spike 7 per 2s; head 3 per 2s		SpikeLaunch_Fingerspike						20	2	
+FleshmassNucleus	fleshmass nucleus	Anomaly	EntityMechanical	100	1	1	0	1.00	1.00	2.00										3	
+Gorehulk	gorehulk	Anomaly	EntityFlesh	75	2	1.25	3.25				left flesh club 3 per 1.5s; right flesh club 3 per 1.5s; head 3 per 2s		SpineLaunch_Gorehulk						60	1.5	
+Mech_Agrihand	agrihand	Biotech	Mechanoid Light	10	0.7		3.4	0.20	0.10	2.00	head 6 per 2.6s; right blade 8 per 2s			1	PlantCutting/Growing	50 of Steel; 1 of SubcoreBasic	1	BasicMechtech			800
+Mech_Apocriton	apocriton	Biotech	Mechanoid UltraHeavy	600	1.0	5.2	3.2	0.75	0.40	2.00	head 9 per 2.6s	MechanoidGunToxicNeedle	LongjumpMech/ResurrectionMech								1600
+Mech_CentipedeBlaster	centipede blaster	Core	Mechanoid Heavy	400	3.0	4.32	1.9	0.72	0.22	2.00	head 17 per 2.6s	ChargeBlasterHeavyGun		4		255 of Steel; 355 of Plasteel; 8 of ComponentIndustrial; 1 of SubcoreHigh	6	UltraMechtech			1200
+Mech_CentipedeBurner	centipede burner	Core	Mechanoid Heavy	400	3.0	4.32	1.9	0.72	0.22	2.00	head 17 per 2.6s	InfernoCannonGun		4		255 of Steel; 255 of Plasteel; 8 of ComponentIndustrial; 1 of SubcoreHigh	6	HighMechtech			1200
+Mech_CentipedeGunner	centipede gunner	Core	Mechanoid Heavy	400	3.0	4.32	1.9	0.72	0.22	2.00	head 17 per 2.6s	Minigun		4		255 of Steel; 255 of Plasteel; 8 of ComponentIndustrial; 1 of SubcoreHigh	6	HighMechtech			1200
+Mech_Centurion	centurion	Biotech	Mechanoid UltraHeavy	250	3.6	3	1.6	0.75	0.25	2.00	head 12 per 2s			5		300 of Steel; 200 of Plasteel; 2 of ComponentSpacer; 1 of PowerfocusChip; 1 of SubcoreHigh	12	UltraMechtech			1600
+Mech_Cleansweeper	cleansweeper	Biotech	Mechanoid Light	10	0.3		3.4	0.20	0.10	2.00	head 6 per 2.6s			1	Cleaning	50 of Steel; 1 of SubcoreBasic	1	BasicMechtech			800
+Mech_Constructoid	constructoid	Biotech	Mechanoid Light	10	0.7		3.4	0.20	0.10	2.00	head 6 per 2.6s; torso 10 per 2.9s			1	Construction	50 of Steel; 1 of SubcoreBasic	1	BasicMechtech			800
+Mech_Cyclops	cyclops	Odyssey	Mechanoid Medium	110	1.0	0.9	4.5	0.40	0.20	2.00	front left leg 12.0 per 2s; front right leg 12.0 per 2s; head 8.5 per 2s	WeaponBeamRepeater		2		120 of Steel; 40 of Plasteel; 5 of ComponentIndustrial; 1 of SubcoreRegular	2	StandardMechtech			1200
+Mech_Diabolus	diabolus	Biotech	Mechanoid UltraHeavy	500	4	4.5	2.4	0.75	0.25	2.00	head 18 per 2.6s	HellsphereCannonGun	FireBurst	5		300 of Steel; 300 of Plasteel; 2 of SignalChip; 1 of SubcoreHigh	12	HighMechtech			1600
+Mech_Fabricor	fabricor	Biotech	Mechanoid Light	10	0.7		3.4	0.20	0.10	2.00	head 6 per 2.6s			1	Crafting/Smithing/Tailoring/Cooking/Research	100 of Steel; 1 of SubcoreHigh	1	HighMechtech			800
+Mech_Lancer	lancer	Core	Mechanoid Medium	190	1.0	0.72	4.7	0.40	0.20	2.00	left fist 12.0 per 2s; right fist 12.0 per 2s; head 8.5 per 2s	MechanoidGunMedium		3		75 of Steel; 75 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	2	HighMechtech			1200
+Mech_Legionary	legionary	Biotech	Mechanoid Medium	150	1.0	0.72	4.3	0.40	0.20	2.00	left fist 12.0 per 2s; right fist 12.0 per 2s; head 8.5 per 2s	MechanoidGunNeedleLauncher		2		100 of Plasteel; 6 of ComponentIndustrial; 1 of SubcoreHigh	4	UltraMechtech			1200
+Mech_Lifter	lifter	Biotech	Mechanoid Light	10	0.7		2.8	0.20	0.10	2.00	head 6 per 2.6s			1	Hauling	50 of Steel; 1 of SubcoreBasic	1	BasicMechtech			800
+Mech_Militor	militor	Biotech	Mechanoid Light	45	0.7		3.8	0.20	0.10	2.00	head 6 per 2.6s	MechanoidGunShortRange		1		50 of Steel; 1 of SubcoreBasic	1	BasicMechtech			800
+Mech_Paramedic	paramedic	Biotech	Mechanoid Light	10	0.7		3.8	0.20	0.10	2.00	head 6 per 2.6s		FirefoampopMech/LongjumpMechLauncher	1	Doctor/Firefighter	100 of Steel; 1 of SubcoreHigh	1	HighMechtech			800
+Mech_Pikeman	pikeman	Core	Mechanoid Medium	110	1.0	0.85	2.5	0.40	0.20	2.00	front left leg 12.0 per 2s; front right leg 12.0 per 2s; head 8.5 per 2s	MechanoidGunLongRange		2		100 of Steel; 40 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	2	StandardMechtech			1200
+Mech_Scorcher	scorcher	Biotech	Mechanoid Medium	75	1.0	0.7	4.5	0.40	0.20	2.00	front left leg 12.0 per 2s; front right leg 12.0 per 2s; head 8.5 per 2s	MechanoidGunMiniFlameblaster		1		80 of Steel; 32 of Plasteel; 3 of ComponentIndustrial; 1 of SubcoreRegular	2	StandardMechtech			1200
+Mech_Scyther	scyther	Core	Mechanoid Medium	150	1.0	1.32	4.7	0.40	0.20	2.00	left blade 20 per 2s; right blade 20 per 2s; head 9 per 2s			2		75 of Steel; 75 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	2	StandardMechtech			1200
+Mech_Termite	termite	Core	Mechanoid Medium		1.6	2.16	2.1	0.56	0.22	2.00	head 17 per 2.6s										1200
+Mech_Tesseron	tesseron	Biotech	Mechanoid Medium	150	1.0	0.72	4.7	0.40	0.20	2.00	left fist 12.0 per 2s; right fist 12.0 per 2s; head 8.5 per 2s	BeamGraserGun		3		110 of Plasteel; 7 of ComponentIndustrial; 1 of SubcoreHigh	4	UltraMechtech			1200
+Mech_Tunneler	tunneler	Biotech	Mechanoid Heavy	250	3.5	1.5	1.9	0.80	0.40	2.00	left power claw 22 per 2.9s; right power claw 22 per 2.9s		SmokepopMech	3	Mining	150 of Steel; 75 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	4	StandardMechtech			1200
+Mech_WarUrchin	war urchin	Biotech	Mechanoid Light	10	0.7	1.3	4.2	0.20	0.10	2.00	head 6 per 2.6s	MechanoidGunSpiner									800
+Mech_Warqueen	war queen	Biotech	Mechanoid UltraHeavy	600	4	5.2	1.6	0.75	0.25	2.00	head 4 per 2s			5		600 of Steel; 300 of Plasteel; 3 of ComponentSpacer; 1 of NanostructuringChip; 1 of SubcoreHigh	12	UltraMechtech			1600
+Metalhorror	metalhorror	Anomaly	EntityMechanical	300		0.6	5.5	0.5	0.5	0	left blade 20 per 2s; right blade 20 per 2s; head 9 per 2s								110	4	
+Nociosphere	nociosphere	Anomaly	EntityMechanical	800	3.6	10	0	1.00	1.00	2.00			EntitySkip/Heatspikes/FleshmelterBolt/AgonyPulse							2	
+Noctol	noctol	Anomaly	EntityFlesh	80	1	1.5	8	0.28	0.18		left claw 12.3 per 1.25s; right claw 12.3 per 1.25s; Bite 15 per 2s; head 9 per 2s								60	3	
+Revenant	revenant	Anomaly	EntityMechanical	300	1	10	3.2				head 3 per 2s								80	4	
+Sightstealer	sightstealer	Anomaly	EntityFlesh	70	0.8	0.75	4.83				left claw 7.0 per 2s; right claw 7.0 per 2s; head 3 per 2s								30	2	
+Toughspike	toughspike	Anomaly	Fleshbeast	70	1	1	4.3	0.2	0.16		left spike 7 per 2s; right spike 7 per 2s; head 3 per 2s		SpikeLaunch_Toughspike						50	2	
+Trispike	trispike	Anomaly	Fleshbeast	90	1	0.3	4.3				left spike 7 per 2s; right spike 7 per 2s; top spike 7 per 2s; head 3 per 2s		SpikeLaunch_Toughspike						40	2	

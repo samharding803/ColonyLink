@@ -1,0 +1,17 @@
+defName	label	dlc	offering	hours	cooldownHours	research	quality
+BloodRain	blood rain	Anomaly	70 Bioferrite	2	600	BloodRain	durationHoursFromQualityRange 3~16
+Brainwipe	brainwipe	Anomaly	1 Shard	6	480	Brainwipe	comaDurationDaysFromQualityCurve (0, 60) (0.5, 14) (1, 1)
+Chronophagy	chronophagy	Anomaly	20 Bioferrite	4	120	Chronophagy	yearsTransferredFromQualityRange 1~25; brainDamageFromAgeCurve (0, 1) (70, 1) (90, 5) (100, 8) (140, 10) (200, 200)
+ImbueDeathRefusal	imbue death refusal	Anomaly	1 Shard	6	360	DeathRefusal	skillOffsetPercentFromQualityCurve (0, -0.5) (0.5, -0.15) (0.75, -0.05) (1, -0.01)
+NeurosisPulse	neurosis pulse	Anomaly	30 Bioferrite	4	120	NeurosisPulse	durationDaysFromQualityCurve (0, 1) (0.5, 5) (0.75, 10) (1, 25)
+Philophagy	philophagy	Anomaly	1 Shard	4	120	Philophagy	brainDamageRange 3~5; xpTransferFromQualityCurve (0, 0.1) (0.5, 0.3) (0.9, 0.5) (1, 0.8)
+PleasurePulse	pleasure pulse	Anomaly	30 Bioferrite	4	120	PleasurePulse	durationDaysFromQualityCurve (0, 1) (0.5, 5) (0.75, 10) (1, 25)
+Psychophagy	psychophagy	Anomaly	20 Bioferrite	4	120	Psychophagy	effectDurationDaysFromQualityCurve (0, 10) (0.5, 30) (1, 120); brainDamageRange 3~5
+SkipAbduction	skip abduction	Anomaly		4			aiCastable true; playerCastable false; nonRequiredPawnsMayLeave true
+SkipAbductionPlayer	skip abduction	Anomaly	60 Bioferrite	2	240	SkipAbductionPlayer	comaDurationDaysFromQualityCurve (0, 30) (0.5, 10) (0.75, 5) (1, 0.4166)
+SummonAnimals	draw animals	Anomaly	10 Bioferrite	4	240	SummonAnimals	manhunterSpawnChanceFromQualityCurve (0, 0.75) (0.75, 0.1) (0.9, 0.05) (1, 0.01)
+SummonFleshbeasts	draw fleshbeasts	Anomaly		4			aiCastable true; playerCastable false; nonRequiredPawnsMayLeave true; fleshbeastPointsFromThreatPointsCurve (250, 100) (1000, 300) (5000, 600)
+SummonFleshbeastsPlayer	draw fleshbeasts	Anomaly	50 Bioferrite	2	120	SummonFleshbeastsPlayer	fleshbeastCombatPointsFromQualityCurve (0, 200) (0.7, 600) (0.9, 1200) (1, 2400)
+SummonPitGate	provoke pit gate	Anomaly	75 Bioferrite	6	1080	SummonPitGate	combatPointMultiplierFromQualityRange 0.5~1.25
+SummonShamblers	draw shamblers	Anomaly	20 Bioferrite	2	120	SummonShamblers	combatPointsFromQualityRange 200~2500
+VoidProvocation	void provocation	Anomaly		2	120	BasicPsychicRituals	psychicShockChanceFromQualityCurve (0, 0.9) (0.5, 0.25) (0.9, 0.05) (1, 0.01); darkPsychicShockDurarionHoursRange 2~4; incidentDelayHoursRange 2~4

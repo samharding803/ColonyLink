@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Colony Link</name>
+  <author>Sam</author>
+  <packageId>sam.colonylink</packageId>
+  <modVersion>1.9.5</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <description>Lets an AI assistant on your own computer, such as Claude or ChatGPT, see your colony and help run it, only doing what a player could do by hand. Adds a chat window to the game, and shows the names of your plans on the map. It cannot spawn things or use developer tools, never shows the assistant what you cannot see, and adds nothing to your save. Setup steps are in Tools/SETUP.txt.</description>
+</ModMetaData>

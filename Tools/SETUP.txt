@@ -1,0 +1,79 @@
+COLONY LINK - SETUP
+
+1. The mod
+   In RimWorld, open Mods and turn on Harmony and Colony Link. Restart the game.
+   Try it on a throwaway colony first.
+
+2a. Use it from the Claude desktop app
+   Open colony-link.mcpb and install it.
+
+2b. Use it from the ChatGPT desktop app
+   Settings > MCP servers > add a server, type STDIO.
+   Command:   node
+   Argument:  the full path of Tools\server\index.js in this folder
+   The ChatGPT website alone cannot do this.
+
+3. The chat window inside the game
+   Needs Node.js, plus one or both of these, each signed in once:
+     Claude Code  (open a command window, type: claude)
+     Codex        (open a command window, type: codex)
+   In the game, press Chat at the bottom and write something. The mod starts the helper by itself and closes it with the game.
+   To start it by hand instead, turn that off in the mod settings and double-click "Start chat helper.bat".
+   The switch at the top picks Claude or ChatGPT.
+   Long chats start fresh by themselves and keep the colony's notes and the last things said. Type /new to do it at once.
+   You can put notes about your colony in Tools\colony notes.md.
+   Alerts at the top of the chat has a switch for each kind of trouble it warns you about. The mod watches by itself and uses
+   nothing of your plan. Press Ask advice when you want the assistant to look at it. "Advice without asking" under Alerts
+   makes it do that by itself, which uses your plan. Nothing is sent before you write in the chat for the first time.
+   The assistant's notes about each colony are in %LOCALAPPDATA%\ColonyLink\colonies on this computer.
+
+Standing orders
+   Ask for one in the chat, such as "keep 4 meals for each person" or "keep 300 wood". The mod then does it by itself and uses
+   nothing of your plan. Colony at the top of the chat has a switch for each.
+
+   For things you make to sell, say "sell everything above 20 of these": the mod tells you when a trader comes who buys it.
+
+Battle stations and replay
+   Send your people where they should stand and ask the chat to save it as battle stations. A button on the map sends
+   everyone there; Stand down lets them go. Ask the chat to make a button also change
+   where people may go, for example "when I press Kill box, put everyone on Safe zone". Drag the buttons by their left edge; they stay there. After a fight, Replay under Colony plays it again on the map.
+
+Work, weapons and goals
+   Under Colony in the chat window: "Keep the work well spread" sets work priorities by itself, Best weapons hands out the best
+   ones, and your goal shows its next step. You can ask the chat to change any of it. The switches that keep the assistant in
+   check are only in Options > Mod settings, and only you can change them.
+
+Practice copy
+   Ask for it in the chat, such as "let me practice a raid". After you click yes, your colony is saved and an exact copy opens, with
+   a sign at the top of the screen. Your real save is not written to from there, unless you save over it by hand.
+   The copy stays in your list of saves as "Practice - ..."; the next one takes its place.
+
+   To keep what you built in the copy and start from it again, say "keep this copy as it is".
+
+Deleting old saves
+   Ask for it in the chat, such as "delete my test saves". A window lists them; untick any you want to keep and click Yes.
+   They go to the Windows Recycle Bin. Commitment mode saves are never deleted this way.
+
+Base designs
+   Ask for a room, such as "a hospital for six next to the freezer". It appears on the map as a see-through drawing with its cost.
+   Nothing is ordered until you press Build or say so. Saved designs are in %LOCALAPPDATA%\ColonyLink\designs and work in every colony.
+
+   Ask for a base plan that grows, and later rooms get their place marked on the map. The mod tells you when the next one can start.
+
+Colony story
+   Off at first. Under Alerts, turn on "Write the colony's story": the assistant writes a chapter each season, which uses your plan.
+   Read opens the book. It is in %LOCALAPPDATA%\ColonyLink\stories.
+
+Built-in reference
+   Tools\server\reference holds game stats (RimWorld 1.7 and all five DLCs) and short notes on how things work. The assistant looks there by itself.
+   The notes are in our own words and link the RimWorld Wiki pages they come from.
+
+Mods
+   The helper can search the Steam Workshop, look after mod lists for each colony and find out which mod causes an error.
+   It cannot download, switch or remove a mod by itself: a window asks you each time. Mod lists are in %LOCALAPPDATA%\ColonyLink.
+   The chat also works at the main menu, with the Chat button at the top right.
+
+What it can do
+   Only what you could do by hand. The helper can use the RimWorld tools and nothing else in Claude.
+   Codex can also read files on this computer, but not change them.
+   To let it look but not touch: Options > Mod settings > Colony Link.

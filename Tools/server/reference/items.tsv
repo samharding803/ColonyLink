@@ -1,0 +1,226 @@
+defName	label	dlc	value	mass	nutrition	daysToRot	foodPreference	stack	cost	bench	skill	research
+AIPersonaCore	persona core	Core	4000	2				1				
+AdrenalHeart	adrenal heart	Anomaly		0.3					Bioferrite 20, ComponentIndustrial 1	BioferriteShaper	Crafting 4	GhoulEnhancements
+AestheticNose	aesthetic nose	Royalty		1					Plasteel 10, ComponentSpacer 2	FabricationBench	Crafting 8	FleshShaping
+AestheticShaper	aesthetic shaper	Royalty		1					Plasteel 15, ComponentSpacer 3	FabricationBench	Crafting 8	FleshShaping
+ArcheanSeed	archean seed	Odyssey	650	0.3				5				
+ArchiteCapsule	archite capsule	Biotech	700	0.5				25				
+ArchotechArm	archotech arm	Core	2800	4								
+ArchotechEye	archotech eye	Core	2800	0.3								
+ArchotechLeg	archotech leg	Core	2800	7								
+ArmorskinGland	armorskin gland	Royalty		1					Plasteel 20, ComponentSpacer 6	FabricationBench	Crafting 8	SkinHardening
+BabyFood	baby food	Biotech	1.25	0.015	0.05	14	MealTerrible	75				
+BiomutationPulser	biomutation pulser	Anomaly	800	0.5				1	Shard 1, Bioferrite 40, Meat_Twisted 30	BioferriteShaper	Crafting 6	MutationWeaponry
+BionicArm	bionic arm	Core		5					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics
+BionicEar	bionic ear	Core		1					Plasteel 10, ComponentSpacer 3	FabricationBench	Crafting 8	Bionics
+BionicEye	bionic eye	Core		0.3					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics
+BionicHeart	bionic heart	Core		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics
+BionicJaw	bionic jaw	Core		1.5					Plasteel 10, ComponentSpacer 3	FabricationBench	Crafting 8	Bionics
+BionicLeg	bionic leg	Core		8					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics
+BionicSpine	bionic spine	Core		2					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics
+BionicStomach	bionic stomach	Core		2					Plasteel 10, ComponentSpacer 3	FabricationBench	Crafting 8	Bionics
+BionicTongue	bionic tongue	Core		1					Plasteel 8, ComponentSpacer 2	FabricationBench	Crafting 8	Bionics
+BloodWarmer	blood warmer	Odyssey		0.3					Bioferrite 10, ComponentIndustrial 1, Chemfuel 10	BioferriteShaper	Crafting 4	GhoulEnhancements
+BroadshieldCore	shield core	Royalty	350	2				1				
+Chemfuel	chemfuel	Core	2.3	0.05				150				
+Chocolate	chocolate	Core	3	0.075	0.1		DesperateOnly	75				
+ChunkGranite	granite chunk	Core		25				1				
+ChunkLimestone	limestone chunk	Core		22				1				
+ChunkMarble	marble chunk	Core		25				1				
+ChunkSandstone	sandstone chunk	Core		20				1				
+ChunkSlagSteel	steel slag chunk	Core		8				1				
+ChunkSlate	slate chunk	Core		18				1				
+ChunkVacstone	vacstone chunk	Odyssey		18				1				
+CircadianAssistant	circadian assistant	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	CircadianInfluence
+CircadianHalfCycler	circadian half-cycler	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	CircadianInfluence
+Coagulator	coagulator	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	HealingFactors
+CochlearImplant	cochlear implant	Core		1					Steel 20, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics
+ComponentSpacer	advanced component	Core	200	0.6				50				
+ControlSublink	control sublink (standard)	Biotech	1200	1					SignalChip 1, ComponentIndustrial 4	TableMachining	Crafting 6	StandardMechtech
+ControlSublinkHigh	control sublink (high)	Biotech	1200	1					PowerfocusChip 1, ComponentIndustrial 3, ComponentSpacer 3	TableMachining	Crafting 6	HighMechtech
+CorrosiveHeart	corrosive heart	Anomaly		0.3					Bioferrite 20, ComponentIndustrial 1	BioferriteShaper	Crafting 4	GhoulEnhancements
+DeathAcidifier	death acidifier	Core	400	1								
+DeathrestCapacitySerum	deathrest capacity serum	Biotech	1000	0.50				10				
+DetoxifierKidney	detoxifier kidney	Biotech	1080	1					Plasteel 15, ComponentSpacer 2	FabricationBench/FabricationBench	Crafting 8	ToxFiltration
+DetoxifierLung	detoxifier lung	Biotech	925	1					Plasteel 15, ComponentSpacer 4	FabricationBench/FabricationBench	Crafting 8	ToxFiltration
+DetoxifierStomach	sterilizing stomach	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	ArtificialMetabolism
+DrillArm	drill arm	Royalty		1					Steel 60, ComponentIndustrial 8	TableMachining	Crafting 5	SpecializedLimbs
+Dye	dye	Core	2.65	0.3				75				
+EggAlligatorFertilized	alligator egg (fert.)	Odyssey	20.0	0.15	0.5	15	DesperateOnly	75				
+EggAlligatorUnfertilized	alligator egg (unfert.)	Odyssey	17.0	0.15	0.5	15	RawBad	75				
+EggBluebirdFertilized	bluebird egg (fert.)	Odyssey	11.0	0.15	0.25	15	DesperateOnly	75				
+EggBluebirdUnfertilized	bluebird egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+EggCassowaryFertilized	cassowary egg (fert.)	Core	19.0	0.15	0.5	15	DesperateOnly	75				
+EggCassowaryUnfertilized	cassowary egg (unfert.)	Core	14.0	0.15	0.5	15	RawBad	75				
+EggChickenFertilized	chicken egg (fert.)	Core	7.0	0.15	0.25	15	DesperateOnly	75				
+EggChickenUnfertilized	chicken egg (unfert.)	Core	7.0	0.15	0.25	15	RawBad	75				
+EggCobraFertilized	cobra egg (fert.)	Core	20.0	0.15	0.25	15	DesperateOnly	75				
+EggCobraUnfertilized	cobra egg (unfert.)	Core	14.0	0.15	0.25	15	RawBad	75				
+EggCrowFertilized	crow egg (fert.)	Odyssey	11.0	0.15	0.25	15	DesperateOnly	75				
+EggCrowUnfertilized	crow egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+EggDuckFertilized	duck egg (fert.)	Core	7.0	0.15	0.25	15	DesperateOnly	75				
+EggDuckUnfertilized	duck egg (unfert.)	Core	7.0	0.15	0.25	15	RawBad	75				
+EggEmuFertilized	emu egg (fert.)	Core	18.0	0.15	0.5	15	DesperateOnly	75				
+EggEmuUnfertilized	emu egg (unfert.)	Core	12.0	0.15	0.5	15	RawBad	75				
+EggFlamingoFertilized	flamingo egg (fert.)	Odyssey	26.0	0.15	0.5	15	DesperateOnly	75				
+EggFlamingoUnfertilized	flamingo egg (unfert.)	Odyssey	7.0	0.15	0.5	15	RawBad	75				
+EggGooseFertilized	goose egg (fert.)	Core	11.0	0.15	0.5	15	DesperateOnly	75				
+EggGooseUnfertilized	goose egg (unfert.)	Core	9.0	0.15	0.5	15	RawBad	75				
+EggHeronFertilized	heron egg (fert.)	Odyssey	18.0	0.15	0.5	15	DesperateOnly	75				
+EggHeronUnfertilized	heron egg (unfert.)	Odyssey	7.0	0.15	0.5	15	RawBad	75				
+EggIguanaFertilized	iguana egg (fert.)	Core	25.0	0.15	0.25	15	DesperateOnly	75				
+EggIguanaUnfertilized	iguana egg (unfert.)	Core	17.0	0.15	0.25	15	RawBad	75				
+EggMacawFertilized	macaw egg (fert.)	Odyssey	11.0	0.15	0.25	15	DesperateOnly	75				
+EggMacawUnfertilized	macaw egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+EggMonitorLizardFertilized	monitor lizard egg (fert.)	Odyssey	26.0	0.15	0.25	15	DesperateOnly	75				
+EggMonitorLizardUnfertilized	monitor lizard egg (unfert.)	Odyssey	9.0	0.15	0.25	15	RawBad	75				
+EggOstrichFertilized	ostrich egg (fert.)	Core	23.0	0.15	0.6	15	DesperateOnly	75				
+EggOstrichUnfertilized	ostrich egg (unfert.)	Core	15.0	0.15	0.5	15	RawBad	75				
+EggPeacockFertilized	peafowl egg (fert.)	Odyssey	26.0	0.15	0.25	15	DesperateOnly	75				
+EggPeacockUnfertilized	peafowl egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+EggPenguinFertilized	penguin egg (fert.)	Odyssey	25.0	0.15	0.5	15	DesperateOnly	75				
+EggPenguinUnfertilized	penguin egg (unfert.)	Odyssey	7.0	0.15	0.5	15	RawBad	75				
+EggQuailFertilized	quail egg (fert.)	Odyssey	11.0	0.15	0.25	15	DesperateOnly	75				
+EggQuailUnfertilized	quail egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+EggSeaTurtleFertilized	sea turtle egg (fert.)	Odyssey	20.0	0.15	0.5	15	DesperateOnly	75				
+EggSeaTurtleUnfertilized	sea turtle egg (unfert.)	Odyssey	9.0	0.15	0.5	15	RawBad	75				
+EggSparrowFertilized	sparrow egg (fert.)	Odyssey	11.0	0.15	0.25	15	DesperateOnly	75				
+EggSparrowUnfertilized	sparrow egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+EggSwanFertilized	swan egg (fert.)	Odyssey	15.0	0.15	0.25	15	DesperateOnly	75				
+EggSwanUnfertilized	swan egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+EggTortoiseFertilized	tortoise egg (fert.)	Core	23.0	0.15	0.25	15	DesperateOnly	75				
+EggTortoiseUnfertilized	tortoise egg (unfert.)	Core	17.0	0.15	0.25	15	RawBad	75				
+EggTurkeyFertilized	turkey egg (fert.)	Core	11.0	0.15	0.5	15	DesperateOnly	75				
+EggTurkeyUnfertilized	turkey egg (unfert.)	Core	7.0	0.15	0.5	15	RawBad	75				
+EggVultureFertilized	vulture egg (fert.)	Odyssey	16.0	0.15	0.25	15	DesperateOnly	75				
+EggVultureUnfertilized	vulture egg (unfert.)	Odyssey	7.0	0.15	0.25	15	RawBad	75				
+ElbowBlade	elbow blade	Royalty		1					Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	CompactWeaponry
+FieldHand	field hand	Royalty		1					Steel 60, ComponentIndustrial 8	TableMachining	Crafting 5	SpecializedLimbs
+Fish_Bass	bass	Odyssey	6.5	0.5	0.25	2	RawBad	25				
+Fish_Bluefish	bluefish	Odyssey	6.5	0.5	0.25	2	RawBad	25				
+Fish_Catfish	catfish	Odyssey	26	1.5	0.5	2	RawBad	25				
+Fish_Cod	cod	Odyssey	6.5	0.5	0.25	2	RawBad	25				
+Fish_Dogfish	dogfish	Odyssey	12.5	1.5	0.5	2	RawBad	25				
+Fish_Flounder	flounder	Odyssey	22	1.5	0.5	2	RawBad	25				
+Fish_Frostfish	frostfish	Odyssey	34	1.5	0.5	2	RawBad	25				
+Fish_Guppy	guppy	Odyssey	25	0.5	0.05	2	RawBad	25				
+Fish_Marlin	marlin	Odyssey	28	1.5	0.5	2	RawBad	25				
+Fish_Piranha	piranha	Odyssey	40	0.5	0.25	2	RawBad	25				
+Fish_Salmon	salmon	Odyssey	6.5	0.5	0.25	2	RawBad	25				
+Fish_Tilapia	tilapia	Odyssey	6.5	0.5	0.25	2	RawBad	25				
+Fish_Toxfish	toxfish	Odyssey	1	0.5	0.05	2	RawBad	25				
+Fish_Tuna	tuna	Odyssey	32	1.5	0.5	2	RawBad	25				
+FleshmassNeuralLump	fleshmass neural lump	Anomaly		0.03				1				
+GastroAnalyzer	gastro-analyzer	Royalty		1					Plasteel 15, ComponentSpacer 3	FabricationBench	Crafting 8	MolecularAnalysis
+GauranlenSeed	Gauranlen seed	Ideology	70	0.3				5				
+Genepack	genepack	Biotech	100	0.5				1				
+GhoulBarbs	ghoul barbs	Anomaly		0.3					Bioferrite 35	CraftingSpot/BioferriteShaper		GhoulEnhancements
+GhoulPlating	ghoul plating	Anomaly		0.3					Bioferrite 70	CraftingSpot/BioferriteShaper		GhoulEnhancements
+GhoulResurrectionSerum	ghoul resurrection serum	Anomaly	60	0.5				10	Meat_Twisted 20, Bioferrite 20	SerumCentrifuge		GhoulResurrection
+GoldenCube	golden cube	Anomaly	1200	1								
+Gravcore	gravcore	Odyssey	1250	5				5				
+GravlitePanel	gravlite panel	Odyssey	4	0.25				75	Plasteel 1, BlocksVacstone 5	FabricationBench	Crafting 8	AdvancedGravtech
+GrayFleshSample	gray flesh sample	Anomaly		0.03				1				
+HandTalon	hand talon	Royalty		1					Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	CompactWeaponry
+HarbingerSeed	harbinger seed	Anomaly	600	0.5				5				
+Hay	hay	Core	0.6	0.014	0.05	60	DesperateOnlyForHumanlikes	200				
+HealingEnhancer	healing enhancer	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	HealingFactors
+Heart	heart	Core	1200	1								
+HemogenPack	hemogen pack	Biotech	5	0.50	0.1		DesperateOnly	10				
+HumanEmbryo	embryo	Biotech	50	0.5								
+HumanOvum	ovum	Biotech	50	0.5				10				
+Immunoenhancer	immunoenhancer	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	MolecularAnalysis
+InsectJelly	insect jelly	Core	8.0	0.025	0.05		MealFine	75				
+Joywire	joywire	Core		1					Steel 20, ComponentIndustrial 4			
+Kibble	kibble	Core	1.1	0.015	0.05		RawBad	75				
+Kidney	kidney	Core	900	1								
+KneeSpike	knee spike	Royalty		1					Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	CompactWeaponry
+LearningAssistant	learning assistant	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	NeuralComputation
+Liver	liver	Core	1200	2								
+LoveEnhancer	love enhancer	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	FleshShaping
+Lung	lung	Core	1000	1								
+MealFine	fine meal	Core	20	0.44	0.9	4	MealFine	10				
+MealFine_Meat	carnivore fine meal	Core	20	0.44	0.9	4	MealFine	10				
+MealFine_Veg	vegetarian fine meal	Core	20	0.44	0.9	4	MealFine	10				
+MealLavish	lavish meal	Core	40	0.44	1	4	MealLavish	10				
+MealLavish_Meat	carnivore lavish meal	Core	40	0.44	1	4	MealLavish	10				
+MealLavish_Veg	vegetarian lavish meal	Core	40	0.44	1	4	MealLavish	10				
+MealNutrientPaste	nutrient paste meal	Core	10	0.44	0.9	0.75	MealAwful	10				
+MealSimple	simple meal	Core	15	0.44	0.9	4	MealSimple	10				
+MealSurvivalPack	packaged survival meal	Core	24	0.3	0.9		MealSimple	10				
+Meat_Twisted	twisted meat	Anomaly	0.5	0.03	0.05	2	RawBad	75				
+MechFormfeeder	mech gestation processor	Biotech	1200	1					SignalChip 1, ComponentIndustrial 6	TableMachining	Crafting 6	StandardMechtech
+MechSerumHealer	healer mech serum	Core	1300	0.2				10				
+MechSerumResurrector	resurrector mech serum	Core	1700	0.2				10				
+MechanoidTransponder	mechanoid transponder	Biotech	200	0.1				75				
+Mechlink	mechlink	Biotech	500	1								
+MedicineHerbal	herbal medicine	Core	10	0.35		150		25				
+MedicineIndustrial	medicine	Core	18	0.50				25	MedicineHerbal 1, Neutroamine 1, Cloth 3	DrugLab	Crafting 4, Intellectual 4	MedicineProduction
+MedicineUltratech	glitterworld medicine	Core	50	0.50				25				
+MetalbloodHeart	metalblood heart	Anomaly		0.3					Bioferrite 20, ComponentIndustrial 1	BioferriteShaper	Crafting 4	GhoulEnhancements
+Milk	milk	Core	1.9	0.045	0.05	14	RawTasty	75				
+Mindscrew	mindscrew	Royalty		1					Steel 15, ComponentIndustrial 4	TableMachining	Crafting 5	BrainWiring
+MonolithFragment	monolith fragment	Anomaly	2000	1				1				
+NanostructuringChip	nano structuring chip	Biotech	1500	1				10				
+Neurocalculator	neurocalculator	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	NeuralComputation
+Neutroamine	neutroamine	Core	6	0.02				150				
+NuclearStomach	nuclear stomach	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	ArtificialMetabolism
+Painstopper	painstopper	Core		1					Steel 20, ComponentIndustrial 4			
+Pemmican	pemmican	Core	1.4	0.018	0.05	70	MealSimple	75				
+PilotAssistant	pilot assistant	Odyssey		1					Plasteel 10, ComponentSpacer 2	FabricationBench	Crafting 8	AdvancedGravtech
+PoluxSeed	polux seed	Biotech	1200	0.3				5				
+PowerClaw	power claw	Core		4					Steel 40, ComponentIndustrial 8			
+PowerfocusChip	powerfocus chip	Biotech	1000	1				10				
+PsychicAmplifier	psylink neuroformer	Core	2600	1								
+PsychicAnimalPulser	psychic animal pulser	Core	700	0.5				1				
+PsychicHarmonizer	psychic harmonizer	Royalty	800	1								
+PsychicReader	psychic reader	Royalty	1000	1								
+PsychicSensitizer	psychic sensitizer	Royalty	1000	1								
+PsychicSoothePulser	psychic soothe pulser	Core	600	0.5				1				
+PsychoidLeaves	psychoid leaves	Core	1.9	0.03	0.05	30	DesperateOnly	75				
+RawAgave	agave fruit	Core	1.1	0.03	0.05	25	RawBad	75				
+RawBerries	berries	Core	1.2	0.027	0.05	14	RawTasty	75				
+RawCorn	corn	Core	1.1	0.03	0.05	60	RawBad	75				
+RawFungus	raw fungus	Core	1.1	0.03	0.05	30	RawBad	75				
+RawHops	hops	Core	1.3	0.03	0.05	30	DesperateOnly	75				
+RawPotatoes	potatoes	Core	1.1	0.03	0.05	30	RawBad	75				
+RawRice	rice	Core	1.1	0.03	0.05	40	RawBad	75				
+RawToxipotato	toxipotatoes	Biotech	0.75	0.03	0.05	60	RawBad	75				
+ReinforcedBarrel	reinforced barrel	Core	600	10				25				
+RemoteRepairer	remote repairer	Biotech	1200	1					PowerfocusChip 1, ComponentIndustrial 6	TableMachining	Crafting 6	HighMechtech
+RemoteShielder	remote shielder	Biotech	1200	1					PowerfocusChip 1, ComponentIndustrial 6	TableMachining	Crafting 6	HighMechtech
+RepairProbe	repair probe	Biotech	1200	1					NanostructuringChip 1, ComponentSpacer 2	TableMachining	Crafting 6	UltraMechtech
+ReprocessorStomach	reprocessor stomach	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	ArtificialMetabolism
+RevenantFleshChunk	revenant flesh chunk	Anomaly		0.03				1				
+RevenantSpine	revenant spine	Anomaly	1000	5				1				
+RevenantVertebrae	revenant vertebrae	Anomaly		0.3					Bioferrite 10, Shard 2, RevenantSpine 1	BioferriteShaper	Crafting 8	RevenantInvisibility
+SentienceCatalyst	sentience catalyst	Odyssey	400	0.2				10				
+Shard	shard	Anomaly	400	0.6				5				
+ShardAnimalPulser	shard animal pulser	Anomaly		0.5				1	Shard 1, Bioferrite 75	BioferriteShaper	Crafting 6	InsanityWeaponry
+Shell_AntigrainWarhead	antigrain warhead	Core	1200	1.25				25				
+Shell_Deadlife	deadlife shell	Anomaly	55	1.25				25	Bioferrite 25	BioferriteShaper	Crafting 4	DeadlifeDust
+Shell_EMP	EMP shell	Core	55	1.25				25	Steel 15, ComponentIndustrial 2	TableMachining	Crafting 4	MicroelectronicsBasics
+Shell_Firefoam	firefoam shell	Core	55	1.25				25	Steel 25	TableMachining	Crafting 4	Firefoam
+Shell_HighExplosive	high-explosive shell	Core	55	1.25				25	Steel 15, Chemfuel 15	TableMachining	Crafting 4	Mortars
+Shell_Incendiary	incendiary shell	Core	55	1.25				25	Steel 10, Chemfuel 20	TableMachining	Crafting 4	Mortars
+Shell_Smoke	smoke shell	Core	55	1.25				25	Steel 25	TableMachining	Crafting 4	Mortars
+Shell_Toxic	tox shell	Biotech	55	1.25				25	Steel 10, Chemfuel 10	TableMachining	Crafting 4	ToxGas
+ShuttleEngine	shuttle engine	Odyssey	2500	10				5				
+SignalChip	signal chip	Biotech	500	1				10				
+SimpleProstheticArm	prosthetic arm	Core		5					Steel 40, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics
+SimpleProstheticHeart	prosthetic heart	Core		2					Steel 25, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics
+SimpleProstheticLeg	prosthetic leg	Core		8					Steel 40, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics
+Skull	skull	Core	5	1.5				25				
+SmokeleafLeaves	smokeleaf leaves	Core	1.6	0.03	0.05	30	DesperateOnly	75				
+StoneskinGland	stoneskin gland	Royalty		1					Plasteel 25, ComponentSpacer 8	FabricationBench	Crafting 8	SkinHardening
+SubcoreBasic	basic subcore	Biotech	200	1				10	Steel 50, ComponentIndustrial 2	SubcoreEncoder		BasicMechtech
+SubcoreHigh	high subcore	Biotech	1000	1				10				
+SubcoreRegular	standard subcore	Biotech	300	1				10				
+TechprofSubpersonaCore	techprof subpersona core	Core	1000	2.0				1				
+ToughskinGland	toughskin gland	Royalty		1					Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	SkinHardening
+VacskinGland	vacskin gland	Odyssey		1					Plasteel 15, ComponentSpacer 5	FabricationBench	Crafting 8	SkinHardening
+VenomFangs	venom fangs	Royalty		1					Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	VenomSynthesis
+VenomTalon	venom talon	Royalty		1					Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	VenomSynthesis
+Wastepack	toxic wastepack	Biotech	0	6				5				
+Wort	wort	Core	2.5	0.8		5		25				
+Xenogerm	xenogerm	Biotech	20	0.5				1				

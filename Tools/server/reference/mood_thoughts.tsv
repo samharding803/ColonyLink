@@ -1,0 +1,912 @@
+defName	dlc	lastsDays	stackLimit	stages(label,mood)
+AdministeredDrug_Horrible	Ideology	3		administered drug -15
+AdministeredDrug_Know_Horrible	Ideology	5	100	administered drug opinion -3
+AdministeredHardDrug_Horrible	Ideology	3		administered hard drug -15
+AdministeredHardDrug_Know_Horrible	Ideology	5	100	administered hard drug opinion -8
+AdministeredRecreationalDrug_Horrible	Ideology	3		administered recreational drug -15
+AdministeredRecreationalDrug_Know_Horrible	Ideology	5	100	administered recreational drug opinion -5
+Affair	Core			affair opinion -70
+AgeReversalDemanded	Ideology			harmful aging -4 | terrible aging -7 | horrific aging -10 | (none)
+AgeReversalReceived	Ideology	4	1	received age reversal 3
+AlcoholWithdrawal	Core			(none) | alcohol withdrawal -35
+AmbrosiaHigh	Core			ambrosia warmth 5
+AmbrosiaWithdrawal	Core			(none) | ambrosia withdrawal -10
+AnimaScream	Royalty	5	3	anima scream -6
+AnnoyingVoice	Core			annoying voice opinion -25
+AnyBodyPartButGroinCovered_Disapproved_Female	Ideology			wearing clothes (non-groin) -4
+AnyBodyPartButGroinCovered_Disapproved_Male	Ideology			wearing clothes (non-groin) -4
+AnyBodyPartButGroinCovered_Disapproved_Memory	Ideology	0.5	1	wore clothes (non-groin) -4
+AnyBodyPartButGroinCovered_Disapproved_Social_Female	Ideology			wearing clothes (non-groin) opinion -5
+AnyBodyPartButGroinCovered_Disapproved_Social_Male	Ideology			wearing clothes (non-groin) opinion -5
+AnyBodyPartCovered_Disapproved_Female	Ideology			wearing clothes -4
+AnyBodyPartCovered_Disapproved_Male	Ideology			wearing clothes -4
+AnyBodyPartCovered_Disapproved_Memory	Ideology	0.5	1	wore clothes -4
+AnyBodyPartCovered_Disapproved_Social_Female	Ideology			wearing clothes opinion -5
+AnyBodyPartCovered_Disapproved_Social_Male	Ideology			wearing clothes opinion -5
+ApparelDamaged	Core			ratty apparel -3 | tattered apparel -5
+ArtifactMoodBoost	Core	1.0	3	strange feeling 15
+Ascetic	Core			ascetic has awful bedroom 5 | ascetic has dull bedroom 4 | ascetic has mediocre bedroom 3 | ascetic has impressive bedroom -5 | ascetic has impressive bedroom -5 | ascetic has impressive bedroom -5 | ascetic has impressive bedroom -5 | ascetic has impressive bedroom -5 | ascetic has impressive bedroom -5 | ascetic has impressive bedroom -5
+AteBabyFood	Biotech	1		ate baby food -5
+AteCorpse	Core	1		ate corpse -12
+AteFineMeal	Core	1		ate fine meal 5
+AteFoodInappropriateForTitle	Royalty	1		ate low-class food -8
+AteFungusAsIngredient_Despised	Ideology	1		ate fungus cooked -3
+AteFungusAsIngredient_Preferred	Ideology	1		ate cooked fungus 3
+AteFungus_Despised	Ideology	1		ate fungus raw -6
+AteFungus_Preferred	Ideology	1		ate fungus 3
+AteHumanMeat_Abhorrent	Ideology	1		ate human meat -20
+AteHumanMeat_Disapproved	Ideology	1		ate human meat -5
+AteHumanMeat_Horrible	Ideology	1		ate human meat -12
+AteHumanMeat_Know_Abhorrent	Ideology	5	100	ate human meat opinion -10
+AteHumanMeat_Know_Disapproved	Ideology	5	100	ate human meat opinion -3
+AteHumanMeat_Know_Horrible	Ideology	5	100	ate human meat opinion -5
+AteHumanMeat_Preferred	Ideology	1		ate human meat 2
+AteHumanMeat_RequiredRavenous	Ideology	1		ate human meat 6
+AteHumanMeat_RequiredStrong	Ideology	1		ate human meat 4
+AteHumanlikeMeatAsIngredient	Core	1		cooked cannibalism -15
+AteHumanlikeMeatAsIngredientCannibal	Core	1		cooked cannibalism 15
+AteHumanlikeMeatDirect	Core	1		raw cannibalism -20
+AteHumanlikeMeatDirectCannibal	Core	1		raw cannibalism 20
+AteInImpressiveDiningRoom	Core	1	1	decent dining room 2 | slightly impressive dining room 3 | somewhat impressive dining room 4 | very impressive dining room 5 | extremely impressive dining room 6 | unbelievably impressive dining room 7 | wondrously impressive dining room 8
+AteInsectMeatAsIngredient	Core	1		ate cooked insect meat -3
+AteInsectMeatAsIngredient_Loved	Ideology	1		ate cooked insect meat 6
+AteInsectMeatDirect	Core	1		ate insect meat -6
+AteInsectMeat_Loved	Ideology	1		ate insect meat 6
+AteKibble	Core	1		ate kibble -12
+AteLavishMeal	Core	1		ate lavish meal 12
+AteMeat_Abhorrent	Ideology	1		ate meat -24
+AteMeat_Disapproved	Ideology	1		ate meat -4
+AteMeat_Horrible	Ideology	1		ate meat -12
+AteMeat_Know_Abhorrent	Ideology	3	100	ate meat opinion -15
+AteMeat_Know_Disapproved	Ideology	3	100	ate meat opinion -5
+AteMeat_Know_Horrible	Ideology	3	100	ate meat opinion -10
+AteNonCannibalFood_Abhorrent	Ideology	1		ate non-cannibal food -4
+AteNonCannibalFood_Horrible	Ideology	1		ate non-cannibal food -2
+AteNonCannibalFood_Know_Abhorrent	Ideology	5	100	ate non-cannibal food opinion -5
+AteNonCannibalFood_Know_Horrible	Ideology	5	100	ate non-cannibal food opinion -3
+AteNonFungusMealWithPlants_Despised	Ideology	1		ate non-fungus plant cooked -3
+AteNonFungusPlant_Despised	Ideology	1		ate non-fungus plant raw -5
+AteNonMeat_Abhorrent	Ideology	1		ate vegetarian -16
+AteNonMeat_Disapproved	Ideology	1		ate vegetarian -4
+AteNonMeat_Horrible	Ideology	1		ate vegetarian -10
+AteNonMeat_Know_Abhorrent	Ideology	3	100	ate vegetarian opinion -15
+AteNonMeat_Know_Disapproved	Ideology	3	100	ate vegetarian opinion -5
+AteNonMeat_Know_Horrible	Ideology	3	100	ate vegetarian opinion -10
+AteRawFood	Core	1		ate raw food -7
+AteRawHumanlikeMeat	Core	5		ate raw humanlike meat opinion -5
+AteRottenFood	Core	1		ate rotten food -10
+AteTwistedMeat	Anomaly	1		ate twisted meat -10
+AteVeneratedAnimalMeat	Ideology	5		ate venerated animal meat -8
+AteWithoutTable	Core	1	1	ate without table -3
+AttendedConcert	Core	10	10	attended concert 8
+AttendedParty	Core	10	10	attended party 8
+AttendedWedding	Core	10.0	10	attended wedding 20
+Aurora	Core			beautiful aurora 14
+AwkwardExecution	Ideology	6	3	awkward execution -1
+BabyBorn	Biotech	15		{0} was born healthy 8
+BabyCriedSocial	Biotech	10	5	cried opinion -12
+BabyGiggledSocial	Biotech	10	5	giggled opinion 12
+BabySick	Biotech		3	my baby {BABY_nameDef} is sick -8 | my babies are sick -8
+BeautifulSkyLanterns	Ideology	6	3	beautiful skylantern festival 6
+BecameGhoul	Anomaly	20.0	5	{0} became a ghoul -6
+BioSculpterDespised	Ideology	12	1	used biosculpter pod -8
+BioferriteGenerator	Anomaly			Bioferrite generator -6
+BioluminescentSpores	Odyssey			bioluminescent spores 4
+BiosculpterPleasure	Ideology	12	1	biosculpter pleasure cycle 15
+BlindingCeremony_Know_Horrible	Ideology	4		blinding ceremony -2
+BlindingCeremony_Self_Elevated	Ideology	4		was blinded 5
+BlindingCeremony_Self_Respected	Ideology	4		was blinded 3
+BlindingCeremony_Self_Sublime	Ideology	4		was blinded 6
+Blindness_ArtificialBlind	Ideology			vision blocked 2
+Blindness_Elevated_Blind	Ideology			blind 10
+Blindness_Elevated_Blind_Social	Ideology			blind opinion 20
+Blindness_Elevated_HalfBlind	Ideology			half-blind 1
+Blindness_Elevated_HalfBlind_Social	Ideology			half-blind opinion 5
+Blindness_Elevated_NonBlind	Ideology			not blind -3
+Blindness_Elevated_NonBlind_Social	Ideology			sighted opinion -3
+Blindness_Respected_Blind	Ideology			blind 5
+Blindness_Respected_Blind_Social	Ideology			blind opinion 10
+Blindness_Respected_NonBlind_Social	Ideology			sighted opinion -2
+Blindness_Sublime_Blind	Ideology			blind 15
+Blindness_Sublime_Blind_Social	Ideology			blind opinion 30
+Blindness_Sublime_HalfBlind	Ideology			half-blind -1
+Blindness_Sublime_HalfBlind_Social	Ideology			half-blind opinion 5
+Blindness_Sublime_NonBlind	Ideology			not blind -6
+Blindness_Sublime_NonBlind_Social	Ideology			sighted opinion -5
+BlissLobotomy	Anomaly			bliss lobotomy 20
+BloodRage	Anomaly		1	blood rage 0 | blood rage -6 | blood rage -12 | blood rage -18 | blood rage -24
+BloodTorch	Biotech			blood torch 2
+BloodfeederColonist_Revered	Biotech			no bloodfeeders -2 | no bloodfeeder master -1 | bloodfeeder master 2
+BloodfeederColonist_Reviled	Biotech			bloodfeeder among us -8
+BloodfeederDied_Revered	Biotech	10	3	bloodfeeder died -2
+BloodfeederDied_Reviled	Biotech	10		bloodfeeder died 5
+Bloodfeeder_ReveredBloodfeeder	Biotech			revered bloodfeeder 4
+Bloodfeeder_ReviledBloodfeeder	Biotech			bloodfeeder self hatred -12
+Bloodfeeders_Revered_Opinion_Bloodfeeder	Biotech			bloodfeeder opinion 20
+Bloodfeeders_Reviled_Opinion_Bloodfeeder	Biotech			bloodfeeder opinion -40
+BlowingSand	Odyssey	0.1	1	blowing sand -3
+BodyPuristDisgust	Core			body purist disgust opinion -8 | body purist disgust opinion -16 | body purist disgust opinion -24 | body purist disgust opinion -32 | body purist disgust opinion -40
+BondedAnimalBanished	Core	6	5	bonded animal {0} banished -6
+BondedAnimalDied	Core	20	5	bonded animal {0} died -8
+BondedAnimalLost	Core	20	5	bonded animal {0} lost -8
+BondedAnimalMaster	Core			{0}'s master 5 | master of {0} 5
+BondedAnimalReleased	Core	15	5	bonded animal {0} released -5
+BondedThoughtCalm	Royalty			{WEAPON}'s calm thoughts 3
+BondedThoughtKind	Royalty			{WEAPON}'s kind thoughts 6
+BondedThoughtMuttering	Royalty			{WEAPON}'s muttering -3
+BondedThoughtWailing	Royalty			{WEAPON}'s wailing -6
+BoringBlinding	Ideology	6	3	boring blinding -1
+BoringDuel	Ideology	6	3	boring duel -1
+BoringFestival	Ideology	6	3	boring festival -1
+BoringParty	Ideology	6	3	boring party -1
+BoringSacrifice	Ideology	6	3	boring sacrifice -1
+BoringScarification	Ideology	6	3	boring scarification -1
+BotchedMySurgery	Core	90	300	botched my surgery opinion -20
+BrawlerUnhappy	Core			brawler has ranged weapon -10
+BreastfedBaby	Biotech	20	5	breastfed opinion 8
+BreastfedMe	Biotech	3	5	breastfed me opinion 16
+BrokeUpWithMe	Core	60	300	broke up with me opinion -50
+BrokeUpWithMeMood	Core	25.0	2	broken up with by {0} -15
+ButcheredHuman_Abhorrent	Ideology	6		I butchered humanlike -12
+ButcheredHuman_Disapproved	Ideology	6		I butchered humanlike -3
+ButcheredHuman_Horrible	Ideology	6		I butchered humanlike -6
+ButcheredHuman_Know_Abhorrent	Ideology	5	5	we butchered humanlike -5
+ButcheredHuman_Know_Abhorrent_Opinion	Ideology	5	100	butchered humanlike opinion -20
+ButcheredHuman_Know_Disapproved	Ideology	5	5	we butchered humanlike -1
+ButcheredHuman_Know_Disapproved_Opinion	Ideology	5	100	butchered humanlike opinion -5
+ButcheredHuman_Know_Horrible	Ideology	5	5	we butchered humanlike -3
+ButcheredHuman_Know_Horrible_Opinion	Ideology	5	100	butchered humanlike opinion -10
+ButcheredHumanlikeCorpse	Core	6	10	I butchered humanlike -6
+ButcheredHumanlikeCorpseOpinion	Core	5	100	butchered humanlike corpse opinion -10
+Catharsis	Core	3	5	catharsis 40
+ChangedIdeo_Know_Abhorrent	Ideology	30	100	recent apostasy opinion -30
+ChangedIdeo_Know_Disapproved	Ideology	30	100	recent apostasy opinion -8
+ChangedIdeo_Know_Horrible	Ideology	30	100	recent apostasy opinion -15
+CharityFulfilled_Essential_Beggars	Ideology	8		beggars helped 4
+CharityFulfilled_Essential_HospitalityRefugees	Ideology	8		refugees hosted 4
+CharityFulfilled_Essential_IntroWimp	Ideology	8		noble helped 4
+CharityFulfilled_Essential_RefugeePodCrash	Ideology	8		pod refugee helped 4
+CharityFulfilled_Essential_ShuttleCrashRescue	Ideology	8		shuttle survivors helped 4
+CharityFulfilled_Essential_ThreatReward_Joiner	Ideology	8		accepted someone in danger 4
+CharityFulfilled_Essential_WandererJoins	Ideology	8		wanderer helped 4
+CharityFulfilled_Important_Beggars	Ideology	8		beggars helped 2
+CharityFulfilled_Important_HospitalityRefugees	Ideology	8		refugees hosted 2
+CharityFulfilled_Important_IntroWimp	Ideology	8		noble helped 2
+CharityFulfilled_Important_RefugeePodCrash	Ideology	8		pod refugee helped 2
+CharityFulfilled_Important_ShuttleCrashRescue	Ideology	8		shuttle survivors helped 2
+CharityFulfilled_Important_ThreatReward_Joiner	Ideology	8		accepted someone in danger 2
+CharityFulfilled_Important_WandererJoins	Ideology	8		wanderer helped 2
+CharityFulfilled_Worthwhile_Beggars	Ideology	8		beggars helped 1
+CharityFulfilled_Worthwhile_HospitalityRefugees	Ideology	8		refugees hosted 1
+CharityFulfilled_Worthwhile_IntroWimp	Ideology	8		noble helped 1
+CharityFulfilled_Worthwhile_RefugeePodCrash	Ideology	8		pod refugee helped 1
+CharityFulfilled_Worthwhile_ShuttleCrashRescue	Ideology	8		shuttle survivors helped 1
+CharityFulfilled_Worthwhile_ThreatReward_Joiner	Ideology	8		accepted someone in danger 1
+CharityFulfilled_Worthwhile_WandererJoins	Ideology	8		wanderer helped 1
+CharityRefused_Essential_Beggars	Ideology	8		beggars not helped -8
+CharityRefused_Essential_Beggars_Betrayed	Ideology	8		beggars betrayed -12
+CharityRefused_Essential_HospitalityRefugees	Ideology	8		refugees not helped -8
+CharityRefused_Essential_IntroWimp	Ideology	8		noble not helped -8
+CharityRefused_Essential_Pilgrims	Ideology	8		pilgrims not helped -8
+CharityRefused_Essential_Pilgrims_Betrayed	Ideology	8		pilgrims betrayed -12
+CharityRefused_Essential_RefugeePodCrash	Ideology	8		crashed refugee not helped -8
+CharityRefused_Essential_ShuttleCrashRescue	Ideology	8		crashing shuttle ignored -8
+CharityRefused_Essential_ThreatReward_Joiner	Ideology	8		rejected joiner in danger -8
+CharityRefused_Essential_WandererJoins	Ideology	8		wanderer rejected -8
+CharityRefused_Important_Beggars	Ideology	8		beggars not helped -4
+CharityRefused_Important_Beggars_Betrayed	Ideology	8		beggars betrayed -8
+CharityRefused_Important_HospitalityRefugees	Ideology	8		refugees not helped -4
+CharityRefused_Important_IntroWimp	Ideology	8		noble not helped -4
+CharityRefused_Important_Pilgrims	Ideology	8		pilgrims not helped -4
+CharityRefused_Important_Pilgrims_Betrayed	Ideology	8		pilgrims betrayed -8
+CharityRefused_Important_RefugeePodCrash	Ideology	8		crashed refugee not helped -4
+CharityRefused_Important_ShuttleCrashRescue	Ideology	8		crashing shuttle ignored -4
+CharityRefused_Important_ThreatReward_Joiner	Ideology	8		rejected joiner in danger -4
+CharityRefused_Important_WandererJoins	Ideology	8		wanderer rejected -4
+CharityRefused_Worthwhile_Beggars	Ideology	8		beggars not helped -2
+CharityRefused_Worthwhile_Beggars_Betrayed	Ideology	8		beggars betrayed -6
+CharityRefused_Worthwhile_HospitalityRefugees	Ideology	8		refugees not helped -2
+CharityRefused_Worthwhile_IntroWimp	Ideology	8		noble not helped -2
+CharityRefused_Worthwhile_Pilgrims	Ideology	8		pilgrims not helped -2
+CharityRefused_Worthwhile_Pilgrims_Betrayed	Ideology	8		pilgrims betrayed -6
+CharityRefused_Worthwhile_RefugeePodCrash	Ideology	8		crashed refugee not helped -2
+CharityRefused_Worthwhile_ShuttleCrashRescue	Ideology	8		crashing shuttle ignored -2
+CharityRefused_Worthwhile_ThreatReward_Joiner	Ideology	8		rejected joiner in danger -2
+CharityRefused_Worthwhile_WandererJoins	Ideology	8		wanderer rejected -2
+CheatedOnMe	Core	120	300	cheated on me opinion -70
+CheatedOnMeMood	Core	25.0	2	cheated on by {0} -20
+ChemicalInterestVsTeetotaler	Core			chemical interest vs teetotaler
+ChildInGrowthVat	Biotech		3	my child is in a growth vat -4
+ChildLabor_Encouraged_ChildAssignedRecreation	Biotech			children assigned recreation -3
+ChildLabor_Encouraged_ChildAssignedWork	Biotech			children assigned work -3
+ChildlikePositivity	Biotech			childlike joy 16 | childlike wonder 12 | childlike enthusiasm 8 | childlike confidence 4
+Chimera	Anomaly	1		observed chimera -8
+Chitchat	Core		300	chitchat opinion 0.66
+ClosedTheVoid	Anomaly	60		closed the void 14
+ClosedTheVoidOpinion	Anomaly	120	1	closed the void opinion 30
+ClothedNudist	Core			constraining clothes -3
+ColonistBanished	Core	6	5	colonist banished -3
+ColonistBanishedToDie	Core	6	5	colonist banished to death -6
+ColonistLeftUnburied	Core			colonist left unburied -10
+ColonistLost	Core	6	5	colonist lost -6
+ColonyPrisonerEscaped	Core	6	5	Colonist prisoner escaped -4
+ConnectedTreeDied	Ideology	10		Gauranlen death -15
+CounselFailed	Ideology	1	3	failed consolation by {0} -3
+Counselled	Ideology			counselled by {0}
+Counselled_MoodBoost	Ideology	3		counselled by {0} 8
+CrashedTogether	Core	20	300	crashed together opinion 25
+CreepyBreathing	Core			creepy breathing opinion -25
+CribQuality	Biotech			good crib 2 | excellent crib 4 | masterwork crib 6 | legendary crib 8
+CryingBaby	Biotech	0.25	3	baby crying -8
+CubeSculptures	Anomaly			cube sculpture 1
+CubeWithdrawl	Anomaly			(none) | cube withdrawal -15 | cube withdrawal -20 | cube withdrawal -30
+CutTree_Disapproved	Ideology	3		cut tree -5
+CutTree_Horrible	Ideology	3		cut tree -10
+CutTree_Know_Disapproved	Ideology	20	100	cut tree opinion -3
+CutTree_Know_Disapproved_Mood	Ideology	3	5	tree felled -1
+CutTree_Know_Horrible	Ideology	20	100	cut tree opinion -5
+CutTree_Know_Horrible_Mood	Ideology	3	5	tree felled -2
+CutTree_Know_Prohibited	Ideology	20	100	cut tree opinion -10
+CutTree_Know_Prohibited_Mood	Ideology	3	5	tree felled -4
+Darklight_Preferred_BlindingLight	Ideology			blinding light -8
+Darklight_Preferred_Darklight	Ideology			darklight 4
+Darklight_Preferred_IndoorLight	Ideology			indoor light -4
+DarknessLifted	Anomaly	2		unnatural darkness lifted 8
+DeadMansApparel	Core			tainted {0} -5 | tainted {0} (+1) -8 | tainted {0} (+2) -11 | tainted {0} etc -14
+DeadlifeDust	Anomaly			deadlife dust -4 | deadlife dust -8 | deadlife dust -12
+DeathPall	Anomaly	0.1	1	death pall -4 | death pall exposure -8
+DeathRefusalSickness	Anomaly			death refusal -8
+DeathrestChamber	Biotech			deathrested outside -4 | awful deathrest chamber -4 | decent deathrest chamber 2 | good deathrest chamber 3 | great deathrest chamber 4 | excellent deathrest chamber 5 | exceptional deathrest chamber 6 | unbelievable deathrest chamber 7 | wondrous deathrest chamber 8
+DeathrestExhaustion	Biotech			deathrest exhaustion -12
+DecreeFailed	Royalty	15.0	3	decree failed -4
+DecreeMet	Royalty	15.0	3	decree satisfied 6
+DecreeUnmet	Royalty			decree ignored
+DeepTalk	Core	20	300	deep talk opinion 15
+DefeatedHostileFactionLeader	Core	6	5	defeated hostile leader {0} 10
+DefeatedHostileFactionLeaderOpinion	Core			defeated hostile leader opinion 20
+DefeatedInsectHive	Core	10	5	defeated insect hive 4
+DefeatedMechCluster	Core	10	5	defeated mech cluster 4
+DeniedJoining	Core	6	5	denied joining -3
+DestroyedCubeSculpture	Anomaly	5	10	my cube sculpture destroyed -5
+DestroyedMechhive	Odyssey	30		destroyed mechhive 8
+DestroyedMechhiveMainPawn	Odyssey	60		destroyed mechhive 14
+Disfigured	Core			disfigured opinion -15
+Disinherited	Royalty	30.0	3	disinherited -4
+DivorcedMe	Core	180	300	divorced me opinion -70
+DivorcedMeMood	Core	30.0	2	divorced by {0} -20
+DoingPassionateWork	Core			minor passion for my work 8 | burning passion for my work 14
+DrainedMySkills	Anomaly	20	300	drained my skills opinion -25
+DrugDesireFascination	Core			chemical want -4 | chemical hunger -8 | chemical starvation -12
+DrugDesireFascinationSatisfied	Core			chemical comfort 3 | chemical satisfaction 6
+DrugDesireInterest	Core			chemical want -2 | chemical hunger -4 | chemical starvation -6
+DrugDesireInterestSatisfied	Core			chemical comfort 1 | chemical satisfaction 3
+Drunk	Core			drunk opinion -10
+DryadDied	Ideology	6	4	dryad died -3
+Eclipse_Beautiful	Ideology			beautiful eclipse 5
+EffectiveConversion	Ideology	6	3	effective conversion 3
+EmbracedTheVoid	Anomaly	60		embraced the void 14
+EncouragingSpeech	Core	8	10	encouraging speech 5
+EnslavedChild	Biotech		3	enslaved child -8
+EnslavedPrisoner_Disapproved	Ideology	6	1	enslaved prisoner -5
+EnslavedPrisoner_Honorable	Ideology	6	1	enslaved prisoner 4
+EnslavedPrisoner_Horrible	Ideology	6	1	enslaved prisoner -10
+EnslavedPrisoner_Know_Abhorrent	Ideology	15	100	enslaved prisoner opinion -20
+EnslavedPrisoner_Know_Disapproved	Ideology	15	100	enslaved prisoner opinion -5
+EnslavedPrisoner_Know_Disapproved_Mood	Ideology	6	5	prisoner enslaved -2
+EnslavedPrisoner_Know_Honorable	Ideology	15	100	enslaved prisoner opinion 10
+EnslavedPrisoner_Know_Honorable_Mood	Ideology	6	5	prisoner enslaved 2
+EnslavedPrisoner_Know_Horrible	Ideology	15	100	enslaved prisoner opinion -10
+EnslavedPrisoner_Know_Horrible_Mood	Ideology	6	5	prisoner enslaved -3
+EntityInRoom	Anomaly			monster by my bed -15
+EnvironmentCold	Core			chilly -4 | cold -8 | numbing cold -12 | absolutely freezing -16
+EnvironmentDark	Core			darkness -5
+EnvironmentHot	Core			sweaty -4 | hot -8 | sweltering hot -12 | blistering hot -16
+ExecutedColonist_Know_Abhorrent_Mood	Ideology	6	5	justified execution of colonist -3 | colonist euthanized -4 | colonist executed -6 | colonist organ-harvested -7 | colonist ripscanned -7
+ExecutedGuest_Know_Abhorrent_Mood	Ideology	6	5	justified execution -3 | someone was euthanized -4 | someone was executed -6 | someone was organ-murdered -7 | someone was ripscanned -7
+ExecutedPrisoner	Core			executed prisoner opinion -8
+ExecutedPrisonerGuilty_Know_Respected	Ideology	20	100	executed guilty prisoner opinion 20
+ExecutedPrisonerGuilty_Know_Respected_Mood	Ideology	6		guilty prisoner executed 3
+ExecutedPrisonerGuilty_Respected	Ideology	6		executed guilty prisoner 10
+ExecutedPrisonerInnocent_Horrible	Ideology	6		executed innocent prisoner -15
+ExecutedPrisonerInnocent_Know_Horrible	Ideology	20	100	executed innocent prisoner opinion -30
+ExecutedPrisoner_Horrible	Ideology	6		executed prisoner -15
+ExecutedPrisoner_Know_Abhorrent	Ideology	20	100	executed prisoner opinion -25
+ExecutedPrisoner_Know_Horrible	Ideology	20	100	executed prisoner opinion -15
+ExecutedPrisoner_Know_Respected	Ideology	20	100	executed prisoner opinion 15
+ExecutedPrisoner_Respected	Ideology	6		executed prisoner 10
+Execution_Know_Respected_Mood	Ideology	2	5	execution 3
+Expectations	Core			sky-high expectations 0 | high expectations 6 | moderate expectations 12 | low expectations 18 | very low expectations 24 | extremely low expectations 30 | noble expectations -6 | royal expectations -12 | elite expectations -6 | supreme expectations -12
+ExpectationsSlave	Ideology			destitute slave expectations 46 | poor slave expectations 40 | meager slave expectations 34 | slave expectations 28
+FailedConvertAbilityInitiator	Ideology	2	3	failed to convert {0} -3
+FailedConvertAbilityRecipient	Ideology	2	3	{0} tried to convert me -5
+FailedRomanceAttemptOnMe	Core	10	300	failed to romance me opinion -15
+FailedRomanceAttemptOnMeLowOpinionMood	Core	3.0	5	had to rebuff {0} -3
+FailedToRescueRelative	Core	30	5	failed to rescue {0} -18
+FedBaby	Biotech	20	5	fed opinion 4
+FedMe	Biotech	3	5	fed me opinion 16
+FedOn	Biotech	5		fed on by {0} -5
+FedOn_Social	Biotech	60	50	fed on opinion -20
+FlakeHigh	Core			high on flake 35
+FleshTentacle	Anomaly		2	flesh tentacle -6
+FleshWhip	Anomaly		2	flesh whip -6
+ForcedMeToTakeDrugs	Core	60	10	forced me to take drugs opinion -30
+ForcedMeToTakeDrugsMood	Core	6.0		forced to take drugs -20
+ForcedMeToTakeLuciferium	Core	120	10	forced me to take luciferium opinion -30
+ForcedMeToTakeLuciferiumMood	Core	6.0		forced to take luciferium -20
+FreedFromSlavery	Core	20	1	freed from slavery 15
+FunFestival	Ideology	6	3	fun festival 5
+FunParty	Ideology	6	3	fun party 8
+GainedTitle	Royalty	7		Received {TITLE} title 8
+GauranlenConnectionDesired	Ideology			Gauranlen connection 3 | want Gauranlen connection 0 | want Gauranlen connection -1 | want Gauranlen connection -2 | want Gauranlen connection -4 | want Gauranlen connection -6
+GaveLesson	Biotech	20		listened to my lesson opinion 4
+GhoulNegative	Anomaly			ghoul opinion -20
+GhoulPositive	Anomaly			ghoul opinion 20
+GigglingBaby	Biotech	0.25	3	baby giggling 4
+GoJuiceHigh	Core			high on go-juice 5
+GoJuiceWithdrawal	Core			(none) | go-juice withdrawal -22
+GoodDuel	Ideology	6	3	good duel 5
+GoodFuneral	Ideology	6	3	good funeral 5
+GotLovin_Abhorrent	Ideology	1		lustful act -30
+GotLovin_Disapproved	Ideology	1		act of desire -5
+GotLovin_Horrible	Ideology	1		lustful act -15
+GotMarried	Core	30.0	1	got married to {0} 40
+GotSomeLovin	Core	3	10	got some lovin' 8
+GrandioseBestowingCeremony	Royalty	6	3	grandiose bestowing ceremony 6
+GravNausea	Odyssey			grav nausea -6
+GrayPall	Anomaly	0.1	1	gray pall -3 | gray pall exposure -6
+Greedy	Core			greedy for impressive bedroom -8 | greedy for impressive bedroom -8 | greedy for impressive bedroom -8 | greedy for impressive bedroom -6 | greedy for impressive bedroom -4
+GroinChestHairOrFaceUncovered_Disapproved_Female	Ideology			uncovered any body part -4
+GroinChestHairOrFaceUncovered_Disapproved_Male	Ideology			uncovered any body part -4
+GroinChestHairOrFaceUncovered_Disapproved_Social_Female	Ideology			uncovered any body part opinion -10
+GroinChestHairOrFaceUncovered_Disapproved_Social_Male	Ideology			uncovered any body part opinion -10
+GroinChestOrHairUncovered_Disapproved_Female	Ideology			uncovered groin/chest/hair -4
+GroinChestOrHairUncovered_Disapproved_Male	Ideology			uncovered groin/chest/hair -4
+GroinChestOrHairUncovered_Disapproved_Social_Female	Ideology			uncovered any body part opinion -10
+GroinChestOrHairUncovered_Disapproved_Social_Male	Ideology			uncovered any body part opinion -10
+GroinOrChestUncovered_Disapproved_Female	Ideology			uncovered groin/chest -4
+GroinOrChestUncovered_Disapproved_Male	Ideology			uncovered groin/chest -4
+GroinOrChestUncovered_Disapproved_Social_Female	Ideology			uncovered groin/chest opinion -10
+GroinOrChestUncovered_Disapproved_Social_Male	Ideology			uncovered groin/chest opinion -10
+GroinUncovered_Disapproved_Female	Ideology			uncovered groin -4
+GroinUncovered_Disapproved_Male	Ideology			uncovered groin -4
+GroinUncovered_Disapproved_Social_Female	Ideology			uncovered groin opinion -10
+GroinUncovered_Disapproved_Social_Male	Ideology			uncovered groin opinion -10
+GrowthVat_Essential_ChildNotInGrowthVat	Biotech		3	child not in growth vat -2
+GrowthVat_Essential_Pregnant	Biotech			natural pregnancy -5
+GrowthVat_Prohibited_ChildInGrowthVat	Biotech		3	my child is in a growth vat -8
+GrowthVat_Prohibited_ChildNotInGrowthVat	Biotech		3	child not in growth vat 1
+GrowthVat_Prohibited_GrowthVatInColony	Biotech			growth vat -3
+GuiltyPrisonerDied_Know_Respected	Ideology	20	100	responsible for the death of a prisoner opinion 15
+GuiltyPrisonerDied_Respected	Ideology	6		guilty prisoner died (responsible) 10
+HadAngeringFight	Core	20	300	angering fight opinion -22
+HadCatharticFight	Core	20	300	cathartic fight opinion 38
+HappyNude	Core			happily nude 20
+HarbingerScream	Anomaly	2	3	harbinger tree scream -6
+HardWorkerVsLazy	Core			hard worker vs lazy
+HarmedMe	Core	10	300	harmed me opinion -15
+HarvestedOrgan_Abhorrent	Ideology	5		harvested organ -30
+HarvestedOrgan_Bloodlust	Core	4		bloodlust organ harvested 4
+HarvestedOrgan_Horrible	Ideology	5		harvested organ -15
+HarvestedOrgan_Know_Abhorrent	Ideology	10	100	harvested organ opinion -30
+HarvestedOrgan_Know_Abhorrent_Mood	Ideology	8	5	organ harvested -10
+HarvestedOrgan_Know_Horrible	Ideology	10	100	harvested organ opinion -20
+HarvestedOrgan_Know_Horrible_Mood	Ideology	8	5	organ harvested -4
+HasAutomatedTurrets_Disapproved	Ideology			automated weapons -4
+HasAutomatedTurrets_Horrible	Ideology			automated weapons -8
+HasAutomatedTurrets_Prohibited	Ideology			automated weapons -12
+HasNoProsthetic_Disapproved	Ideology			no artificial enhancement -3
+HasNoProsthetic_Disapproved_Social	Ideology			no artificial enhancement opinion -3
+HasProsthetic_Abhorrent	Ideology			artificial enhancement -18
+HasProsthetic_Abhorrent_Social	Ideology			artificial enhancement opinion -5
+HasProsthetic_Approved	Ideology			transhumanist modded 1 | transhumanist connected 1 | transhumanist enhanced 2 | transhumanist synchronized 2 | transhumanist integrated 3 | transhumanist transformed 3
+HasProsthetic_Disapproved	Ideology			artificial enhancement -4
+HasProsthetic_Disapproved_Social	Ideology			artificial enhancement opinion -3
+HateAura	Biotech			apocriton hatred (intense) -16 | apocriton hatred (strong) -10 | apocriton hatred (distant) -4
+HateChantDrone	Anomaly			hate chant whispers -5 | quiet hate chanting -10 | hate chanting -20 | loud hate chanting -30 | extreme hate chanting -45
+HealedMe	Anomaly			healed me opinion 10
+HeardInhumanRambling	Anomaly	1	20	{0} rambling -2
+HeartwarmingFuneral	Ideology	6	3	heartwarming funeral 8
+HeldConcert	Core	10	10	held concert 8
+HemogenCraving	Biotech			hemogen craving -10 | hemogen craving -15 | hemogen craving -20
+HighLife	Ideology			high life 3 | high life | high life missing | high life missing -10
+HoldingMePrisoner	Core			holding me prisoner opinion -25
+HoneymoonPhase	Core	30	300	honeymoon phase opinion 40
+HonorableBestowingCeremony	Royalty	6	3	honorable bestowing ceremony 3
+HospitalPatientRoomStats	Core			awful hospital -4 | dull hospital -2 | slightly impressive hospital 1 | somewhat impressive hospital 2 | very impressive hospital 3 | extremely impressive hospital 4 | unbelievably impressive hospital 5 | wondrously impressive hospital 6
+HotSpring	Odyssey	0.1	1	hot spring 2
+HumanLeatherApparelHappy	Core			human leather {0} 2 | human leather {0} (+1) 4 | human leather {0} (+2) 6 | human leather {0} etc 8
+HumanLeatherApparelSad	Core			human leather {0} -2 | human leather {0} (+1) -4 | human leather {0} (+2) -6 | human leather {0} etc -8
+HumanLeatherApparel_Abhorrent	Ideology			human leather {0} -2 | human leather {0} (+1) -4 | human leather {0} (+2) -6 | human leather {0} etc -8
+HumanLeatherApparel_Disapproved	Ideology			human leather {0} -1 | human leather {0} (+1) -2 | human leather {0} (+2) -3 | human leather {0} etc -4
+HumanLeatherApparel_Horrible	Ideology			human leather {0} -2 | human leather {0} (+1) -3 | human leather {0} (+2) -5 | human leather {0} etc -6
+HumanLeatherApparel_Preferred	Ideology			human leather {0} 1 | human leather {0} (+1) 2 | human leather {0} (+2) 3 | human leather {0} etc 4
+HumanLeatherApparel_RequiredRavenous	Ideology			human leather {0} 2 | human leather {0} (+1) 4 | human leather {0} (+2) 6 | human leather {0} etc 8
+HumanLeatherApparel_RequiredStrong	Ideology			human leather {0} 2 | human leather {0} (+1) 3 | human leather {0} (+2) 5 | human leather {0} etc 6
+Hungover	Core			mild hangover -3 | serious hangover -6 | pounding hangover -12 | (none)
+IRejectedTheirProposal	Core	60	300	I rejected their proposal opinion -15
+IdeoBuildingDisrespected	Ideology			{BUILDING_labelCap} disrespected -4
+IdeoBuildingMissing	Ideology			Missing {BUILDING_label} -4
+IdeoDiverity_Abhorrent_AltarSharing	Ideology			false altar -4
+IdeoDiverity_Disapproved_AltarSharing	Ideology			false altar -1
+IdeoDiverity_Horrible_AltarSharing	Ideology			false altar -2
+IdeoDiversity_Abhorrent	Ideology			diverse thoughts -3 | diverse thoughts -6 | diverse thoughts -9
+IdeoDiversity_Abhorrent_ParticipatedInOthersRitual	Ideology	1	5	false ritual -6
+IdeoDiversity_Abhorrent_Social	Ideology			different ideoligion opinion -25
+IdeoDiversity_Abhorrent_StyleDominance	Ideology			{ADJECTIVE}-style surroundings 5 | Non-{ADJECTIVE}-style surroundings -4
+IdeoDiversity_Abhorrent_Uniform	Ideology			uniform thoughts 3
+IdeoDiversity_Approved	Ideology			diverse thoughts 1 | diverse thoughts 2 | diverse thoughts 3
+IdeoDiversity_Approved_StyleDominance	Ideology			{ADJECTIVE} surroundings 0 | Non-{ADJECTIVE} surroundings 2
+IdeoDiversity_Disapproved	Ideology			diverse thoughts -1 | diverse thoughts -2 | diverse thoughts -3
+IdeoDiversity_Disapproved_ParticipatedInOthersRitual	Ideology	1	5	false ritual -3
+IdeoDiversity_Disapproved_Social	Ideology			different ideoligion opinion -5
+IdeoDiversity_Disapproved_StyleDominance	Ideology			{ADJECTIVE}-style surroundings 3 | Non-{ADJECTIVE}-style surroundings -2
+IdeoDiversity_Disapproved_Uniform	Ideology			uniform thoughts 1
+IdeoDiversity_Exalted	Ideology			diverse thoughts 3 | diverse thoughts 6 | diverse thoughts 9
+IdeoDiversity_Exalted_StyleDominance	Ideology			{ADJECTIVE} surroundings 0 | Non-{ADJECTIVE} surroundings 4
+IdeoDiversity_Horrible	Ideology			diverse thoughts -2 | diverse thoughts -4 | diverse thoughts -6
+IdeoDiversity_Horrible_ParticipatedInOthersRitual	Ideology	1	5	false ritual -4
+IdeoDiversity_Horrible_Social	Ideology			different ideoligion opinion -15
+IdeoDiversity_Horrible_StyleDominance	Ideology			{ADJECTIVE}-style surroundings 4 | Non-{ADJECTIVE}-style surroundings -3
+IdeoDiversity_Horrible_Uniform	Ideology			uniform thoughts 2
+IdeoDiversity_Respected	Ideology			diverse thoughts 2 | diverse thoughts 4 | diverse thoughts 6
+IdeoDiversity_Respected_StyleDominance	Ideology			{ADJECTIVE} surroundings 0 | Non-{ADJECTIVE} surroundings 3
+IdeoDiversity_Standard_StyleDominance	Ideology			{ADJECTIVE}-style surroundings 2 | Non-{ADJECTIVE}-style surroundings 0
+IdeoLeaderResentmentAbhorrent	Ideology			(none) -5
+IdeoLeaderResentmentDisapproved	Ideology			(none) -3
+IdeoLeaderResentmentHorrible	Ideology			(none) -4
+IdeoLeaderResentmentStandard	Ideology			(none) -2
+IdeoRoleApparelRequirementNotMet	Ideology			Want {ROLE_label} apparel -4
+IdeoRoleEmpty	Ideology			No {ROLE_label} -5
+IdeoRoleLost	Ideology	10		Lost {ROLE_label} role -15
+ImprisonedWithEntity	Anomaly			imprisoned with entity -15
+Incestuous	Core			incestuous
+Inebriated	Core			alcohol warmth 10 | quite inebriated 14 | drunk 20 | hammered 26
+IngestedDrug_Horrible	Ideology	3		used drug -15
+IngestedDrug_Know_Horrible	Ideology	5	100	used drug opinion -3
+IngestedHardDrug_Horrible	Ideology	3		used hard drug -15
+IngestedHardDrug_Know_Horrible	Ideology	5	100	used hard drug opinion -8
+IngestedHemogenPack	Biotech	5	5	ingested hemogen pack -5
+IngestedRecreationalDrug_Horrible	Ideology	3		used recreational drug -15
+IngestedRecreationalDrug_Know_Horrible	Ideology	5	100	used recreational drug opinion -5
+Inhumanizing_Required_Human	Anomaly			human shame -8
+InnocentPrisonerDied_Abhorrent	Ideology	6		innocent prisoner died (responsible) -20
+InnocentPrisonerDied_Horrible	Ideology	6		innocent prisoner died (responsible) -15
+InnocentPrisonerDied_Know_Abhorrent	Ideology	20	100	responsible for the death of a prisoner opinion -25
+InnocentPrisonerDied_Know_Abhorrent_Mood	Ideology	6	5	innocent prisoner died -7
+InnocentPrisonerDied_Know_Horrible	Ideology	20	100	responsible for the death of a prisoner opinion -15
+InspirationalSpeech	Core	8	10	inspirational speech 10
+InstalledOrgan_Abhorrent	Ideology	6		installed organ -30
+InstalledOrgan_Know_Abhorrent	Ideology	10	100	installed organ opinion -15
+InstalledOrgan_Know_Abhorrent_Mood	Ideology	8	5	installed organ -4
+InstalledProsthetic_Abhorrent	Ideology	6		installed enhancement -30
+InstalledProsthetic_Disapproved	Ideology	6		installed enhancement -5
+InstalledProsthetic_Know_Abhorrent	Ideology	20	100	installed enhancement opinion -10
+InstalledProsthetic_Know_Disapproved	Ideology	20	100	installed enhancement opinion -5
+Insulted	Core	20	300	insulted opinion -15
+InsultedMood	Core	2	10	insulted -5
+InvolvedInPsychicRitual_Abhorrent	Anomaly	4		involved in psychic ritual -12
+InvolvedInPsychicRitual_Disapproved	Anomaly	4		involved in psychic ritual -6
+InvolvedInPsychicRitual_Exalted	Anomaly	4		involved in psychic ritual 3
+InvolvedInPsychicRitual_Social_Abhorrent	Anomaly	4	100	involved in psychic ritual opinion -20
+InvolvedInPsychicRitual_Social_Disapproved	Anomaly	4	100	involved in psychic ritual opinion -10
+InvolvedInPsychicRitual_Social_Exalted	Anomaly	4	100	involved in psychic ritual opinion 10
+IsApostate_Abhorrent_Social	Ideology			apostate opinion -10
+IsApostate_Disapproved_Social	Ideology			apostate opinion -3
+IsApostate_Horrible_Social	Ideology			apostate opinion -5
+Jealous	Core			jealous of {0}'s bedroom -8
+JealousRage	Royalty	1		{WEAPON}'s jealousy -15
+JoyActivityInImpressiveRecRoom	Core	1	1	decent rec room 2 | slightly impressive rec room 3 | somewhat impressive rec room 4 | very impressive rec room 5 | extremely impressive rec room 6 | unbelievably impressive rec room 7 | wondrously impressive rec room 8
+Joyfuzz	Royalty			joyfuzz 30
+Joyous	Anomaly			joyous opinion 20
+JoyousPresence	Anomaly			Joyous presence 3
+Joywire	Core			joywire 30
+JuggernautSerum	Anomaly			juggernaut serum -10
+KillThirst	Biotech			kill thirst -1
+KillThirst_Weapon	Royalty			{WEAPON}'s kill thirst -4
+KillWithNobleWeapon	Ideology	1		victory by noble weapon 3
+KilledChild	Biotech	5	5	killed a child -6
+KilledChild_Opinion	Biotech			killed a child opinion -20
+KilledColonist	Core			killed colonist opinion -10
+KilledColonyAnimal	Core			killed colony animal opinion -5
+KilledHumanlikeBloodlust	Core	4	5	killed someone 12
+KilledInnocentAnimal_Disapproved	Ideology	6		killed innocent {0} -5
+KilledInnocentAnimal_Horrible	Ideology	6		killed innocent {0} -15
+KilledInnocentAnimal_Know_Abhorrent	Ideology	6	100	killed innocent animal opinion -15
+KilledInnocentAnimal_Know_Abhorrent_Mood	Ideology	6	5	innocent animal killed -4
+KilledInnocentAnimal_Know_Disapproved	Ideology	6	100	killed innocent animal opinion -5
+KilledInnocentAnimal_Know_Disapproved_Mood	Ideology	6	5	innocent animal killed -1
+KilledInnocentAnimal_Know_Horrible	Ideology	6	100	killed innocent animal opinion -10
+KilledInnocentAnimal_Know_Horrible_Mood	Ideology	6	5	innocent animal killed -2
+KilledMyBirthMother	Biotech	120	300	killed my birth mother opinion -80
+KilledMyBondedAnimal	Core	60	300	killed my bonded animal opinion -10
+KilledMyBrother	Core	120	300	killed my brother opinion -80
+KilledMyDaughter	Core	120	300	killed my daughter opinion -80
+KilledMyFather	Core	120	300	killed my father opinion -80
+KilledMyFiance	Core	120	300	killed my fiance opinion -65
+KilledMyFriend	Core	60	300	killed my friend opinion -35
+KilledMyKin	Core	60	300	killed my kin opinion -15
+KilledMyLover	Core	120	300	killed my lover opinion -50
+KilledMyMother	Core	120	300	killed my mother opinion -80
+KilledMyRival	Core	60	300	killed my rival opinion 35
+KilledMySister	Core	120	300	killed my sister opinion -80
+KilledMySon	Core	120	300	killed my son opinion -80
+KilledMySpouse	Core	120	300	killed my spouse opinion -65
+KindWords	Core	20	300	kind words opinion 15
+KindWordsMood	Core	2	10	kind words 5
+KnowBuriedInSarcophagus	Core	8	4	buried in sarcophagus 4
+KnowButcheredHumanlikeCorpse	Core	6	1	we butchered humanlike -6
+KnowColonistDied	Core	6	5	colonist died -3
+KnowColonistExecuted	Core	6	5	justified execution of colonist -2 | colonist euthanized -3 | colonist executed -5 | colonist organ-harvested -6 | colonist ripscanned -6
+KnowColonistOrganHarvested	Core	8	5	colonist's organ harvested -5
+KnowGuestExecuted	Core	6	5	justified execution -2 | someone was euthanized -3 | someone was executed -5 | someone was organ-murdered -6 | someone was ripscanned -6
+KnowGuestOrganHarvested	Core	8	5	someone's organ harvested -5
+KnowPrisonerDiedInnocent	Core	6	5	innocent prisoner died -5
+KnowPrisonerSold	Core	4	5	prisoner sold -3
+LacklusterFuneral	Ideology	6	3	lackluster funeral -1
+ListeningToHarp	Royalty			listening to harp 2
+ListeningToHarpsichord	Royalty			listening to harpsichord 4
+ListeningToPiano	Royalty			listening to piano 6
+LookChangeDesired	Ideology			look change desired -2
+LostTitle	Royalty	7		Lost {TITLE} title -8
+LoveReading	Core			I love reading 4 | I really love reading 6
+Lovin_Know_Abhorrent	Ideology	5	100	lustful act opinion -20
+Lovin_Know_Approved	Ideology	5	100	lovin' afterglow opinion 5
+Lovin_Know_Disapproved	Ideology	5	100	act of desire opinion -5
+Lovin_Know_Horrible	Ideology	5	100	lustful act opinion -10
+MadeStatueOfMe	Odyssey	20	3	made statue of me opinion 12
+Man	Core			man opinion -25
+MasochistPain	Core			masochist in minor pain 5 | masochist in serious pain 10 | masochist in intense pain 15 | masochist in mind-shattering pain 20
+MasochistWearingBodyStrap	Ideology			masochist body strapped 3
+MasochistWearingCollar	Ideology			masochist collared 2
+MasterfulConversion	Ideology	6	3	masterful conversion 6
+MineableDestroyed_Disapproved	Ideology	2	1	destroyed natural wall -3
+MineableDestroyed_Horrible	Ideology	2	1	destroyed natural wall -20
+MineableDestroyed_Prohibited	Ideology	2	1	destroyed natural wall -40
+Mined_Disapproved	Ideology	2	1	mined -3
+Mined_Horrible	Ideology	2	1	mined -20
+Mined_Know_Disapproved	Ideology	2	100	mined opinion -5
+Mined_Know_Disapproved_Mood	Ideology	2	5	mined -1
+Mined_Know_Horrible	Ideology	2	100	mined opinion -10
+Mined_Know_Horrible_Mood	Ideology	2	5	mined -2
+Mined_Know_Prohibited	Ideology	4	100	mined opinion -15
+Mined_Know_Prohibited_Mood	Ideology	2	5	mined -4
+MinifiedTreeDied_Know_Disapproved_Mood	Ideology	3	5	extracted tree died -1
+MinifiedTreeDied_Know_Horrible_Mood	Ideology	3	5	extracted tree died -2
+MinifiedTreeDied_Know_Prohibited_Mood	Ideology	3	5	extracted tree died -4
+Miscarried	Biotech	10		miscarried -12
+MissingTongue	Core			missing tongue -8
+MoodOffsetHappy	Biotech			genetic optimism 5
+MoodOffsetUnhappy	Biotech			genetic pessimism -5
+MoodOffsetVeryHappy	Biotech			genetic joy 10
+MoodOffsetVeryUnhappy	Biotech			genetic depression -10
+MutatedMyArm	Anomaly			mutated my arm opinion -30
+MyAuntDied	Core	30.0	10	my aunt {0} died -4
+MyAuntLost	Core	30.0	10	my aunt {0} lost -4
+MyBirthMotherDied	Biotech	30.0	10	my birth mother {0} died -8
+MyBirthMotherLost	Biotech	30.0	10	my birth mother {0} lost -8
+MyBrotherDied	Core	30.0	10	my brother {0} died -14
+MyBrotherLost	Core	30.0	10	my brother {0} lost -14
+MyChildHappy	Biotech			my child {CHILD_nameDef} is happy 6
+MyChildSad	Biotech			my child {CHILD_nameDef} is unhappy -6
+MyChildrenHappy	Biotech			my children are happy 8
+MyChildrenSad	Biotech			my children are unhappy -8
+MyCousinDied	Core	30.0	10	my cousin {0} died -4
+MyCousinLost	Core	30.0	10	my cousin {0} lost -4
+MyCryingBaby	Biotech	0.25	3	my baby is crying -4
+MyDaughterDied	Core	30.0	10	my daughter {0} died -20
+MyDaughterLost	Core	30.0	10	my daughter {0} lost -20
+MyFatherDied	Core	30.0	10	my father {0} died -8
+MyFatherLost	Core	30.0	10	my father {0} lost -8
+MyFianceDied	Core	30.0	10	my fiance {0} died -18
+MyFianceLost	Core	30.0	10	my fiance {0} lost -18
+MyFianceeDied	Core	30.0	10	my fiancée {0} died -18
+MyFianceeLost	Core	30.0	10	my fiancée {0} lost -18
+MyGigglingBaby	Biotech	0.25	3	my baby giggling 8
+MyGrandchildDied	Core	30.0	10	my grandchild {0} died -12
+MyGrandchildLost	Core	30.0	10	my grandchild {0} lost -12
+MyGrandparentDied	Core	30.0	10	my grandparent {0} died -4
+MyGrandparentLost	Core	30.0	10	my grandparent {0} lost -4
+MyHalfSiblingDied	Core	30.0	10	my half-sibling {0} died -5
+MyHalfSiblingLost	Core	30.0	10	my half-sibling {0} lost -5
+MyHusbandDied	Core	30.0	10	my husband {0} died -20
+MyHusbandLost	Core	30.0	10	my husband {0} lost -20
+MyKinDied	Core	30.0	10	my kin {0} died -4
+MyKinLost	Core	30.0	10	my kin {0} lost -4
+MyLoverDied	Core	30.0	10	my lover {0} died -16
+MyLoverLost	Core	30.0	10	my lover {0} lost -16
+MyMotherDied	Core	30.0	10	my mother {0} died -8
+MyMotherLost	Core	30.0	10	my mother {0} lost -8
+MyNephewDied	Core	30.0	10	my nephew {0} died -5
+MyNephewLost	Core	30.0	10	my nephew {0} lost -5
+MyNieceDied	Core	30.0	10	my niece {0} died -5
+MyNieceLost	Core	30.0	10	my niece {0} lost -5
+MyOrganHarvested	Core	8	5	my organ harvested -30
+MyParentHappy	Biotech		1	parent is happy 6
+MyParentsHappy	Biotech		1	parents are happy 12
+MySisterDied	Core	30.0	10	my sister {0} died -14
+MySisterLost	Core	30.0	10	my sister {0} lost -14
+MySonDied	Core	30.0	10	my son {0} died -20
+MySonLost	Core	30.0	10	my son {0} lost -20
+MyUncleDied	Core	30.0	10	my uncle {0} died -4
+MyUncleLost	Core	30.0	10	my uncle {0} lost -4
+MyWifeDied	Core	30.0	10	my wife {0} died -20
+MyWifeLost	Core	30.0	10	my wife {0} lost -20
+Naked	Core			naked -6
+NeedBeauty	Core			hideous environment -15 | ugly environment -10 | unsightly environment -5 | pretty environment 5 | beautiful environment 10 | gorgeous environment 15
+NeedComfort	Core			uncomfortable -3 | comfortable 4 | quite comfortable 6 | extremely comfortable 8 | luxuriantly comfortable 10
+NeedFood	Core			hungry -6 | ravenously hungry -12 | malnourished -20 | badly malnourished -26 | starving -32 | advanced starvation -38 | extreme starvation -44
+NeedIndoors	Core			just outdoors -1 | outdoors -3 | long outdoors -5 | very long outdoors -7 | brutal outdoors -8
+NeedJoy	Core			recreation-starved -20 | recreation-deprived -10 | recreation unfulfilled -5 | recreation satisfied 5 | recreation fully satisfied 10
+NeedLearning	Biotech			learning-starved -20 | learning-deprived -10 | learning unfulfilled -5 | learning satisfied 5 | learning fully satisfied 10
+NeedNeuralSupercharge	Ideology			want neural supercharge -6
+NeedOutdoors	Core			entombed underground -9 | trapped underground -7 | cabin fever -5 | trapped indoors -3 | stuck indoors -1
+NeedPlay	Biotech			desperately wants to play -20 | really wants to play -10 | wants to play -5 | entertained 5 | very entertained 10
+NeedRest	Core			drowsy -6 | tired -12 | exhausted -18
+NeedRoomSize	Core			confined interior -10 | cramped interior -5 | spacious interior 5
+NeuroquakeEcho	Royalty	10.0	3	neuroquake echo -12
+NeurosisPulse	Anomaly			neurosis pulse -4
+NewColonyHope	Core	8		initial hope 5
+NewColonyOptimism	Core	8		initial optimism 10
+NightOwlDuringTheDay	Core			night owl in daytime -10
+NightOwlDuringTheNight	Core			night owl at night 16
+NoPsychicRituals	Anomaly			no psychic rituals -3
+NoRecentExecution	Ideology			no execution -3
+NoRecentHumanMeat_Preferred	Ideology			want human meat -2
+NoRecentHumanMeat_RequiredRavenous	Ideology			want human meat -8
+NoRecentHumanMeat_RequiredStrong	Ideology			want human meat -4
+NotBondedAnimalMaster	Core			not {0}'s master -3 | not master of {0} -3
+NoxiousHaze	Biotech			acidic smog -5
+Nuzzled	Core	1	3	nuzzled 4 | nuzzled 6
+ObeliskAbduction	Anomaly	3		obelisk abduction -3 | obelisk abduction 12
+ObservedGibbetCage	Ideology	1	5	observed gibbet cage -3
+ObservedLayingCorpse	Core	0.5	3	observed corpse -4
+ObservedLayingRottingCorpse	Core	0.5	5	observed rotting corpse -6
+ObservedSkullspike	Ideology	1	5	observed skullspike -3
+ObservedTerror	Ideology	1	300	{THING_label}
+OnDuty	Core	25	1	on duty 12
+OnKill_BadThought	Royalty	3	5	{WEAPON}'s kill sorrow -3
+OnKill_GoodThought	Royalty	3	5	{WEAPON}'s kill happiness 6
+OpinionOfMyLover	Core			opinion of my {0} {1}
+OtherTravelerArrested	Royalty	10	5	traveler arrested -12
+OtherTravelerDied	Royalty	10	5	traveler died -12
+OtherTravelerLeftBehind	Royalty	10	5	traveler left behind -12
+OtherTravelerSurgicallyViolated	Royalty	10	5	traveler surgically violated -12
+Pain	Core			minor pain -5 | serious pain -10 | intense pain -15 | mind-shattering pain -20
+Pain_Idealized	Ideology			minor pain 3 | serious pain 5 | intense pain 7 | mind-shattering pain 9
+ParticipatedInRaid_Required	Ideology	5	300	participated in raid 6
+ParticipatedInRaid_Respected	Ideology	5	300	participated in raid 3
+PartnerMiscarried	Biotech	10		{0} miscarried -12
+PawnWithBadOpinionDied	Core	10	5	my rival {0} died 10
+PawnWithBadOpinionLost	Core	10	5	my rival {0} lost 10
+PawnWithGoodOpinionDied	Core	20	5	my friend {0} died -10
+PawnWithGoodOpinionLost	Core	20	5	my friend {0} lost -10
+PlayedWithCube	Anomaly	1		cube joy 15
+PlayedWithMe	Biotech	3	5	played with me opinion 8
+PleasurePulse	Anomaly			pleasure pulse 12
+PreferredXenotype	Biotech			preferred xenotype opinion 10 | disliked xenotype opinion -30
+PreferredXenotypeMakeup	Biotech			all preferred xenotypes 2 | some disliked xenotypes -2 | many disliked xenotypes -3 | tons of disliked xenotypes -4
+PregnancyAttitude	Biotech			new pregnancy 6 | new pregnancy -3
+PregnancyEnded	Biotech	5	3	pregnancy ended 5
+PregnancyMood_Collapse	Biotech			pregnancy mood collapse -14
+PregnancyMood_Down	Biotech			pregnancy mood down -8
+PregnancyMood_High	Biotech			pregnancy mood high 8
+PregnancyMood_Up	Biotech			pregnancy mood up 4
+PregnancyTerminated	Biotech	10	3	pregnancy terminated -5 | pregnancy terminated -10 | pregnancy terminated -20
+Pretty	Core			physically appealing opinion 20 | physically stunning opinion 40
+PrisonBarracks	Core			awful barracks -4 | dull barracks -2 | slightly impressive barracks 1 | somewhat impressive barracks 2 | very impressive barracks 3 | extremely impressive barracks 4 | unbelievably impressive barracks 5 | wondrously impressive barracks 6
+PrisonCell	Core			awful prison cell -2 | mediocre prison cell 1 | decent prison cell 2 | slightly impressive prison cell 3 | impressive prison cell 4 | very impressive prison cell 5 | extremely impressive prison cell 6 | unbelievably impressive prison cell 7 | wondrously impressive prison cell 8
+PrisonerBanishedToDie	Core	6	5	prisoner banished to death -4
+PrisonerDied_Know_Respected	Ideology	20	100	responsible for the death of a prisoner opinion 15
+PrisonerDied_Respected	Ideology	6		prisoner died (responsible) 10
+ProsthophileHappy	Core			body modder pleased 4 | body modder quite pleased 7 | body modder delighted 9 | body modder enchanted 11 | body modder overjoyed 12 | machine body is complete 13
+ProsthophileNoProsthetic	Core			body modder frustrated -4
+ProsthophobeUnhappy	Core			body purist squeamish -10 | body purist disgusted -15 | body purist violated -20 | body purist horrified -25 | body purist nightmare -30 | I have become what I hate -35
+PsilocapHigh	Odyssey			psilocap hallucinations 5 | psilocap hallucinations 14 | psilocap hallucinations 24
+PsychicArchotechEmanator_Core	Ideology			archotech emanation -18 | archotech emanation -9
+PsychicArchotechEmanator_Grand	Ideology			archotech emanation -14 | archotech emanation -7
+PsychicArchotechEmanator_Major	Ideology			archotech emanation -10 | archotech emanation -5
+PsychicBond	Biotech			psychic bond opinion 50
+PsychicBondProximity	Biotech			psychic bond 12 | psychic bond distance -10
+PsychicBondTorn	Biotech	30		psychic bond torn ({0}) -25
+PsychicDrone	Core			psychic soothe 16 | low psychic drone -12 | moderate psychic drone -22 | high psychic drone -30 | extreme psychic drone -40
+PsychicEmanatorSoothe	Core			psychic emanator soothe 5
+PsychicEntropyOverloaded	Royalty			minor psychic breakdown -6 | major psychic breakdown -12 | total psychic breakdown -18
+PsychicHarmonization	Royalty		100	psychic harmony: {HARMONIZER_labelShort} 8
+PsychicLove	Royalty			psychic love opinion 40
+PsychicRitualGuilt	Anomaly	6	3	{RITUAL} guilt -3 | {RITUAL} guilt -6 | {RITUAL} guilt -10
+PsychicRitualPerformed_Abhorrent	Anomaly	4	2	psychic ritual performed -4
+PsychicRitualPerformed_Disapproved	Anomaly	4	2	psychic ritual performed -2
+PsychicRitualVictim	Anomaly	20		psychic ritual victim -18
+PsychiteTeaHigh	Core			psychite tea 12
+PsychiteWithdrawal	Core			(none) | psychite withdrawal -35
+PyroUsed	Core	0.333	1	used flame weapon 8
+PyromaniacHappy	Core			pyromaniac has incendiary weapon 2
+PyromaniacNearFire	Core		4	beautiful fire 2
+Pyrophobia	Biotech			afraid of fire -10
+Ranching_Central_AnimalMassPerCapita	Ideology			no animals -3 | scarce animals -2 | few animals -1 | some animals 1 | lots of animals 2 | tons of animals 3
+Ranching_SowedPlant	Ideology	2		sowed human food plant -4
+RapportBuilt	Core	20	300	rapport built opinion 2
+ReadingTome	Anomaly			Fascinating tome 8
+RebuffedMyRomanceAttempt	Core	10	300	rebuffed me opinion -10
+RebuffedMyRomanceAttemptMood	Core	3.0	5	rebuffed by {0} -5
+RecentConquest_Required	Ideology			recent conquest 12 | no recent conquest -12
+RecentConquest_Respected	Ideology			recent conquest 6 | no recent conquest -6
+Recluse	Biotech			recluse alone 12 | recluse in small group 6 | recluse crowded -4 | recluse very crowded -8
+RecruitedMe	Core	120	1	recruited me opinion 20
+ReignedInThroneroom	Royalty	1	1	awful throneroom -6 | dull throneroom -4 | mediocre throneroom -2 | very impressive throneroom 2 | extremely impressive throneroom 4 | unbelievably impressive throneroom 5 | wondrously impressive throneroom 6
+RejectedMyProposal	Core	60	300	rejected my proposal opinion -30
+RejectedMyProposalMood	Core	25.0	5	my proposal was rejected by {0} -18
+ReleasedHealthyPrisoner	Core	6	5	prisoner released 2
+RelicAtRitual	Ideology	4		{RELICNAME} at ritual 2 | two relics at ritual 3 | three relics at ritual 4
+RelicDestroyed	Ideology	30	5	relic destroyed -5
+RelicLost	Ideology	30	5	relic lost -5
+RelicsCollected	Ideology	15	1	all relics collected 15
+Rescued	Core	30	5	rescued 18
+RescuedMe	Core	30	300	rescued me opinion 15
+RescuedMeByOfferingHelp	Core	30	300	rescued me opinion 25
+RescuedRelative	Core	30	5	rescued {0} 18
+ResettledRecently	Odyssey			new location 4 | new location 2 | want new location -3 | want new location -6
+RotStink	Core			rot stink -10 | awful rot stink -16
+RotStinkLingering	Core			rot stink lingering -6
+SatisfyingBlinding	Ideology	6	3	satisfying blinding 1
+SatisfyingExecution	Ideology	6	3	satisfying execution 6
+SatisfyingSacrifice	Ideology	6	3	satisfying sacrifice 5
+SatisfyingScarification	Ideology	6	3	satisfying scarification 1
+ScanningSickness	Biotech			scanning sickness -8
+ScarificationCeremony_Know_Horrible	Ideology	4		Scarification ceremony -2
+ScarificationCeremony_Self_Extreme	Ideology	4		got scarified 6
+ScarificationCeremony_Self_Heavy	Ideology	4		got scarified 5
+ScarificationCeremony_Self_Minor	Ideology	4		got scarified 3
+Scarification_Extreme	Ideology			scarified 3 | not scarified -3 | insufficiently scarified -3
+Scarification_Extreme_Opinion	Ideology			scarified opinion 10 | not scarified opinion -10 | insufficiently scarified opinion -5
+Scarification_Heavy	Ideology			scarified 2 | not scarified -2 | insufficiently scarified -2
+Scarification_Heavy_Opinion	Ideology			scarified opinion 5 | not scarified opinion -5 | insufficiently scarified opinion -3
+Scarification_Minor	Ideology			scarified 1 | not scarified -1 | insufficiently scarified -1
+Scarification_Minor_Opinion	Ideology			scarified opinion 3 | not scarified opinion -3 | insufficiently scarified opinion -2
+SelfDislikedXenotype	Biotech			I am disliked xenotype -6
+SharedBed	Core			sharing bed
+Sick	Core			sick -5
+SkillBookPassion	Core			interesting textbook 6 | amazing textbook 10
+Skullspike_Desired	Ideology			skullspikes 1 | skullspikes 2 | skullspikes 3
+Skullspike_Disapproved	Ideology			skullspikes -1 | skullspikes -2 | skullspikes -3
+SlabBed_Preferred	Ideology			slept on slab bed 2
+SlaughteredAnimal_Disapproved	Ideology	6		slaughtered animal -5
+SlaughteredAnimal_Horrible	Ideology	6		slaughtered animal -15
+SlaughteredAnimal_Know_Disapproved	Ideology	20	100	slaughtered animal opinion -3
+SlaughteredAnimal_Know_Disapproved_Mood	Ideology	6	5	animal slaughtered -1
+SlaughteredAnimal_Know_Horrible	Ideology	20	100	slaughtered animal opinion -5
+SlaughteredAnimal_Know_Horrible_Mood	Ideology	6	5	animal slaughtered -2
+SlaughteredAnimal_Know_Prohibited	Ideology	20	100	slaughtered animal opinion -10
+SlaughteredAnimal_Know_Prohibited_Mood	Ideology	6	5	animal slaughtered -4
+SlaughteredFish_Disapproved	Odyssey	6		slaughtered fish -4
+SlaughteredFish_Know_Disapproved	Odyssey	6	1	killed fish opinion -5
+SlaughteredFish_Know_Disapproved_Mood	Odyssey	6	1	fish slaughtered -2
+SlaughteredFish_Know_Prohibited	Odyssey	6	1	killed fish opinion -10
+SlaughteredFish_Know_Prohibited_Mood	Odyssey	6	1	fish slaughtered -4
+SlaughteredFish_Sacred	Odyssey	1	1	fished recently 2
+SlaughteredFish_Sacred_NoFish	Odyssey			not enough fish -4
+Slavery_Abhorrent_SlavesInColony	Ideology			slaves in colony -3
+Slavery_Disapproved_SlavesInColony	Ideology			slaves in colony -1
+Slavery_Honorable_NoSlavesInColony	Ideology			no slaves in colony -2
+Slavery_Honorable_SlavesInColony	Ideology			slaves in colony 1
+Slavery_Horrible_SlavesInColony	Ideology			slaves in colony -2
+SleepDisturbed	Core	1	3	disturbed sleep -1
+SleepSuppressor	Anomaly			Sleep suppressor -6
+SleptInBarracks	Core	1	1	awful barracks -7 | dull barracks -5 | mediocre barracks -4 | decent barracks -3 | slightly impressive barracks -2 | impressive barracks -1 | very impressive barracks 1 | extremely impressive barracks 2 | unbelievably impressive barracks 3 | wondrously impressive barracks 4
+SleptInBedroom	Core	1	1	awful bedroom -2 | mediocre bedroom 1 | decent bedroom 2 | slightly impressive bedroom 3 | impressive bedroom 4 | very impressive bedroom 5 | extremely impressive bedroom 6 | unbelievably impressive bedroom 7 | wondrously impressive bedroom 8
+SleptInCold	Core	1	1	slept in the cold -4
+SleptInHeat	Core	1	1	slept in the heat -4
+SleptInRoomWithSlave	Ideology	1	1	shared room with slave -3
+SleptOnGround	Core	1	1	slept on ground -4
+SleptOutside	Core	1	1	slept outside -4
+SleptUsingSleepAccelerator	Ideology	1	1	used sleep accelerator 3
+Slighted	Core	20	300	slighted opinion -5
+SmokeleafHigh	Core			high on smokeleaf 13
+SmokeleafWithdrawal	Core			(none) | smokeleaf withdrawal -20
+SoakingWet	Core	0.1	1	soaking wet -3
+SoldMyBondedAnimal	Core	60	10	bonded animal given away opinion -10
+SoldMyBondedAnimalMood	Core	60	10	bonded animal given away -10
+SoldMyLovedOne	Core	120	10	loved one sold -10
+SoldOrgan_Disapproved	Ideology	6		sold organ -8
+SoldOrgan_Know_Disapproved	Ideology	10	100	sold organ opinion -10
+SoldOrgan_Know_Horrible_Mood	Ideology	8	5	organ sold -2
+SoldPrisoner	Core			sold prisoner to slavery opinion -15
+SoldSlave_Disapproved	Ideology	6	1	sold slave -5
+SoldSlave_Honorable	Ideology	6	1	sold slave 4
+SoldSlave_Horrible	Ideology	6	1	sold slave -10
+SoldSlave_Know_Abhorrent	Ideology	15	100	sold slave opinion -20
+SoldSlave_Know_Abhorrent_Mood	Ideology	6	5	slave sold -10
+SoldSlave_Know_Disapproved	Ideology	15	100	sold slave opinion -5
+SoldSlave_Know_Disapproved_Mood	Ideology	6	5	slave sold -2
+SoldSlave_Know_Honorable	Ideology	25	100	sold slave opinion 10
+SoldSlave_Know_Honorable_Mood	Ideology	6	5	slave sold 2
+SoldSlave_Know_Horrible	Ideology	15	100	sold slave opinion -10
+SoldSlave_Know_Horrible_Mood	Ideology	6	5	slave sold -3
+SpaceHabitat_Mood	Odyssey			Planetary habitat -2 | Space habitat 4
+SpectacularBlinding	Ideology	6	3	spectacular blinding 3
+SpectacularExecution	Ideology	6	3	spectacular execution 8
+SpectacularSacrifice	Ideology	6	3	spectacular sacrifice 8
+SpectacularScarification	Ideology	6	3	spectacular scarification 3
+SpokeToDisturbing	Anomaly	1	100	unsettling conversation opinion -3
+SpokeToDisturbingMood	Anomaly	1	10	unsettling conversation -4
+Stillbirth	Biotech	10		stillbirth -15
+SunlightSensitivity_Major	Biotech			sunlight sensitivity -12
+SunlightSensitivity_Mild	Biotech			sunlight sensitivity -6
+SwallowedByDarkness	Anomaly			swallowed by darkness -10
+TameVeneratedAnimalDied	Ideology	5	3	venerated {ANIMALKIND} died -5
+TeetotalerVsAddict	Core			teetotaler vs addict opinion -25
+TeetotalerVsChemicalInterest	Core			teetotaler vs chemical interest
+TendedByMedicalSpecialist	Ideology	4	100	tended by {0} 8
+TerribleBestowingCeremony	Royalty	6	3	terrible bestowing ceremony -3
+TerribleBlinding	Ideology	6	3	terrible blinding -2
+TerribleDuel	Ideology	6	3	terrible duel -3
+TerribleFestival	Ideology	6	3	terrible festival -3
+TerribleFuneral	Ideology	6	3	disgraceful funeral -3
+TerribleParty	Ideology	6	3	terrible party -3
+TerribleSacrifice	Ideology	6	3	terrible sacrifice -3
+TerribleScarification	Ideology	6	3	terrible scarification -2
+TerribleSkyLanterns	Ideology	6	3	terrible skylantern festival -3
+TerribleSpeech	Core	8	10	terrible speech -8
+TitleApparelMinQualityNotMet	Royalty			want {TITLE_label}-quality apparel -4
+TitleApparelRequirementNotMet	Royalty			want {TITLE_label}-specific apparel -4
+TitleBedroomRequirementsNotMet	Royalty			undignified bedroom -6
+TitleNoPersonalBedroom	Royalty			no personal bedroom -6
+TitleNoThroneRoom	Royalty			no throne room -8
+TitleThroneroomRequirementsNotMet	Royalty			undignified throneroom -8
+ToxWater	Odyssey	0.1	1	tox water -8
+ToxicFallout	Core			toxic fallout -5
+TradedOrgan_Abhorrent	Ideology	6		traded organ -30
+TradedOrgan_Know_Abhorrent	Ideology	10	100	traded organ opinion -30
+TradedOrgan_Know_Abhorrent_Mood	Ideology	8	5	organ traded -4
+TranshumanistAppreciation	Core			body modder appreciation opinion 8 | body modder appreciation opinion 16 | body modder appreciation opinion 24 | body modder appreciation opinion 32 | body modder appreciation opinion 40
+TravelAnticipation	Core			eager to travel 5 | excited to travel 10
+TreeDensityReduced	Ideology			healthy trees 0 | trees disturbed -2 | trees defaced -5 | trees damaged -8 | trees harmed -10 | trees defiled -13 | trees wrecked -16 | trees ravaged -20
+TreesDesired	Ideology			amazing trees 9 | amazing tree 8 | remarkable trees 7 | amazing tree 6 | rich forest 5 | full trees 4 | mixed trees 3 | full tree 2 | mini trees 4 | mini tree 2 | no tree -1 | no tree -2 | trees missed -3 | trees missed -4 | trees sorely missed -5
+TrialConvicted	Ideology	20		convicted -15
+TrialExonerated	Ideology	10		exonerated 8
+TrialFailed	Ideology	10		failed trial -8
+Ugly	Core			physically unsightly opinion -20 | physically hideous opinion -40
+UndergrounderIndoors	Core			undergrounder indoors 3
+UndergrounderOutdoors	Core			undergrounder outdoors -3
+UndergrounderUnderground	Core			underground 4
+UnforgettableDuel	Ideology	6	3	unforgettable duel 8
+UnforgettableFestival	Ideology	6	3	unforgettable festival 8
+UnforgettableParty	Ideology	6	3	unforgettable party 16
+UnforgettableSkyLanterns	Ideology	6	3	unforgettable skylantern festival 10
+UnimpressiveBestowingCeremony	Royalty	6	3	unimpressive bestowing ceremony -1
+UnimpressiveSkyLanterns	Ideology	6	3	boring skylanterns -1
+UninspiringSpeech	Core	8	10	uninspiring speech -4
+UnnaturalCorpse	Anomaly			unnatural corpse -6
+UnnaturalCorpseDestroyed	Anomaly	1		unnatural corpse is angry -12
+UnnaturalDarkness	Anomaly			unnatural darkness -5 | unnatural sky 5
+UsedDespisedWeapon	Ideology	2		used despised weapon -5
+UsedMeForPsychicRitual	Anomaly	30	300	used me for psychic ritual opinion -20
+VeneratedAnimalsOnMapOrCaravan	Ideology			venerated {ANIMAL_label} 1 | venerated {ANIMAL_label} 2 | venerated {ANIMAL_label} 3 | venerated {ANIMAL_label} 4 | venerated {ANIMAL_label} 5
+VoidCatharsis	Anomaly	3	5	void catharsis 30
+VoidClosed	Anomaly	30		void closed 8
+VoidCuriosity	Anomaly	10	1	Void curiosity -2
+VoidCuriositySatisfied	Anomaly	10	1	Void curiosity satisfied 6
+VoidFascination	Anomaly			captured entity 6
+VoidPleasure	Anomaly			void pleasure 8
+Voidsight	Anomaly		1	voidsight -4
+VolcanicAsh	Odyssey			volcanic ash -3
+WakeUpWithdrawal	Core			(none) | wake-up withdrawal -22
+WantToSleepWithSpouseOrLover	Core			sleeping alone -4
+WasEnslaved	Ideology	12	1	was enslaved -6
+WasImprisoned	Core	12	1	was imprisoned -6
+WasTaught	Biotech	20		taught me a skill opinion 8
+WearingColor_Favorite	Ideology			wearing favorite color 1
+WearingColor_Ideo	Ideology			wearing ideoligion color 1
+WearingDreadLeather	Anomaly			dread leather {0} -2 | dread leather {0} (+1) -4 | dread leather {0} (+2) -6 | dread leather {0} etc -8
+WieldingNobleOrDespisedWeapon	Ideology			wielding {WEAPON} 3 | wielding {WEAPON} -5
+WillDiminished	Ideology	20	300	will diminished opinion -2
+WitnessedDeathAlly	Core	2	5	witnessed ally's death -5
+WitnessedDeathBloodlust	Core	4	5	witnessed death with bloodlust 8
+WitnessedDeathFamily	Core	6	1	witnessed family member's death -6
+WitnessedDeathNonAlly	Core	1	1	witnessed outsider's death -3
+Woman	Core			woman opinion -25
+WrongApparelGender	Core			wearing {0} apparel -5
+XenogermHarvested_Prisoner	Biotech	25	1	genes harvested -8
+YayoHigh	Core			high on yayo 35
+YoungstersHappy	Biotech		3	happy youngsters 2
+YoungstersSad	Biotech		3	sad youngsters -2

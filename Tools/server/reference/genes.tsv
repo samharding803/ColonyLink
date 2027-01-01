@@ -1,0 +1,177 @@
+defName	label	dlc	group	complexity	metabolism	archites	effect	needsGene	cosmetic
+AcidSpray	acid spray	Biotech	Ability	1	-2		ability AcidSpray		
+AddictionImmune	{0} impervious ({0} = skill or drug)	Biotech	Drugs	2	-5		addictionChanceFactor 0		
+AddictionResistant	{0} resistant ({0} = skill or drug)	Biotech	Drugs	1	-2		addictionChanceFactor 0.5		
+Ageless	ageless	Biotech	Archite	3	0	1			yes
+Aggression_Aggressive	aggressive	Biotech	Violence	1	2		socialFightChanceFactor 2, prisonBreakMTBFactor 0.6, aggroMentalBreakSelectionChanceFactor 2		
+Aggression_DeadCalm	dead calm	Biotech	Violence	1	-1		socialFightChanceFactor 0, prisonBreakMTBFactor -1, aggroMentalBreakSelectionChanceFactor 0		
+Aggression_HyperAggressive	hyper-aggressive	Biotech	Violence	1	3		socialFightChanceFactor 3, prisonBreakMTBFactor 0.4, aggroMentalBreakSelectionChanceFactor 999		
+AnimalWarcall	animal warcall	Biotech	Ability	1	-3		ability AnimalWarcall		
+AptitudePoor	poor {0} ({0} = skill or drug)	Biotech	Aptitudes	1	1		skill level -4		
+AptitudeRemarkable	great {0} ({0} = skill or drug)	Biotech	Aptitudes	2	-3		skill level +8		
+AptitudeStrong	strong {0} ({0} = skill or drug)	Biotech	Aptitudes	2	-1		skill level +4		
+AptitudeTerrible	awful {0} ({0} = skill or drug)	Biotech	Aptitudes	1	2		skill level -8		
+ArchiteMetabolism	archite metabolism	Biotech	Archite	6	6	2			
+Beard_Always	unisex beards	Biotech	Cosmetic	0	0				yes
+Beard_BushyOnly	only bushy beards	Biotech	Cosmetic	0	0				yes
+Beard_NoBeardOnly	beardless	Biotech	Cosmetic	0	0				yes
+Beauty_Beautiful	very attractive	Biotech	Beauty	1	-2		PawnBeauty +2		
+Beauty_Pretty	attractive	Biotech	Beauty	1	-1		PawnBeauty +1		
+Beauty_Ugly	unattractive	Biotech	Beauty	1	1		PawnBeauty -1		
+Beauty_VeryUgly	very unattractive	Biotech	Beauty	1	2		PawnBeauty -2		
+Bloodfeeder	bloodfeeder	Biotech	Hemogen	1	-1		ability Bloodfeed, minAgeActive 3	Hemogenic	
+Body_Fat	fat body	Biotech	Cosmetic_Body	0	0				yes
+Body_Hulk	hulk body	Biotech	Cosmetic_Body	0	0				yes
+Body_Standard	standard body	Biotech	Cosmetic_Body	0	0				yes
+Body_Thin	thin body	Biotech	Cosmetic_Body	0	0				yes
+Brow_Heavy	heavy brow	Biotech	Cosmetic	0	0				yes
+CaveDweller	indoor dweller	Biotech	Miscellaneous	1	-1				
+ChemicalDependency	{0} dependency ({0} = skill or drug)	Biotech	Drugs	1	4		addictionChanceFactor 0		
+Coagulate	coagulate	Biotech	Hemogen	1	-1		ability Coagulate, minAgeActive 3	Hemogenic	
+DarkVision	dark vision	Biotech	Miscellaneous	1	-1		ignoreDarkness true		
+Deathless	deathless	Biotech	Archite	7	0	1	special: Deathless		
+Deathrest	deathrest	Biotech	Hemogen	1	6		minAgeActive 3	Hemogenic	
+Delicate	delicate	Biotech	Pain	1	3		trait Delicate		
+DiseaseFree	non-senescent	Biotech	Archite	3	0	1			yes
+Ears_Cat	cat ears	Biotech	Cosmetic	0	0				yes
+Ears_Floppy	floppy ears	Biotech	Cosmetic	0	0				yes
+Ears_Human	human ears	Biotech	Cosmetic	0	0				yes
+Ears_Pig	pig ears	Biotech	Cosmetic	0	0				yes
+Ears_Pointed	pointed ears	Biotech	Cosmetic	0	0				yes
+ElongatedFingers	elongated fingers	Biotech	Miscellaneous	1	-1		Manipulation x1.1		
+Eyes_Gray	gray eyes	Biotech	Cosmetic	0	0				yes
+Eyes_Red	red eyes	Biotech	Cosmetic	0	0				yes
+FacialRidges	facial ridges	Biotech	Cosmetic	0	0				yes
+Fertile	fertile	Biotech	Reproduction	1	0		Fertility x2		
+FireResistant	fire resistant	Biotech	ResistanceAndWeakness	1	-2		Flammability x0.1, Flame damage x0.25		
+FireSpew	fire spew	Biotech	Ability	1	-2		ability FireSpew		
+FireTerror	pyrophobia	Biotech	ResistanceAndWeakness	1	4		mentalBreakMtbDays 0.1, mentalBreakDef FireTerror, blocks trait Pyromaniac		
+FireWeakness	tinderskin	Biotech	ResistanceAndWeakness	1	2		Flame damage x4		
+FoamSpray	foam spray	Biotech	Ability	1	-2		ability FoamSpray		
+Furskin	furskin	Biotech	Miscellaneous	1	-1		ComfyTemperatureMin -10, missingGeneRomanceChanceFactor 0.2		
+Hair_BaldOnly	no hair	Biotech	Cosmetic	0	0				yes
+Hair_Blonde	blonde hair	Core	Cosmetic_Hair	0	0				yes
+Hair_BrightRed	red hair	Core	Cosmetic_Hair	0	0				yes
+Hair_DarkBlack	dark-black hair	Core	Cosmetic_Hair	0	0				yes
+Hair_DarkBrown	brown hair	Core	Cosmetic_Hair	0	0				yes
+Hair_DarkReddish	dark-reddish hair	Core	Cosmetic_Hair	0	0				yes
+Hair_DarkSaturatedReddish	dark-brown hair	Core	Cosmetic_Hair	0	0				yes
+Hair_Gray	gray hair	Core	Cosmetic_Hair	0	0				yes
+Hair_Grayless	grayless hair	Biotech	Miscellaneous	1	0				yes
+Hair_InkBlack	ink-black hair	Core	Cosmetic_Hair	0	0				yes
+Hair_LightBlue	blue hair	Core	Cosmetic_Hair	0	0				yes
+Hair_LightGreen	green hair	Core	Cosmetic_Hair	0	0				yes
+Hair_LightOrange	orange hair	Core	Cosmetic_Hair	0	0				yes
+Hair_LightPurple	purple hair	Core	Cosmetic_Hair	0	0				yes
+Hair_LightTeal	teal hair	Core	Cosmetic_Hair	0	0				yes
+Hair_LongOnly	long-haired	Biotech	Cosmetic	0	0				yes
+Hair_MidBlack	mid-black hair	Core	Cosmetic_Hair	0	0				yes
+Hair_Pink	pink hair	Core	Cosmetic_Hair	0	0				yes
+Hair_ReddishBrown	reddish-brown hair	Core	Cosmetic_Hair	0	0				yes
+Hair_SandyBlonde	sandy-blonde hair	Core	Cosmetic_Hair	0	0				yes
+Hair_ShortOnly	short-haired	Biotech	Cosmetic	0	0				yes
+Hair_SnowWhite	snow-white hair	Core	Cosmetic_Hair	0	0				yes
+Hands_Human	human hands	Biotech	Miscellaneous	0	0				yes
+Hands_Pig	trotter hands	Biotech	Miscellaneous	1	1		Manipulation x0.85		
+Head_Gaunt	gaunt head	Biotech	Cosmetic	0	0				yes
+Headbone_CenterHorn	center-horn	Biotech	Cosmetic	0	0				yes
+Headbone_Human	human headbone	Biotech	Cosmetic	0	0				yes
+Headbone_MiniHorns	mini-horns	Biotech	Cosmetic	0	0				yes
+HemogenDrain	hemogen drain	Biotech	Hemogen	1	6		resourceLossPerDay 0.08, minAgeActive 3	Hemogenic	
+Hemogenic	hemogenic	Biotech	Hemogen	1	1		resourceLossPerDay 0.02, minAgeActive 3		
+Immunity_Strong	strong immunity	Biotech	Healing	1	-1		ImmunityGainSpeed x1.1		
+Immunity_SuperStrong	super immunity	Biotech	Healing	2	-2		ImmunityGainSpeed x1.5		
+Immunity_Weak	weak immunity	Biotech	Healing	1	2		ImmunityGainSpeed x0.9		
+Inbred	inbred	Biotech	Miscellaneous	1	-2		Fertility x0.5, ImmunityGainSpeed x0.85, trait SlowLearner		
+Instability_Major	major cell instability	Biotech	Miscellaneous	1	4		LifespanFactor x0.6, CancerRate x5, ImmunityGainSpeed x0.92		
+Instability_Mild	mild cell instability	Biotech	Miscellaneous	1	2		LifespanFactor x0.8, CancerRate x3, ImmunityGainSpeed x0.96		
+Jaw_Baseline	human jaw	Biotech	Cosmetic	0	0				yes
+Jaw_Heavy	heavy jaw	Biotech	Cosmetic	0	0				yes
+KillThirst	kill thirst	Biotech	Violence	1	4		minAgeActive 13		
+KindInstinct	kind instinct	Biotech	Violence	1	-1		trait Kind		
+Learning_Fast	quick study	Biotech	Miscellaneous	2	-3		GlobalLearningFactor +0.5		
+Learning_Slow	slow study	Biotech	Miscellaneous	1	2		GlobalLearningFactor x0.5		
+Libido_High	high libido	Biotech	Reproduction	1	0		lovinMTBFactor 0.5		
+Libido_Low	low libido	Biotech	Reproduction	1	0		lovinMTBFactor 2		
+LongjumpLegs	longjump legs	Biotech	Hemogen	1	-2		ability Longjump	Hemogenic	
+LowSleep	low sleep	Biotech	Sleep	2	-4		RestFallRateFactor x0.4		
+MaxTemp_LargeIncrease	heat super-tolerant	Biotech	Temperature	1	-2		ComfyTemperatureMax +20		
+MaxTemp_SmallDecrease	heat weakness	Biotech	Temperature	1	1		ComfyTemperatureMax -5		
+MaxTemp_SmallIncrease	heat tolerant	Biotech	Temperature	1	-1		ComfyTemperatureMax +10		
+MeleeDamage_Strong	strong melee damage	Biotech	Violence	1	-2		MeleeDamageFactor x1.5		
+MeleeDamage_Weak	weak melee damage	Biotech	Violence	1	1		MeleeDamageFactor x0.5		
+MinTemp_LargeDecrease	cold super-tolerant	Biotech	Temperature	1	-2		ComfyTemperatureMin -20		
+MinTemp_SmallDecrease	cold tolerant	Biotech	Temperature	1	-1		ComfyTemperatureMin -10		
+MinTemp_SmallIncrease	cold weakness	Biotech	Temperature	1	1		ComfyTemperatureMin +5		
+Mood_Depressive	very unhappy	Biotech	Mood	1	5				
+Mood_Optimist	happy	Biotech	Mood	2	-1				
+Mood_Pessimist	unhappy	Biotech	Mood	1	3				
+Mood_Sanguine	very happy	Biotech	Mood	3	-2				
+MoveSpeed_Quick	fast runner	Biotech	Movement	1	-3		MoveSpeed +0.2		
+MoveSpeed_Slow	slow runner	Biotech	Movement	1	3		MoveSpeed -0.2		
+MoveSpeed_Space	low gravity adapted	Odyssey		1	1				
+MoveSpeed_VeryQuick	very fast runner	Biotech	Movement	1	-5		MoveSpeed +0.4		
+NakedSpeed	naked speed	Biotech	Movement	1	2				
+Nearsighted	nearsighted	Biotech	Miscellaneous	1	2		ShootingAccuracyFactor_Long x0.25, ShootingAccuracyFactor_Medium x0.5		
+Neversleep	never sleep	Biotech	Sleep	3	-6				
+Nose_Human	human nose	Biotech	Cosmetic	0	0				yes
+Nose_Pig	pig nose	Biotech	Miscellaneous	0	0		missingGeneRomanceChanceFactor 0.2		
+Pain_Extra	extra pain	Biotech	Pain	1	2		trait Wimp		
+Pain_Reduced	reduced pain	Biotech	Pain	1	-1		painFactor 0.5		
+PerfectImmunity	perfect immunity	Biotech	Archite	3	0	1	immune to Flu/Malaria/SleepingSickness/Plague/WoundInfection/LungRot/GutWorms/MuscleParasites/OrganDecay, immune to Flu/Malaria/SleepingSickness/Plague/WoundInfection/LungRot/GutWorms/MuscleParasites/OrganDecay		
+PiercingSpine	piercing spine	Biotech	Hemogen	1	-1		ability PiercingSpine	Hemogenic	
+PollutionRush	pollution stimulus	Biotech	Miscellaneous	1	-1		special: PollutionRush		
+PsychicAbility_Deaf	psychically deaf	Biotech	Psychic	1	2		trait PsychicSensitivity -2		
+PsychicAbility_Dull	psychically dull	Biotech	Psychic	1	1		trait PsychicSensitivity -1		
+PsychicAbility_Enhanced	psy-sensitive	Biotech	Psychic	1	-2		PsychicSensitivity +0.2, MeditationFocusGain +0.1, PsychicEntropyRecoveryRate +0.1		
+PsychicAbility_Extreme	super psy-sensitive	Biotech	Psychic	2	-5		PsychicSensitivity +0.4, MeditationFocusGain +0.2, PsychicEntropyRecoveryRate +0.2		
+PsychicBonding	psychic bonding	Biotech	Psychic	1	-1		special: PsychicBonding		
+Robust	robust	Biotech	Pain	1	-2		IncomingDamageFactor x0.75		
+RobustDigestion	robust digestion	Biotech	Miscellaneous	2	-2		RawNutritionFactor x1.8, dontMindRawFood true		
+Skin_Blue	blue skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_DeepRed	deep red skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_DeepYellow	deep yellow skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_Green	green skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_InkBlack	ink black skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_LightGray	light gray skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_Melanin1	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin2	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin3	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin4	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin5	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin6	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin7	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin8	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Melanin9	skin color	Core	Cosmetic_Skin	0	0				yes
+Skin_Orange	orange skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_PaleRed	pale red skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_PaleYellow	pale yellow skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_Purple	purple skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_SheerWhite	sheer white skin	Biotech	Cosmetic_Skin	0	0				yes
+Skin_SlateGray	slate gray skin	Biotech	Cosmetic_Skin	0	0				yes
+Sleepy	sleepy	Biotech	Sleep	1	2		RestFallRateFactor x1.4		
+Sterile	sterile	Biotech	Reproduction	1	1		Fertility x0, sterilize true		
+StrongStomach	strong stomach	Biotech	Miscellaneous	1	-1		foodPoisoningChanceFactor 0		
+Superclotting	superclotting	Biotech	Healing	1	-1		special: Clotting		
+Tail_Furry	furry tail	Biotech	Miscellaneous	1	-1		ComfyTemperatureMin -10		
+Tail_Smooth	smooth tail	Biotech	Miscellaneous	1	-1		Manipulation +0.05		
+TotalHealing	scarless	Biotech	Archite	4	0	1	preventPermanentWounds true		
+ToxResist_Partial	tox resistance	Biotech	ResistanceAndWeakness	1	-2		ToxicResistance +0.5		
+ToxResist_Total	tox immunity	Biotech	ResistanceAndWeakness	2	-4		ToxicResistance +1, immuneToToxGasExposure true		
+ToxicEnvironmentResistance_Partial	partial antitoxic lungs	Biotech	ResistanceAndWeakness	1	-1		ToxicEnvironmentResistance +0.5		
+ToxicEnvironmentResistance_Total	total antitoxic lungs	Biotech	ResistanceAndWeakness	2	-3		ToxicEnvironmentResistance +1, immuneToToxGasExposure true		
+UVSensitivity_Intense	intense UV sensitivity	Biotech	ResistanceAndWeakness	2	4				
+UVSensitivity_Mild	mild UV sensitivity	Biotech	ResistanceAndWeakness	1	3				
+Unstoppable	unstoppable	Biotech	Miscellaneous	1	-2		StaggerDurationFactor x0		
+VacuumResistance_Partial	vacuum resistant	Odyssey	ResistanceAndWeakness	1	-1		VacuumResistance +0.45, ComfyTemperatureMin -5		
+VacuumResistance_Total	breathless	Odyssey	Archite	3	0	1	ToxicEnvironmentResistance +1, VacuumResistance +1, ComfyTemperatureMin -5, immuneToToxGasExposure true		
+VerySleepy	very sleepy	Biotech	Sleep	1	4		RestFallRateFactor x1.8		
+ViolenceDisabled	violence disabled	Biotech	Violence	1	3				
+VoicePig	pig voice	Biotech	Cosmetic	0	0				yes
+VoiceRoar	roar voice	Biotech	Cosmetic	0	0				yes
+Voice_Human	human voice	Biotech	Cosmetic	0	0				yes
+WebbedPhalanges	webbed phalanges	Biotech	Movement	1	-1		Manipulation -0.05		
+WoundHealing_Fast	fast wound healing	Biotech	Healing	1	-2		InjuryHealingFactor x2		
+WoundHealing_Slow	slow wound healing	Biotech	Healing	1	2		InjuryHealingFactor x0.5		
+WoundHealing_SuperFast	superfast wound healing	Biotech	Healing	1	-3		InjuryHealingFactor x4		
+XenogermReimplanter	gene implanter	Biotech	Archite	3	0	1	ability ReimplantXenogerm		

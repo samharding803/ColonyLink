@@ -1,0 +1,117 @@
+defName	label	dlc	wildness	nutritionPerDay	bodySize	healthScale	hungerRate	moveSpeed	diet	products	pack	ridingSpeed	trainable	gestationDays	adultAgeYears	bestAttackPerSec	tempMin	tempMax	revengeOnTame	revengeOnHunt	meat~	leather~	value
+Alligator	alligator	Odyssey	0.9	0.48	1.5	1.2	0.3	2.8	CarnivoreAnimal	eggs 1~2 / 12d			None		0.2222	8.5	-10	60	0.3	0.5	210	60	350
+Alpaca	alpaca	Core	0.25	0.44	1.0	1.0	0.275	4.1	VegetarianRoughAnimal	45 WoolAlpaca / 10d	true		None	6.66	0.3333	4.0	-20	45			140	40	350
+AlphaThrumbo	alpha thrumbo	Odyssey	0.99	2.8	5	12.0	1.75	6.0	VegetarianRoughAnimal, DendrovoreAnimal			2.0	Advanced	20	1.332	17.0	-65	50	0.1	1.00	700	200	7000
+Alphabeaver	alphabeaver	Core	0.75	4.8	0.45	0.7	3.0	3.7	DendrovoreAnimal				None	8.5	0.3333	4.2	-40		0.10	0.50	63	18	250
+Armadillo	armadillo	Odyssey	0.75	0.32	0.4	0.5	0.2	4.0	OmnivoreRoughAnimal				None	5.661	0.2222	3.5	-10	55			56	16	100
+Badger	badger	Odyssey	0.8	0.32	0.6	0.7	0.2	3.8	OmnivoreRoughAnimal				None	5.661	0.2222	3.5	-35		0.5	1	84	24	100
+Bear_Grizzly	grizzly bear	Core	0.8	0.56	2.15	2.5	0.35	4.6	OmnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	9.1	-40		0.30	0.50	301	86	700
+Bear_Polar	polar bear	Core	0.85	0.56	2.15	2.5	0.35	4.6	OmnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	9.1	-55		0.30	0.50	301	86	700
+Bison	bison	Core	0.6	0.86	2.4	1.75	0.535	4.7	VegetarianRoughAnimal	120 WoolBison / 15d	true		None	6.66	0.3333	5.2	-55	45		0.1	336	96	350
+Bluebird	bluebird	Odyssey	0.6	0.13	0.15	0.1	0.08	3.1	VegetarianRoughAnimal	eggs 1 / 3d			None		0.2	1.4	-10			0	21	6	30
+BogHound	bog hound	Odyssey	0.5	0.29	0.85	1.0	0.18	5.0	OmnivoreAnimal, OvivoreAnimal				Intermediate	10	0.5	6.5	-30		0.3	0.5	119	34	220
+Boomalope	boomalope	Core	0.6	0.86	2.0	0.65	0.535	3.4	VegetarianRoughAnimal	11 Chemfuel / 1d			None	6.66	0.3333	5.0	-15		0.1	0.1	280	80	350
+Boomrat	boomrat	Core	0.75	0.22	0.2	0.4	0.14	4.6	OmnivoreRoughAnimal				None	5.661	0.2222	3.6	-15				28	8	100
+Bullfrog	bullfrog	Odyssey	0.75	0.16	0.2	0.29	0.1	2.8	OmnivoreRoughAnimal				None	5.661	0.2222	2.5	-10				28	8	60
+Capybara	capybara	Core	0.75	0.36	0.75	0.7	0.225	3.9	VegetarianRoughAnimal				None	5.661	0.3333	4.2	-10	50			105	30	150
+Caribou	caribou	Core	0.75	0.44	1.0	2.0	0.275	5	VegetarianRoughAnimal	10 Milk / 2d			None	6.66	0.3	5.0	-50			0.1	140	40	300
+Cassowary	cassowary	Core	0.8	0.45	0.6	0.8	0.28	4.6	VegetarianRoughAnimal	eggs 1 / 3.33d			None	12	0.2222	4.7	-8	50	0.10	1.00	84	24	200
+Cat	cat	Core	0	0.24	0.32	0.42	0.15	4.4	CarnivoreAnimal, OvivoreAnimal				None	10	0.4	4.0	-25				45	13	100
+Cat_Scimitar	scimitar cat	Odyssey	0.8	0.42	1.3	1.5	0.26	6.0	CarnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	8.0	-40		0.40	1.0	182	52	500
+Chicken	chicken	Core	0	0.22	0.3	0.35	0.14	2.1	VegetarianRoughAnimal	eggs 1 / 1d			None		0.2	1.5	-10				42	12	50
+Chinchilla	chinchilla	Core	0.6	0.2	0.35	0.4	0.125	5.0	VegetarianRoughAnimal				None	5.661	0.2222	2.9	-15	55			49	14	150
+Cobra	cobra	Core	0.75	0.11	0.25	0.5	0.07	3.5	CarnivoreAnimal, OvivoreAnimal	eggs 1~2 / 10d			None		0.5	6.0	0	60	0.10	0.50	35	10	150
+ColossusToad	colossus toad	Odyssey	0.25	0.32	0.8	0.8	0.2	3.2	OmnivoreRoughAnimal				Intermediate	5.661	0.2222	5.0	-10	50			112	32	220
+Cougar	cougar	Core	0.8	0.32	1.0	1.3	0.2	5.0	CarnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	8.0	-25		0.30	0.50	140	40	400
+Cow	cow	Core	0	0.86	2.4	1.5	0.535	3.2	VegetarianRoughAnimal	14 Milk / 1d			None	6.66	0.3333	4.0	-10				336	96	300
+CreepJoiner		Anomaly		0.0												0					140	40	
+Crow	crow	Odyssey	0.25	0.13	0.15	0.1	0.08	3.1	OmnivoreAnimal, OvivoreAnimal	eggs 1 / 3d			Intermediate		0.2	1.4	-10			0.1	21	6	30
+Deer	deer	Core	0.75	0.32	1.2	0.9	0.2	5.5	VegetarianRoughAnimal				None	5.661	0.3333	4.0	-30				168	48	250
+Donkey	donkey	Core	0	0.52	1.4	1.45	0.325	5.0	VegetarianRoughAnimal		true	1.3	None	6.66	0.3333	4.1	-25	45			196	56	320
+Dromedary	dromedary	Core	0.25	0.86	2.1	1.6	0.535	4.3	VegetarianRoughAnimal	18 Milk / 2d	true	1.3	None	6.66	0.3333	5.0	-22	60			294	84	300
+Dryad_Barkskin	barkskin dryad	Ideology	0	0.0	0.65	0.9		3.2	None				Intermediate			4.5	-50	50		1	91	26	
+Dryad_Basic	immature dryad	Ideology	0	0.0	0.667	0.8		3	None				None			4.5	-50	50		1	93	27	
+Dryad_Berrymaker	berrymaker dryad	Ideology	0	0.0	0.667	0.8		3	None				None			4.5	-50	50		1	93	27	
+Dryad_Carrier	carrier dryad	Ideology	0	0.0	0.667	0.8		2.4	None				Advanced			4.5	-50	50		1	93	27	
+Dryad_Clawer	clawer dryad	Ideology	0	0.0	0.667	0.7		4	None				Intermediate			12.0	-50	50		1	93	27	
+Dryad_Gaumaker	gaumaker dryad	Ideology	0	0.0	0.667	0.8		3	None				None			4.5	-50	50		1	93	27	
+Dryad_Medicinemaker	medicinemaker dryad	Ideology	0	0.0	0.667	0.8		3	None				None			4.5	-50	50		1	93	27	
+Dryad_Woodmaker	woodmaker dryad	Ideology	0	0.0	0.667	0.8		3	None				None			4.5	-50	50		1	93	27	
+Duck	duck	Core	0	0.28	0.3	0.35	0.175	2.1	VegetarianRoughAnimal	eggs 1 / 1d			None		0.2	2.0	-10				42	12	60
+Elephant	elephant	Core	0.75	2.57	4.0	3.6	1.605	4.8	VegetarianRoughAnimal		true	1.3	Advanced	13.32	0.666	9.6	-12	50		0.50	560	160	600
+Elk	elk	Core	0.75	0.86	2.1	1.9	0.535	5	VegetarianRoughAnimal	11 Milk / 1d			None	6.66	0.3333	5.0	-50				294	84	300
+Emu	emu	Core	0.95	0.45	0.6	0.9	0.28	5.5	VegetarianRoughAnimal	eggs 1 / 3.33d			None	12	0.2222	5.3	-8	50	1.00	1.00	84	24	200
+Flamingo	flamingo	Odyssey	0.45	0.45	0.6	0.6	0.28	3.4	OmnivoreRoughAnimal	eggs 1~1 / 2d			None	12	0.2	3.3	0				84	24	120
+Fox_Arctic	arctic fox	Core	0.75	0.16	0.55	0.70	0.1	4.6	CarnivoreAnimal				Intermediate	10	0.3333	4.5	-50				77	22	200
+Fox_Fennec	fennec fox	Core	0.75	0.16	0.55	0.70	0.1	4.6	CarnivoreAnimal				Intermediate	10	0.3333	4.5	-30				77	22	200
+Fox_Red	red fox	Core	0.75	0.16	0.55	0.70	0.1	4.6	CarnivoreAnimal				Intermediate	10	0.3333	4.5	-35				77	22	200
+Gazelle	gazelle	Core	0.75	0.24	0.7	0.7	0.15	6.0	VegetarianRoughAnimal				None	5.661	0.2222	3.7	-10				98	28	150
+Goat	goat	Core	0	0.36	0.75	0.7	0.225	3.9	VegetarianRoughAnimal	12 Milk / 3d			None	5.61	0.266	3.6	-20				105	30	200
+Goose	goose	Core	0.6	0.45	0.60	0.40	0.28	2.3	VegetarianRoughAnimal	eggs 1 / 2d			None		0.2	2.8	-10			0.1	84	24	90
+Gorilla	gorilla	Odyssey	0.6	0.86	2	2	0.54	4.7	OmnivoreRoughAnimal				Advanced	6.66	0.266	9.3	-10	50	0.1	0.5	280	80	600
+GuineaPig	guinea pig	Core	0.6	0.16	0.2	0.4	0.1	5.0	VegetarianRoughAnimal				None	6.66	0.2	2.9	-15	55			28	8	150
+Hare	hare	Core	0.75	0.18	0.2	0.4	0.115	6.0	VegetarianRoughAnimal				None	5.661	0.2222	1.7	-30				28	8	50
+HermitCrab	hermit crab	Odyssey	0.75	0.13	0.2	0.4	0.0825	2	OmnivoreRoughAnimal				None	5.661	0.2222	3.2	0	60			28	8	60
+Heron	heron	Odyssey	0.45	0.45	0.6	0.6	0.28	3.4	OmnivoreRoughAnimal	eggs 1~1 / 2d			None	12	0.2	3.3	0				84	24	120
+Hippo	hippo	Odyssey	0.9	1.6	2.8	3.4	1	4.2	VegetarianRoughAnimal				None	13.32	0.55	9.2	-8		0.30	1	392	112	600
+HiveQueen	hive queen	Odyssey	0.99	0.0	4.5	9.8		3.4	OmnivoreAnimal, AnimalProduct				Advanced			11.5	-40	60	1	1	630	180	2000
+Horse	horse	Core	0.35	0.86	2.4	1.75	0.535	5.8	VegetarianRoughAnimal		true	1.6	None	6.66	0.3333	3.5	-35	45			336	96	550
+Husky	husky	Core	0	0.8	0.86	1.05	0.5	5.0	OmnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	5.5	-50				120	34	250
+Ibex	ibex	Core	0.55	0.32	1.00	0.85	0.2	4.6	VegetarianRoughAnimal				None	5.661	0.2222	4.0	-30				140	40	250
+Iguana	iguana	Core	0.5	0.32	0.4	0.5	0.2	3.0	OmnivoreRoughAnimal	eggs 1~2 / 5.661d			None		0.2222	4.0	0	60			56	16	100
+LabradorRetriever	labrador retriever	Core	0	0.64	0.75	1.0	0.4	5.0	OmnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	5.5	-30				105	30	250
+Larva	larva	Odyssey	0.2	0.16	0.2	0.25	0.10	2.0	OmnivoreAnimal, AnimalProduct				Intermediate		0	2.5	0	60		0.50	28	8	35
+LavaSnail	lava snail	Odyssey	0.25	0.32	0.9	0.8	0.2	0.85	VegetarianRoughAnimal				None	6.66	0.2222	2.2	0	70			126	36	180
+Locust	locust	Odyssey	0.3	0.24	0.6	0.7	0.15	3.0	OmnivoreAnimal, AnimalProduct				Intermediate		0.4	3.0	-10	60		0.50	84	24	120
+Lynx	lynx	Core	0.8	0.19	0.6	0.8	0.12	5.0	CarnivoreAnimal, OvivoreAnimal				Intermediate	10	0.5	6.0	-50		0.20	0.50	84	24	250
+Macaw	macaw	Odyssey	0.25	0.19	0.35	0.2	0.12	3.1	VegetarianRoughAnimal	eggs 1 / 8d			Advanced		0.5	1.4	-10	50		0	49	14	90
+Mastodon	mastodon	Odyssey	0.75	2.88	4.5	4	1.8	4.7	VegetarianRoughAnimal	200 WoolMastodon / 20d	true	1.3	Advanced	14	0.666	10.6	-55	40	0.1	0.50	630	180	740
+Megascarab	megascarab	Core	0.2	0.16	0.2	0.4	0.10	3.75	OmnivoreAnimal, AnimalProduct				Intermediate		0.4	2.5	0	60		0.50	28	8	100
+Megasloth	megasloth	Core	0.97	1.6	4.0	3.6	1	4.8	VegetarianRoughAnimal	200 WoolMegasloth / 20d			Advanced	13.32	0.6666	10.5	-55		0.30	0.50	560	160	700
+Megaspider	megaspider	Core	0.4	0.56	1.2	2.5	0.35	3.60	OmnivoreAnimal, AnimalProduct				Advanced		0.2	4.6	-40	60		0.50	168	48	500
+Megavole	megavole	Odyssey	0.4	0.8	0.8	1	0.5	3.2	OmnivoreRoughAnimal				Intermediate	5.661	0.2222	5.4	-15		0	0.1	112	32	250
+Mink	mink	Odyssey	0.75	0.16	0.35	0.35	0.1	4.6	OmnivoreAnimal, OvivoreAnimal				None	5.661	0.2222	3.0	-45				49	14	160
+MonitorLizard	monitor lizard	Odyssey	0.5	0.32	0.6	1	0.2	3.6	CarnivoreAnimal	eggs 1 / 6d			None		0.2222	4.6	0	60			84	24	175
+Monkey	monkey	Core	0.6	0.2	0.35	0.45	0.125	4.3	OmnivoreRoughAnimal				Intermediate	6.66	0.266	2.4	-5	50			49	14	100
+Moose	moose	Odyssey	0.75	0.86	2.5	2.1	0.535	4.7	VegetarianRoughAnimal				None	6.66	0.3333	6.0	-65		0.1	0.2	350	100	375
+Muffalo	muffalo	Core	0.6	0.86	2.4	1.75	0.535	4.5	VegetarianRoughAnimal	120 WoolMuffalo / 15d	true		None	6.66	0.3333	5.0	-55	45		0.1	336	96	300
+Muskox	muskox	Odyssey	0.75	0.86	2.5	1.8	0.535	4.3	VegetarianRoughAnimal	120 WoolMuskox / 15d			None	6.66	0.3333	5.4	-65			0.1	350	100	370
+Ostrich	ostrich	Core	0.95	0.67	1.0	1.0	0.42	6.0	VegetarianRoughAnimal	eggs 1 / 3.33d			None	12	0.2222	7.3	-8	50	0.10	1.00	140	40	250
+Otter	otter	Odyssey	0.5	0.24	0.4	0.5	0.15	3.5	OmnivoreRoughAnimal				Intermediate	5.661	0.2222	3.0	-30				56	16	60
+Panda	panda	Odyssey	0.4	0.32	1.5	1.2	0.2	3.2	VegetarianRoughAnimal				Intermediate	10	0.5	5.0	-10	50			210	60	400
+Panther	panther	Core	0.8	0.32	1.0	1.3	0.2	5.0	CarnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	8.0	-8	50	0.30	0.50	140	40	400
+Peacock	peafowl	Odyssey	0.45	0.37	0.6	0.6	0.23	3	VegetarianRoughAnimal	eggs 1~1 / 2d			None	12	0.2	3.3	0				84	24	180
+Penguin	penguin	Odyssey	0.45	0.45	0.6	0.6	0.28	2	CarnivoreAnimal	eggs 1~1 / 2d			None	12	0.2	2.7	-70	30			84	24	150
+Pig	pig	Core	0	0.8	1.7	0.7	0.50	3.9	OmnivoreRoughAnimal				None	5.661	0.3333	3.6	-5				238	68	200
+Porcupine	porcupine	Odyssey	0.75	0.24	0.35	0.4	0.15	3.0	VegetarianRoughAnimal				None	5.661	0.2222	3.0	-30				49	14	35
+PrairieDog	prairie dog	Odyssey	0.5	0.16	0.2	0.35	0.1	3.8	VegetarianRoughAnimal				None	5.661	0.2222	3.0	-30				28	8	30
+Quail	quail	Odyssey	0.6	0.19	0.25	0.1	0.12	3.1	VegetarianRoughAnimal	eggs 1 / 1.333d			None		0.2	1.4	-10			0	35	10	30
+Raccoon	raccoon	Core	0.75	0.32	0.4	0.4	0.2	4.1	OmnivoreRoughAnimal				None	5.661	0.2222	3.5	-30				56	16	100
+Rat	rat	Core	0.5	0.16	0.2	0.29	0.1	4.0	OmnivoreRoughAnimal				None	5.661	0.2222	3.0	-30				28	8	35
+Rhinoceros	rhinoceros	Core	0.9	1.71	3.0	3.5	1.07	5.0	VegetarianRoughAnimal				Intermediate	13.32	0.55	9.5	-8		0.30	0.50	420	120	700
+SeaLion	sea lion	Odyssey	0.5	0.48	1.2	0.8	0.30	2.8	CarnivoreAnimal				Advanced	5.661	0.3333	4.2	-40		0	0.1	168	48	320
+SeaTurtle	sea turtle	Odyssey	0.75	0.16	0.5	0.6	0.1	1.5	OmnivoreRoughAnimal	eggs 1~3 / 6.66d			None		0.2222	3.8	0	50			70	20	250
+Seal	seal	Odyssey	0.5	0.48	0.8	0.7	0.30	2.6	CarnivoreAnimal				Advanced	5.661	0.3333	3.5	-20				112	32	290
+Sheep	sheep	Core	0	0.36	0.75	0.7	0.225	4.8	VegetarianRoughAnimal	45 WoolSheep / 10d			None	5.661	0.3333	4.8	-20	45			105	30	210
+Snowhare	snowhare	Core	0.75	0.18	0.2	0.4	0.115	6.0	VegetarianRoughAnimal				None	5.661	0.2222	1.7	-55				28	8	50
+Sparrow	sparrow	Odyssey	0.6	0.13	0.12	0.075	0.08	3.1	VegetarianRoughAnimal	eggs 1 / 3d			None		0.2	1.4	-15			0	17	5	30
+Spelopede	spelopede	Core	0.3	0.4	0.8	1.7	0.25	3.65	OmnivoreAnimal, AnimalProduct				Advanced		0.2	3.5	-25	60		0.50	112	32	200
+Squirrel	squirrel	Core	0.75	0.16	0.2	0.25	0.1	5.1	VegetarianRoughAnimal				None	5.661	0.2222	2.5	-35				28	8	35
+StoneCrab	stone crab	Odyssey	0.75	0.19	0.3	0.6	0.12	2.2	OmnivoreRoughAnimal				None	5.661	0.2222	4.5	0	60			42	12	80
+Swan	swan	Odyssey	0.45	0.45	0.6	0.6	0.28	3.4	VegetarianRoughAnimal	eggs 1~1 / 2d			None	12	0.2	3.3	0		0.05	0.5	84	24	200
+Thrumbo	thrumbo	Core	0.98	2.8	4	8.0	1.75	5.5	VegetarianRoughAnimal, DendrovoreAnimal			1.6	Advanced	20	1.332	11.5	-65	50		1.00	560	160	4000
+Tiger	tiger	Odyssey	0.9	0.32	1.4	1.5	0.2	5.2	CarnivoreAnimal, OvivoreAnimal				Advanced	10	0.5	8.0	-8	50	0.50	0.75	196	56	450
+Tortoise	tortoise	Core	0.75	0.13	0.5	0.6	0.0825	1.0	OmnivoreRoughAnimal	eggs 1~3 / 6.66d			None		0.2222	3.1	0	50			70	20	200
+Toxalope	toxalope	Biotech	0.6	0.86	1.4	0.65	0.535	3.4	VegetarianRoughAnimal				None	6.66	0.3333	5.0	-15		0.1	0.1	196	56	350
+Turkey	turkey	Core	0.45	0.45	0.6	0.6	0.28	3.6	VegetarianRoughAnimal	eggs 1~1 / 1.333d			None	12	0.2	3.3	-8				84	24	100
+Vulture	vulture	Odyssey	0.45	0.37	0.6	0.6	0.23	2.8	CarnivoreAnimalStrict	eggs 1~1 / 4d			Intermediate	12	0.2	3.3	0				84	24	120
+Walrus	walrus	Odyssey	0.75	0.86	2.0	1.2	0.54	2.3	CarnivoreAnimal				None	6.66	0.3333	4.2	-55		0.1	0.5	280	80	300
+Warg	warg	Core	0.6	0.4	1.4	1.4	0.25	5.0	CarnivoreAnimalStrict				Intermediate	10	0.5	8.7	-40		0.40	1.00	196	56	450
+WasteRat	waste rat	Biotech	0.5	0.16	0.3	0.29	0.1	4.0	OmnivoreRoughAnimal				Intermediate	5.661	0.2222	3.0	-40		0.2	0.5	42	12	35
+WildBoar	wild boar	Core	0.5	0.48	0.85	0.7	0.30	4.6	OmnivoreRoughAnimal				None	5.661	0.3333	4.8	-23				119	34	200
+Wolf_Arctic	arctic wolf	Core	0.85	0.29	0.85	0.99	0.18	5.0	CarnivoreAnimal				Advanced	10	0.5	6.0	-55		0.30	1.00	119	34	350
+Wolf_Great	greatwolf	Odyssey	0.95	0.64	1.5	1.5	0.4	5.5	CarnivoreAnimal				Advanced	10	0.5	6.0	-50		0.30	1.00	210	60	500
+Wolf_Timber	timber wolf	Core	0.85	0.29	0.85	0.99	0.18	5.0	CarnivoreAnimal				Advanced	10	0.5	6.0	-40		0.30	1.00	119	34	350
+Wolverine	wolverine	Odyssey	0.95	0.37	0.7	0.6	0.23	4.6	CarnivoreAnimalStrict				None	8	0.2222	5.0	-50		0.50	1.0	98	28	150
+Yak	yak	Core	0.2	0.86	2.1	1.5	0.535	3.2	VegetarianRoughAnimal	11 Milk / 1d	true		None	6.66	0.3333	4.5	-45				294	84	320
+YorkshireTerrier	yorkshire terrier	Core	0	0.24	0.32	0.4	0.15	3.1	OmnivoreAnimal, OvivoreAnimal				Intermediate	10	0.3	2.4	-15				45	13	100

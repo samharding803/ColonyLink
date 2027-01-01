@@ -1,0 +1,28 @@
+defName	label	dlc	impact	group	mustPickPrecept	agreeableTraits	disagreeableTraits	conflictsWith	startingResearch	unlocks
+AnimalPersonhood	animal personhood	Ideology	3	Misc	AnimalConnection_Strong ; AnimalSlaughter_Prohibited or AnimalSlaughter_Horrible or AnimalSlaughter_Disapproved ; KillingInnocentAnimals_Abhorrent or KillingInnocentAnimals_Horrible or KillingInnocentAnimals_Disapproved ; MeatEating_Abhorrent or MeatEating_Horrible or MeatEating_Disapproved ; Fishing_Prohibited or Fishing_Disapproved			AnimalTreatment		
+Blindsight	blindsight	Ideology	3	Misc	Blindness_Respected or Blindness_Elevated or Blindness_Sublime ; Blind_Psysense			Darkness		
+Bloodfeeding	bloodfeeding	Biotech	2	Misc	Bloodfeeders_Revered ; Cannibalism_Preferred or Cannibalism_Acceptable ; Execution_DontCare or Execution_RespectedIfGuilty or Execution_Required ; OrganUse_Acceptable				Deathrest	
+Cannibal	cannibal	Ideology	3	Misc	Cannibalism_Preferred or Cannibalism_RequiredStrong or Cannibalism_RequiredRavenous ; Execution_DontCare or Execution_RespectedIfGuilty or Execution_Required ; OrganUse_Acceptable					
+Collectivist	collectivist	Ideology	1	Individualism	WorkDrive_Tripled			Individualism		
+Darkness	darkness	Ideology	3	Misc	Darklight_Preferred ; DarknessCombat_Preferred ; Eclipse_Beautiful			Darkness		
+FemaleSupremacy	female supremacy	Ideology	2	GenderSupremacy				GenderSupremacy		
+FleshPurity	flesh purity	Ideology	2	Misc	DrugUse_Prohibited ; BodyMod_Abhorrent	,		DrugUse, FleshAugmentation		
+Guilty	guilty	Ideology	1	GroupRelation	Charity_Essential or Charity_Important or Charity_Worthwhile ; Pain_Idealized			GroupRelation		
+HighLife	high life	Ideology	2	Misc	DrugUse_Essential			DrugUse		Autobong
+HumanPrimacy	human primacy	Ideology	2	Primacy	Bonding_Disapproved			Primacy		
+Individualist	individualist	Ideology	1	Individualism				Individualism, SupremacistIndividualist		
+Inhuman	inhuman	Anomaly	3	Misc	Inhumanizing_Required ; Execution_RespectedIfGuilty ; Cannibalism_Acceptable ; Corpses_DontCare ; IdeoDiversity_Abhorrent or IdeoDiversity_Horrible or IdeoDiversity_Disapproved or IdeoDiversity_Standard ; NutrientPasteEating_DontMind ; Skullspike_Desired ; Slavery_Acceptable ; Lovin_Free ; Nudity_Male_NoRules ; Nudity_Female_NoRules ; OrganUse_Acceptable					
+Loyalist	loyalist	Ideology	1	GroupRelation				GroupRelation		
+MaleSupremacy	male supremacy	Ideology	2	GenderSupremacy				GenderSupremacy		
+NaturePrimacy	nature primacy	Ideology	2	Primacy				Primacy		
+Nudism	nudism	Ideology	3	Misc	Nudity_Male_Mandatory or Nudity_Male_CoveringAnythingButGroinDisapproved ; Nudity_Female_Mandatory or Nudity_Female_CoveringAnythingButGroinDisapproved					
+PainIsVirtue	pain is virtue	Ideology	3	Misc	Pain_Idealized ; Comfort_Ignored ; SlabBed_Preferred ; RoughLiving_Welcomed ; Temperature_Tough ; Scarification_Minor or Scarification_Heavy or Scarification_Extreme	, ,	,			SlabBed, SlabDoubleBed
+Proselytizer	proselytizer	Ideology	2	Misc	Proselytizing_Occasionally or Proselytizing_Sometimes or Proselytizing_Frequently					
+Raider	raider	Ideology	2	Misc	Raiding_Respected or Raiding_Required ; Execution_HorribleIfInnocent or Execution_DontCare or Execution_RespectedIfGuilty or Execution_Required					
+Rancher	rancher	Ideology	2	Misc	Ranching_Central			AnimalTreatment		
+Ritualist	ritualist	Anomaly	2	Misc	PsychicRituals_Exalted ; VoidStudy_VeryEfficient ; Research_ExtremelySlow or Research_VerySlow or Research_Slow					
+Shipborn	shipborn	Odyssey	2	Misc	Indoors_Acceptable ; NutrientPasteEating_DontMind ; Temperature_Tough ; SpaceHabitat_Preferred					
+Supremacist	supremacist	Ideology	1	GroupRelation	Slavery_Acceptable or Slavery_Honorable ; Execution_Required or Execution_RespectedIfGuilty or Execution_DontCare			GroupRelation, SupremacistIndividualist		
+Transhumanist	transhumanist	Ideology	2	Misc	SleepAccelerator_Preferred ; NeuralSupercharge_Preferred ; Biosculpting_Accelerated ; AgeReversal_Demanded ; NutrientPasteEating_DontMind ; BodyMod_Approved			FleshAugmentation		Tile_Transhumanist, SleepAccelerator, NeuralSupercharger
+TreeConnection	tree connection	Ideology	3	Misc	Trees_Desired ; RoughLiving_Welcomed ; Temperature_Tough ; GauranlenConnection_Strong				TreeSowing	
+Tunneler	tunneler	Ideology	3	Misc	FungusEating_Preferred ; InsectMeatEating_Loved ; Indoors_Acceptable ; MiningYield_High				Stonecutting	FungalGravel

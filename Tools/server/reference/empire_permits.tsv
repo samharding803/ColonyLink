@@ -1,0 +1,16 @@
+defName	label	dlc	minTitle	permitPoints	cooldownDays	honorToSkipCooldown	needsPermit	gives
+CallLaborerGang	call laborer gang	Royalty	Count	1	60	8	CallLaborerTeam	8 Empire_Common_Laborer, targetingRange 44.9, aidDurationDays 4
+CallLaborerTeam	call laborer team	Royalty	Acolyte	1	60	4		4 Empire_Common_Laborer, targetingRange 44.9, aidDurationDays 4
+CallMilitaryAidGrand	call cataphract squad	Royalty	Count	1	60	8	CallMilitaryAidLarge	4 Empire_Fighter_Cataphract, targetingRange 39.9
+CallMilitaryAidLarge	call janissary squad	Royalty	Praetor	1	50	6		4 Empire_Fighter_Janissary, targetingRange 39.9
+CallMilitaryAidSmall	call trooper squad	Royalty	Acolyte	1	40	4		4 Empire_Fighter_Trooper, targetingRange 39.9
+CallOrbitalSalvo	call aerodrone salvo	Royalty	Praetor	1	60	8	CallOrbitalStrike	explosionRadiusRange 5.9, intervalTicks 60, explosionCount 6, targetingRange 44.9, radius 7.9
+CallOrbitalStrike	call aerodrone strike	Royalty	Knight	1	45	6		explosionRadiusRange 7.9, intervalTicks 60, explosionCount 1, targetingRange 44.9, radius 2.9
+CallTransportShuttle	call transport shuttle	Royalty	Knight	1	40	8		targetingRange 44.9
+FoodDrop	food drop	Royalty	Acolyte	1	45	4		20 MealSurvivalPack, targetingRange 39.9
+GlitterMedDrop	glitter med drop	Royalty	Baron	1	45	8		5 MedicineUltratech, targetingRange 39.9
+SilverDrop	silver drop	Royalty	Knight	1	45	6		500 Silver, targetingRange 39.9
+SteelDrop	steel drop	Royalty	Acolyte	1	45	4		250 Steel, targetingRange 39.9
+TradeCaravan	trade with caravans	Royalty						
+TradeOrbital	trade with orbital traders	Royalty						
+TradeSettlement	trade with settlements	Royalty						

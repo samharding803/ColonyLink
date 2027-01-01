@@ -1,0 +1,62 @@
+defName	label	dlc	beauty	cleanliness	cost	work	research	flammability
+AncientHeavyBridge	ancient heavy bridge	Odyssey			Steel 14	2500	HeavyBridges	
+BioferritePlate	bioferrite plate	Anomaly	-2	0.2	Bioferrite 4	800	BioferriteShaping	0.15
+Boards_Totemic	totemic boards	Ideology	3		WoodLog 20	5000		0.22
+Bridge	bridge	Core			WoodLog 12	1500		0.8
+Carpet_MindbendA	diamond mindbend carpet	Ideology	4		Cloth 35	4000	CarpetMaking	0.32
+Carpet_MindbendB	purple mindbend carpet	Ideology	4		Cloth 35	4000	CarpetMaking	0.32
+Carpet_MindbendC	green mindbend carpet	Ideology	4		Cloth 35	4000	CarpetMaking	0.32
+Carpet_MindbendD	blue mindbend carpet	Ideology	4		Cloth 35	4000	CarpetMaking	0.32
+Carpet_MindbendE	yellow mindbend carpet	Ideology	4		Cloth 35	4000	CarpetMaking	0.32
+Concrete	concrete	Core	-1		Steel 1	100	Stonecutting	
+FineTileGranite	fine granite tile	Royalty	3		BlocksGranite 20	5000	Stonecutting	
+FineTileLimestone	fine limestone tile	Royalty	3		BlocksLimestone 20	5000	Stonecutting	
+FineTileMarble	fine marble tile	Royalty	3		BlocksMarble 20	5000	Stonecutting	
+FineTileSandstone	fine sandstone tile	Royalty	3		BlocksSandstone 20	5000	Stonecutting	
+FineTileSlate	fine slate tile	Royalty	3		BlocksSlate 20	5000	Stonecutting	
+FineTileVacstone	fine vacstone tile	Royalty	3		BlocksVacstone 20	5000	Stonecutting	
+FlagstoneGranite	granite flagstone	Core	0		BlocksGranite 4	500		
+FlagstoneLimestone	limestone flagstone	Core	0		BlocksLimestone 4	500		
+FlagstoneMarble	marble flagstone	Core	0		BlocksMarble 4	500		
+FlagstoneSandstone	sandstone flagstone	Core	0		BlocksSandstone 4	500		
+FlagstoneSlate	slate flagstone	Core	0		BlocksSlate 4	500		
+FlagstoneVacstone	vacstone flagstone	Odyssey	0		BlocksVacstone 4	500		
+GoldTile	gold tile	Core	11	0.2	Gold 70	800	Smithing	
+HeavyBridge	heavy bridge	Odyssey			Steel 14	2500	HeavyBridges	
+InsectSludge	insect sludge	Odyssey	-6	-1				0.2
+MechanoidPlatform	mechanoid platform	Odyssey	-3					
+MetalTile	steel tile	Core	0	0.2	Steel 7	800	Smithing	
+OrbitalPlatform	orbital platform	Odyssey	-3					
+PavedTile	paved tile	Core			Steel 2	300	Stonecutting	
+Plates_Spikecore	spikecore plates	Ideology	3		Steel 12	5000		
+SilverTile	silver tile	Core	4	0.2	Silver 70	800	Smithing	
+SterileTile	sterile tile	Core	-1	0.6	Steel 3, Silver 12	1600	SterileMaterials	
+StrawMatting	straw matting	Core	-1	-0.1	Hay 2	120		1.5
+Substructure	gravship substructure	Odyssey			GravlitePanel 1, Steel 4	600		0
+TileGranite	granite tile	Core	1		BlocksGranite 4	1100	Stonecutting	
+TileLimestone	limestone tile	Core	1		BlocksLimestone 4	1100	Stonecutting	
+TileMarble	marble tile	Core	1		BlocksMarble 4	1100	Stonecutting	
+TileSandstone	sandstone tile	Core	1		BlocksSandstone 4	1100	Stonecutting	
+TileSlate	slate tile	Core	1		BlocksSlate 4	1100	Stonecutting	
+TileVacstone	vacstone tile	Odyssey	1		BlocksVacstone 4	1100	Stonecutting	
+Tile_MorbidGranite	morbid granite tile	Ideology	3		BlocksGranite 20	5000	Stonecutting	
+Tile_MorbidLimestone	morbid limestone tile	Ideology	3		BlocksLimestone 20	5000	Stonecutting	
+Tile_MorbidMarble	morbid marble tile	Ideology	3		BlocksMarble 20	5000	Stonecutting	
+Tile_MorbidSandstone	morbid sandstone tile	Ideology	3		BlocksSandstone 20	5000	Stonecutting	
+Tile_MorbidSlate	morbid slate tile	Ideology	3		BlocksSlate 20	5000	Stonecutting	
+Tile_MorbidVacstone	morbid vacstone tile	Ideology	3		BlocksVacstone 20	5000	Stonecutting	
+Tile_SpikecoreGranite	granite spikecore tile	Ideology	3		BlocksGranite 20	5000	Stonecutting	
+Tile_SpikecoreLimestone	limestone spikecore tile	Ideology	3		BlocksLimestone 20	5000	Stonecutting	
+Tile_SpikecoreMarble	marble spikecore tile	Ideology	3		BlocksMarble 20	5000	Stonecutting	
+Tile_SpikecoreSandstone	sandstone spikecore tile	Ideology	3		BlocksSandstone 20	5000	Stonecutting	
+Tile_SpikecoreSlate	slate spikecore tile	Ideology	3		BlocksSlate 20	5000	Stonecutting	
+Tile_SpikecoreVacstone	vacstone spikecore tile	Ideology	3		BlocksVacstone 20	5000	Stonecutting	
+Tile_TotemicGranite	totemic granite tile	Ideology	3		BlocksGranite 20	5000	Stonecutting	
+Tile_TotemicLimestone	totemic limestone tile	Ideology	3		BlocksLimestone 20	5000	Stonecutting	
+Tile_TotemicMarble	totemic marble tile	Ideology	3		BlocksMarble 20	5000	Stonecutting	
+Tile_TotemicSandstone	totemic sandstone tile	Ideology	3		BlocksSandstone 20	5000	Stonecutting	
+Tile_TotemicSlate	totemic slate tile	Ideology	3		BlocksSlate 20	5000	Stonecutting	
+Tile_TotemicVacstone	totemic vacstone tile	Ideology	3		BlocksVacstone 20	5000	Stonecutting	
+Tile_Transhumanist	hex tile	Ideology	3		Steel 12	5000		
+Voidmetal	void metal	Anomaly	0	1				
+WoodPlankFloor	wood floor	Core			WoodLog 3	85		0.22

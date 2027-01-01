@@ -1,0 +1,165 @@
+defName	label	dlc	cost	knowledge	techLevel	needs	bench	facilities
+AdvancedFabrication	advanced fabrication	Core	4000		Industrial	Fabrication	HiTechResearchBench	MultiAnalyzer
+AdvancedGravtech	advanced gravtech	Odyssey	2000		Spacer	StandardGravtech + Fabrication	HiTechResearchBench	MultiAnalyzer
+AdvancedPsychicRituals	advanced psychic rituals	Anomaly		15 Advanced		BasicPsychicRituals		
+AirConditioning	air conditioning	Core	500		Industrial	Electricity		
+Archogenetics	archogenetics	Biotech	2500		Industrial	Fabrication + GeneProcessor	HiTechResearchBench	MultiAnalyzer
+ArtificialMetabolism	artificial metabolism	Royalty	2000		Ultra	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+AtmosphericHeater	atmospheric heater	Anomaly		60 Advanced		BioferriteGenerator		
+Autodoors	autodoor	Core	600		Industrial	Electricity		
+BasicGravtech	basic gravtech	Odyssey	300		Industrial	Electricity		
+BasicMechtech	basic mechtech	Biotech	200		Industrial	Electricity		
+BasicPsychicRituals	void provocation	Anomaly		5 Basic				
+Batteries	battery	Core	400		Industrial	Electricity		
+BeamWeapons	beam weapons	Odyssey	4000		Spacer	AdvancedFabrication + ChargedShot	HiTechResearchBench	MultiAnalyzer
+BioferriteExtraction	bioferrite extraction	Anomaly		5 Basic				
+BioferriteGenerator	bioferrite generator	Anomaly		40 Advanced		Electroharvester		
+BioferriteHarvesting	bioferrite harvester	Anomaly		10 Basic		EntityContainment + BioferriteExtraction		
+BioferriteIgnition	bioferrite weaponry	Anomaly		60 Basic		BioferriteShaping + PrecisionRifling		
+BioferriteShaping	bioferrite shaping	Anomaly		20 Basic		BioferriteExtraction + Electricity		
+BiofuelRefining	biofuel refining	Core	700		Industrial	Electricity		
+Bionics	bionic replacements	Core	2000		Spacer	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+Bioregeneration	bioregeneration	Ideology	4000		Industrial	Biosculpting + MultiAnalyzer	HiTechResearchBench	MultiAnalyzer
+Biosculpting	biosculpting	Ideology	1500		Industrial	MicroelectronicsBasics	HiTechResearchBench	
+BlissLobotomy	bliss lobotomy	Anomaly		25 Basic		BioferriteExtraction		
+BloodRain	blood rain	Anomaly		50 Advanced		AdvancedPsychicRituals		
+BlowbackOperation	blowback operation	Core	500		Industrial	Gunsmithing		
+BrainWiring	brain wiring	Royalty	2000		Spacer	MicroelectronicsBasics + Prosthetics	HiTechResearchBench	
+Brainwipe	brainwipe	Anomaly		40 Advanced		Philophagy		
+Brewing	beer brewing	Core	400		Neolithic			
+CarpetMaking	carpet-making	Core	800		Medieval			
+CataphractArmor	cataphract armor	Royalty	6000		Spacer	PoweredArmor	HiTechResearchBench	MultiAnalyzer
+ChargedShot	pulse-charged munitions	Core	3000		Spacer	Fabrication + PrecisionRifling	HiTechResearchBench	MultiAnalyzer
+Chronophagy	chronophagy	Anomaly		30 Basic		Psychophagy		
+CircadianInfluence	circadian influence	Royalty	2000		Ultra	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+Cocoa	cocoa	Core	1000		Neolithic	TreeSowing		
+ColoredLights	advanced lights	Core	300		Industrial	Electricity		
+CompactWeaponry	compact weaponry	Royalty	2000		Spacer	MicroelectronicsBasics + Prosthetics	HiTechResearchBench	
+ComplexClothing	complex clothing	Core	600		Medieval			
+ComplexFurniture	complex furniture	Core	300		Medieval			
+Cryptosleep	cryptosleep casket	Core	2000		Spacer	MultiAnalyzer	HiTechResearchBench	MultiAnalyzer
+DeadlifeDust	deadlife dust	Anomaly		60 Basic		BioferriteShaping		
+DeathRefusal	death refusal	Anomaly		30 Advanced		AdvancedPsychicRituals		
+Deathrest	deathrest	Biotech	1000		Industrial	Electricity		
+DeepDrilling	deep drilling	Core	1000		Industrial	MicroelectronicsBasics	HiTechResearchBench	
+Devilstrand	devilstrand	Core	800		Neolithic			
+DisruptorFlares	disruptor flares	Anomaly		30 Basic		EntityContainment + BioferriteShaping		
+DrugProduction	drug production	Core	500		Industrial			
+Electricity	electricity	Core	1600		Industrial			
+Electroharvester	electroharvester	Anomaly		30 Basic		EntityContainment		
+EntityContainment	entity containment	Anomaly		10 Basic		Electricity		
+Fabrication	fabrication	Core	4000		Industrial	MultiAnalyzer	HiTechResearchBench	MultiAnalyzer
+FertilityProcedures	fertility procedures	Biotech	1000		Industrial	Electricity		
+Firefoam	firefoam	Core	600		Industrial	Electricity		
+Fishing	fishing	Odyssey	600		Neolithic			
+FlakArmor	flak armor	Core	1200		Industrial	Machining + PlateArmor		
+FlatscreenTelevision	flatscreen television	Core	2000		Industrial	TubeTelevision + MicroelectronicsBasics	HiTechResearchBench	
+FleshShaping	flesh shaping	Royalty	2000		Ultra	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+FoamTurret	foam turret	Core	800		Industrial	GunTurrets + Firefoam		
+FrenzyInducer	frenzy inducer	Anomaly		60 Basic		SleepSuppressor		
+GasOperation	gas operation	Core	1000		Industrial	BlowbackOperation		
+GeneProcessor	gene processor	Biotech	1500		Industrial	Xenogermination + MicroelectronicsBasics	HiTechResearchBench	
+GeothermalPower	geothermal power	Core	3200		Industrial	Electricity		
+GhoulEnhancements	ghoul enhancements	Anomaly		40 Advanced		GhoulInfusion		
+GhoulInfusion	ghoul infusion	Anomaly		30 Basic		BioferriteExtraction		
+GhoulResurrection	ghoul resurrection	Anomaly		20 Advanced		SerumSynthesis + GhoulEnhancements		
+GoJuiceProduction	go-juice production	Core	1000		Industrial	DrugProduction		
+Greatbow	greatbow	Core	600		Medieval	RecurveBow		
+GroundPenetratingScanner	ground-penetrating scanner	Core	1000		Industrial	DeepDrilling	HiTechResearchBench	
+GrowthVats	growth vats	Biotech	500		Spacer	MicroelectronicsBasics	HiTechResearchBench	
+GunTurrets	gun turrets	Core	500		Industrial	BlowbackOperation		
+Gunlink	gunlink	Royalty	2000		Industrial	Fabrication	HiTechResearchBench	MultiAnalyzer
+Gunsmithing	gunsmithing	Core	500		Industrial	Machining		
+Harp	harp	Royalty	500		Medieval	ComplexFurniture		
+Harpsichord	harpsichord	Royalty	500		Medieval	Harp + Smithing		
+HealingFactors	healing factors	Royalty	2000		Ultra	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+HeavyBridges	heavy bridges	Odyssey	800		Industrial			
+HeavyTurrets	autocannon turret	Core	1600		Industrial	MicroelectronicsBasics + GunTurrets + GasOperation	HiTechResearchBench	
+HighMechtech	high mechtech	Biotech	3000		Industrial	StandardMechtech + MultiAnalyzer	HiTechResearchBench	MultiAnalyzer
+HospitalBed	hospital bed	Core	1200		Industrial	MicroelectronicsBasics + SterileMaterials + ComplexFurniture	HiTechResearchBench	
+HunterDrones	hunter drone	Odyssey	1600		Industrial	MicroelectronicsBasics	HiTechResearchBench	
+Hydroponics	hydroponics	Core	700		Industrial	Electricity		
+IEDs	IEDs	Core	500		Industrial	Electricity		
+InsanityWeaponry	insanity weaponry	Anomaly		30 Advanced		BioferriteShaping		
+JuggernautSerum	juggernaut serum	Anomaly		35 Advanced		SerumSynthesis		
+JumpPack	jump packs	Royalty	2000		Industrial	MicroelectronicsBasics + Machining	HiTechResearchBench	
+LongBlades	long blades	Core	400		Medieval	Smithing		
+LongRangeMineralScanner	long-range mineral scanner	Core	2000		Industrial	MicroelectronicsBasics + Machining	HiTechResearchBench	
+Machining	machining	Core	1000		Industrial	Electricity + Smithing		
+MedicineProduction	medicine production	Core	1500		Industrial	DrugProduction + MicroelectronicsBasics	HiTechResearchBench	
+MetalbloodSerum	metalblood serum	Anomaly		35 Advanced		SerumSynthesis		
+MicroelectronicsBasics	microelectronics	Core	3000		Industrial	Electricity		
+MindNumbSerum	mind-numb serum	Anomaly		35 Advanced		SerumSynthesis		
+MoisturePump	moisture pump	Core	1200		Industrial	MicroelectronicsBasics + Machining	HiTechResearchBench	
+MolecularAnalysis	molecular analysis	Royalty	2000		Ultra	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+Mortars	mortars	Core	2000		Industrial	Gunsmithing		
+MultiAnalyzer	multi-analyzer	Core	4000		Industrial	MicroelectronicsBasics + Machining	HiTechResearchBench	
+MultibarrelWeapons	multibarrel weapons	Core	2600		Industrial	MicroelectronicsBasics + GasOperation	HiTechResearchBench	
+MutationWeaponry	mutation weaponry	Anomaly		35 Advanced		BioferriteShaping		
+NeuralComputation	neural computation	Royalty	2000		Ultra	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+NeuralSupercharger	neural supercharger	Ideology	1500		Industrial	MicroelectronicsBasics	HiTechResearchBench	
+NeurosisPulse	neurosis pulse	Anomaly		40 Advanced		AdvancedPsychicRituals		
+NobleApparel	noble apparel	Royalty	400		Medieval	ComplexClothing		
+NutrientPaste	nutrient paste	Core	400		Industrial	Electricity		
+OrbitalTech	orbital tech	Odyssey	1000		Industrial	MicroelectronicsBasics	HiTechResearchBench	
+PackagedSurvivalMeal	packaged survival meal	Core	500		Industrial	NutrientPaste		
+PassiveCooler	passive cooler	Core	400		Neolithic			
+Pemmican	pemmican	Core	500		Neolithic			
+PenoxycylineProduction	penoxycyline production	Core	500		Industrial	DrugProduction		
+Philophagy	philophagy	Anomaly		30 Advanced		Chronophagy + AdvancedPsychicRituals		
+Piano	piano	Royalty	2000		Industrial	Harpsichord		
+PlateArmor	plate armor	Core	600		Medieval	Smithing + ComplexClothing		
+PleasurePulse	pleasure pulse	Anomaly		30 Advanced		AdvancedPsychicRituals		
+PoweredArmor	marine armor	Core	6000		Spacer	ReconArmor + ComplexClothing	HiTechResearchBench	MultiAnalyzer
+PrecisionRifling	precision rifling	Core	1400		Industrial	GasOperation + MicroelectronicsBasics	HiTechResearchBench	
+Prosthetics	prosthetics	Core	600		Industrial	Machining		
+ProximityDetector	proximity detector	Anomaly		15 Basic		EntityContainment		
+PsychiteRefining	psychite refining	Core	400		Industrial	DrugProduction		
+PsychoidBrewing	psychoid brewing	Core	500		Neolithic			
+Psychophagy	psychophagy	Anomaly		20 Basic		BasicPsychicRituals		
+ReconArmor	recon armor	Core	6000		Spacer	Fabrication + ComplexClothing	HiTechResearchBench	MultiAnalyzer
+RecurveBow	recurve bow	Core	400		Neolithic			
+RevenantInvisibility	revenant invisibility	Anomaly		40 Advanced		DisruptorFlares		
+RocketswarmLauncher	rocketswarm launcher	Core	3000		Industrial	MultiAnalyzer + HeavyTurrets	HiTechResearchBench	MultiAnalyzer
+RoyalApparel	royal apparel	Royalty	400		Medieval	NobleApparel + Smithing		
+SecurityDoor	security door	Anomaly	700		Industrial	Autodoors		
+SerumSynthesis	serum synthesis	Anomaly		15 Advanced		BioferriteShaping		
+ShieldBelt	shields	Core	1000		Spacer	MicroelectronicsBasics + ComplexClothing	HiTechResearchBench	
+ShipBasics	starflight basics	Core	4000		Spacer	AdvancedFabrication	HiTechResearchBench	MultiAnalyzer
+ShipComputerCore	machine persuasion	Core	3000		Spacer	ShipBasics	HiTechResearchBench	MultiAnalyzer
+ShipCryptosleep	vacuum cryptosleep casket	Core	2800		Spacer	ShipBasics + Cryptosleep	HiTechResearchBench	MultiAnalyzer
+ShipEngine	Johnson-Tanaka drive	Core	6000		Spacer	ShipBasics	HiTechResearchBench	MultiAnalyzer
+ShipReactor	starship reactor	Core	6000		Spacer	ShipBasics	HiTechResearchBench	MultiAnalyzer
+ShipSensorCluster	starflight sensors	Core	4000		Spacer	ShipBasics + LongRangeMineralScanner	HiTechResearchBench	MultiAnalyzer
+Shuttles	shuttle	Odyssey	2500		Spacer	MultiAnalyzer + TransportPod	HiTechResearchBench	MultiAnalyzer
+SkinHardening	skin hardening	Royalty	2000		Ultra	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+SkipAbductionPlayer	skip abduction	Anomaly		40 Basic		BasicPsychicRituals		
+SleepSuppressor	sleep suppressor	Anomaly		30 Basic		BioferriteExtraction + EntityContainment		
+Smithing	smithing	Core	700		Medieval			
+SmokepopBelt	smokepop packs	Core	300		Industrial	Machining + ComplexClothing		
+SniperTurret	uranium slug turret	Core	3000		Industrial	MultiAnalyzer + HeavyTurrets + PrecisionRifling	HiTechResearchBench	MultiAnalyzer
+SolarPanels	solar panel	Core	600		Industrial	Electricity		
+SpecializedLimbs	specialized limbs	Royalty	2000		Spacer	MicroelectronicsBasics + Prosthetics	HiTechResearchBench	
+StandardGravtech	standard gravtech	Odyssey	1200		Industrial	BasicGravtech + MicroelectronicsBasics	HiTechResearchBench	
+StandardMechtech	standard mechtech	Biotech	1000		Industrial	BasicMechtech		
+SterileMaterials	sterile materials	Core	600		Industrial	Electricity		
+Stonecutting	stonecutting	Core	300		Medieval			
+SummonAnimals	draw animals	Anomaly		20 Basic		BasicPsychicRituals		
+SummonFleshbeastsPlayer	summon fleshbeasts	Anomaly		30 Basic		SummonAnimals		
+SummonPitGate	provoke pit gate	Anomaly		80 Advanced		AdvancedPsychicRituals		
+SummonShamblers	draw shamblers	Anomaly		25 Basic		SummonAnimals		
+ToxFiltration	toxin filtration	Biotech	2000		Spacer	Fabrication + Prosthetics	HiTechResearchBench	MultiAnalyzer
+ToxGas	tox gas	Biotech	600		Industrial	Machining		
+ToxifierGenerator	toxifier generator	Biotech	500		Industrial	Electricity		
+TransportPod	transport pod	Core	1000		Industrial	MicroelectronicsBasics + BiofuelRefining + Machining	HiTechResearchBench	
+TreeSowing	tree sowing	Core	1000		Neolithic			
+TubeTelevision	tube television	Core	1000		Industrial	Electricity + ComplexFurniture		
+TurretPack	turret pack	Anomaly	1400		Industrial	MicroelectronicsBasics + Batteries + GunTurrets	HiTechResearchBench	
+UltraMechtech	ultra mechtech	Biotech	5000		Ultra	Fabrication + HighMechtech		MultiAnalyzer
+VenomSynthesis	poison synthesis	Royalty	2000		Spacer	CompactWeaponry	HiTechResearchBench	
+VitalsMonitor	vitals monitor	Core	2500		Industrial	MultiAnalyzer + HospitalBed	HiTechResearchBench	MultiAnalyzer
+VoidSculptures	void sculptures	Anomaly		25 Basic		BioferriteExtraction + BasicPsychicRituals		
+WakeUpProduction	wake-up production	Core	600		Industrial	DrugProduction		
+WastepackAtomizer	wastepack atomizer	Biotech	8000		Industrial	AdvancedFabrication	HiTechResearchBench	MultiAnalyzer
+WatermillGenerator	watermill generator	Core	700		Industrial	Electricity		
+Xenogermination	xenogenetics	Biotech	1000		Industrial	Electricity		

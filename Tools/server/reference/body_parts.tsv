@@ -1,0 +1,69 @@
+defName	label	dlc	efficiency	effect	attack	ability	installOn	surgerySkill	cost	bench	skill	research	value
+AdrenalHeart	adrenal heart	Anomaly		hungerRateFactorOffset 0.15		GhoulFrenzy	Heart	Medicine 4	Bioferrite 20, ComponentIndustrial 1	BioferriteShaper	Crafting 4	GhoulEnhancements	
+AestheticNose	aesthetic nose	Royalty	1	PawnBeauty +1			Nose	Medicine 5	Plasteel 10, ComponentSpacer 2	FabricationBench	Crafting 8	FleshShaping	
+AestheticShaper	aesthetic shaper	Royalty		PawnBeauty +1			Torso	Medicine 5	Plasteel 15, ComponentSpacer 3	FabricationBench	Crafting 8	FleshShaping	
+ArchotechArm	archotech arm	Core	1.50		fist 14 per 2s		Shoulder	Medicine 5					2800
+ArchotechEye	archotech eye	Core	1.50				Eye	Medicine 5					2800
+ArchotechLeg	archotech leg	Core	1.50				Leg	Medicine 5					2800
+ArmorskinGland	armorskin gland	Royalty		ArmorRating_Sharp +0.52, ArmorRating_Blunt +0.2, ArmorRating_Heat +0.4, PawnBeauty -1, Moving x0.90			Torso	Medicine 5	Plasteel 20, ComponentSpacer 6	FabricationBench	Crafting 8	SkinHardening	
+BionicArm	bionic arm	Core	1.25		fist 12 per 2s		Shoulder	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics	
+BionicEar	bionic ear	Core	1.25				Ear	Medicine 5	Plasteel 10, ComponentSpacer 3	FabricationBench	Crafting 8	Bionics	
+BionicEye	bionic eye	Core	1.25				Eye	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics	
+BionicHeart	bionic heart	Core	1.25				Heart	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics	
+BionicJaw	bionic jaw	Core	1.25				Jaw	Medicine 5	Plasteel 10, ComponentSpacer 3	FabricationBench	Crafting 8	Bionics	
+BionicLeg	bionic leg	Core	1.25				Leg	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics	
+BionicSpine	bionic spine	Core					Spine	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	Bionics	
+BionicStomach	bionic stomach	Core	1.25	immune to GutWorms			Stomach	Medicine 5	Plasteel 10, ComponentSpacer 3	FabricationBench	Crafting 8	Bionics	
+BionicTongue	bionic tongue	Core	1.0				Tongue	Medicine 5	Plasteel 8, ComponentSpacer 2	FabricationBench	Crafting 8	Bionics	
+BloodWarmer	blood warmer	Odyssey	0.8	ComfyTemperatureMin -26			Kidney		Bioferrite 10, ComponentIndustrial 1, Chemfuel 10	BioferriteShaper	Crafting 4	GhoulEnhancements	
+CircadianAssistant	circadian assistant	Royalty		RestFallRateFactor -0.2			Brain	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	CircadianInfluence	
+CircadianHalfCycler	circadian half-cycler	Royalty		Consciousness -0.15			Brain	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	CircadianInfluence	
+Coagulator	coagulator	Royalty		totalBleedFactor 0.5			Torso	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	HealingFactors	
+CochlearImplant	cochlear implant	Core	0.65				Ear	Medicine 4	Steel 20, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics	
+CorrosiveHeart	corrosive heart	Anomaly	0.85			CorrosiveSpray	Heart	Medicine 4	Bioferrite 20, ComponentIndustrial 1	BioferriteShaper	Crafting 4	GhoulEnhancements	
+DeathAcidifier	death acidifier	Core					Torso	Medicine 5					400
+Denture	denture	Core	0.80				Jaw	Medicine 3					
+DetoxifierKidney	detoxifier kidney	Biotech	1.1	ToxicResistance +0.5			Kidney	Medicine 5	Plasteel 15, ComponentSpacer 2	FabricationBench/FabricationBench	Crafting 8	ToxFiltration	1080
+DetoxifierLung	detoxifier lung	Biotech	1.1	ToxicEnvironmentResistance +0.6			Lung	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench/FabricationBench	Crafting 8	ToxFiltration	925
+DetoxifierStomach	sterilizing stomach	Royalty	1.25	immune to GutWorms			Stomach	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	ArtificialMetabolism	
+DrillArm	drill arm	Royalty		MiningSpeed +1.60, DeepDrillingSpeed +0.7, Moving -0.08	drill 13 per 2s		Shoulder	Medicine 4	Steel 60, ComponentIndustrial 8	TableMachining	Crafting 5	SpecializedLimbs	
+ElbowBlade	elbow blade	Royalty			blade 18 per 2s		Arm	Medicine 5	Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	CompactWeaponry	
+FieldHand	field hand	Royalty		PlantWorkSpeed +1.60, Moving -0.08	knuckle 9 per 2s		Hand	Medicine 4	Steel 60, ComponentIndustrial 8	TableMachining	Crafting 5	SpecializedLimbs	
+FleshWhip	flesh whip	Anomaly		PawnBeauty -1	blade 20.5 per 2s								
+FleshmassLung	fleshmass lung	Anomaly		ToxicEnvironmentResistance +0.3, painOffset 0.06									
+FleshmassStomach	fleshmass stomach	Anomaly		painOffset 0.08, immune to GutWorms									
+GastroAnalyzer	gastro-analyzer	Royalty		CookSpeed +5			Nose	Medicine 5	Plasteel 15, ComponentSpacer 3	FabricationBench	Crafting 8	MolecularAnalysis	
+GhoulBarbs	ghoul barbs	Anomaly		MoveSpeed -0.25, MeleeDamageFactor x1.5			Torso						
+GhoulPlating	ghoul plating	Anomaly		MoveSpeed -0.7, IncomingDamageFactor x0.5			Torso						
+HandTalon	hand talon	Royalty			talon 15 per 1.5s		Hand	Medicine 5	Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	CompactWeaponry	
+HealingEnhancer	healing enhancer	Royalty		naturalHealingFactor 1.5			Torso	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	HealingFactors	
+Immunoenhancer	immunoenhancer	Royalty		ImmunityGainSpeed +0.08			Kidney	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	MolecularAnalysis	
+Joywire	joywire	Core		partEfficiencyOffset -0.20			Brain	Medicine 5	Steel 20, ComponentIndustrial 4				
+KneeSpike	knee spike	Royalty			spike 22 per 2.6s		Leg	Medicine 5	Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	CompactWeaponry	
+LearningAssistant	learning assistant	Royalty		GlobalLearningFactor +0.2			Brain	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	NeuralComputation	
+LoveEnhancer	love enhancer	Royalty					Torso	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	FleshShaping	
+MechlinkImplant	mechlink	Biotech		MechBandwidth +6, MechControlGroups +2									
+MetalbloodHeart	metalblood heart	Anomaly		MoveSpeed -0.2		MetalbloodInjection	Heart	Medicine 4	Bioferrite 20, ComponentIndustrial 1	BioferriteShaper	Crafting 4	GhoulEnhancements	
+Mindscrew	mindscrew	Royalty		painOffset 0.2			Brain	Medicine 5	Steel 15, ComponentIndustrial 4	TableMachining	Crafting 5	BrainWiring	
+Neurocalculator	neurocalculator	Royalty		ResearchSpeed +0.2			Brain	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	NeuralComputation	
+NuclearStomach	nuclear stomach	Royalty	1.25	hungerRateFactor 0.25, immune to GutWorms			Stomach	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	ArtificialMetabolism	
+Painstopper	painstopper	Core		painFactor 0			Brain	Medicine 5	Steel 20, ComponentIndustrial 4				
+PegLeg	peg leg	Core	0.60				Leg	Medicine 3					1.2
+PilotAssistant	pilot assistant	Odyssey		PilotingAbility +0.45			Brain	Medicine 5	Plasteel 10, ComponentSpacer 2	FabricationBench	Crafting 8	AdvancedGravtech	
+PowerClaw	power claw	Core	1.00	Moving -0.08	claw 22 per 2s		Hand	Medicine 4	Steel 40, ComponentIndustrial 8				
+PsychicHarmonizer	psychic harmonizer	Royalty					Brain	Medicine 5					800
+PsychicReader	psychic reader	Royalty		NegotiationAbility +0.50, TradePriceImprovement +0.10			Brain	Medicine 5					1000
+PsychicSensitizer	psychic sensitizer	Royalty		PsychicSensitivity +0.25			Brain	Medicine 5					1000
+ReprocessorStomach	reprocessor stomach	Royalty	1.25	hungerRateFactor 0.75, immune to GutWorms			Stomach	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	ArtificialMetabolism	
+RevenantVertebrae	revenant vertebrae	Anomaly				RevenantInvisibility	Spine	Medicine 5					
+SimpleProstheticArm	prosthetic arm	Core	0.50		fist 8.2 per 2s		Shoulder	Medicine 4	Steel 40, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics	
+SimpleProstheticHeart	prosthetic heart	Core	0.80				Heart	Medicine 4	Steel 25, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics	
+SimpleProstheticLeg	prosthetic leg	Core	0.85				Leg	Medicine 4	Steel 40, ComponentIndustrial 4	TableMachining	Crafting 5	Prosthetics	
+StoneskinGland	stoneskin gland	Royalty		ArmorRating_Sharp +0.70, ArmorRating_Blunt +0.3, ArmorRating_Heat +0.5, PawnBeauty -2, Moving x0.85			Torso	Medicine 5	Plasteel 25, ComponentSpacer 8	FabricationBench	Crafting 8	SkinHardening	
+Tentacle	flesh tentacle	Anomaly	1.20	PawnBeauty -1									
+ToughskinGland	toughskin gland	Royalty		ArmorRating_Sharp +0.35, ArmorRating_Blunt +0.1, ArmorRating_Heat +0.3, Moving x0.95			Torso	Medicine 5	Plasteel 15, ComponentSpacer 4	FabricationBench	Crafting 8	SkinHardening	
+VacskinGland	vacskin gland	Odyssey		VacuumResistance +0.85, ComfyTemperatureMin -10, Moving x0.9			Torso	Medicine 5	Plasteel 15, ComponentSpacer 5	FabricationBench	Crafting 8	SkinHardening	
+VenomFangs	venom fangs	Royalty			venom fangs 15 per 2s			Medicine 5	Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	VenomSynthesis	
+VenomTalon	venom talon	Royalty			venom talon 11 per 1.5s			Medicine 5	Steel 40, ComponentIndustrial 7	TableMachining	Crafting 5	VenomSynthesis	
+WoodenFoot	wooden foot	Core	0.80				Foot	Medicine 3					1.2
+WoodenHand	wooden hand	Core	0.60				Hand	Medicine 3					1.2

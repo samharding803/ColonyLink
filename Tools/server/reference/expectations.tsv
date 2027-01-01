@@ -1,0 +1,11 @@
+defName	label	dlc	maxWealth	moodStage	joyKindsNeeded
+ExtremelyLow	extremely low	Core	15000	5	2
+High	high	Core	308000	1	5
+Low	low	Core	81000	3	3
+Moderate	moderate	Core	182000	2	4
+Noble	noble	Core		6	6
+RoleElite	elite	Ideology		8	6
+RoleSupreme	supreme	Ideology		9	6
+Royal	royal	Core		7	6
+SkyHigh	sky high	Core	1000000000	0	6
+VeryLow	very low	Core	31000	4	3

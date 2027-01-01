@@ -1,0 +1,100 @@
+defName	label	dlc	kind	psycastLevel	heat	psyfocus	range	radius	castSeconds	durationSeconds	cooldownDays	charges	does
+AcidSpray	acid spray	Biotech	Sanguophage				8.9		0.5		0.5		
+AgonyPulse	agony pulse	Anomaly	ability				24.9	2.9	1.0		0.01		gives AgonyPulse
+AnimalCalm	Animal calm	Ideology	ability						1.5		20.0		
+AnimalWarcall	animal warcall	Biotech	ability				49.9		2	500.0	15.0	2	mental state BerserkWarcall, goodwill -75
+Beckon	beckon	Royalty	psycast	3	20	0.01	19.9		0.25	8.0			
+Berserk	berserk	Royalty	psycast	5	40	0.04	19.9		0.25	15.0			mental state Berserk, goodwill -75
+BerserkPulse	berserk pulse	Royalty	psycast	6	65	0.06	14.9	2.9	1	10.0			mental state Berserk, goodwill -75
+BerserkTrance	berserk trance	Ideology	ability				0	0	0.5	126.0			gives BerserkTrance, mental state BerserkTrance
+BlindingPulse	blinding pulse	Royalty	psycast	2	20	0.01	24.9	3.9	1	30.0			gives PsychicBlindness, goodwill -15
+Bloodfeed	bloodfeed	Biotech	Sanguophage						2				
+BulletShield	skipshield	Royalty	psycast	6	65	0.04	24.9	4.9	1	15.0			makes BulletShieldPsychic
+Burden	burden	Royalty	psycast	1	8	0.01	29.9		0.25	20.0			gives PsychicBurden, goodwill -15
+CallDropPods	call drop pods	Odyssey	ability				500		0.5		3.0		
+CallMechanoids	call mechanoids	Odyssey	ability				500		0.5		0.12		
+ChaosSkip	chaos skip	Royalty	psycast	3	18	0.02	24.9		0.25				goodwill -15
+Chunkskip	chunk skip	Royalty	psycast	1	14	0.04	24.9		1				
+Coagulate	coagulate	Biotech	Sanguophage						1				hemogen cost 0.2
+CombatCommand	combat command	Ideology	ability				9.9	9.9	0.5	1000.0			gives CombatCommand
+ConsumeLeap_Devourer	consume leap	Anomaly	ability				9.9		0.25		0.06		
+ConversionRitual	conversion ritual	Ideology	ability								8.0		
+Convert	convert	Ideology	ability						3.0				
+CorrosiveSpray	corrosive spray	Anomaly	ability				11.9		0.25		0.08		
+Counsel	counsel	Ideology	ability						3.0				
+DeactivateMechanoid	deactivate mechanoid	Odyssey	ability				29.9		0.5		0.12		
+EMPPulse	fire EMP	Odyssey	ability				4.9		0.5		0.5		
+EggSpew	egg spew	Odyssey	ability				14.9		0.25		0.08		
+EntitySkip	entity skip	Anomaly	Skip				99.9		0		0.0~0.01		
+EntropyDump	neural heat dump	Royalty	psycast	2	0		24.9		1	1000.0			gives PsychicComa, goodwill -15
+FarmingCommand	farming command	Ideology	ability				9.9	9.9	0.5	1000.0			gives FarmingCommand
+Farskip	farskip	Royalty	psycast	5		0.7	4.9	4.9	5				
+FireBurst	fire burst	Biotech	ability				5.9		3		0.04		radius 5.9
+FireSpew	fire spew	Biotech	ability				7.9		1		5.0		
+FirefoampopMech	firefoam pop	Biotech	ability				3.9		0.5		5.0		
+Flashstorm	flashstorm	Royalty	psycast	5	65	0.04	19.9	13.9	1	164.0			goodwill -35
+FleshmelterBolt	fleshmelter bolt	Anomaly	ability				24.9		1.5		0.0~0.0		
+FoamSpray	foam spray	Biotech	ability				4.9		1		0.5	3	
+Focus	focus	Royalty	psycast	4	15	0.03	27.9		0.25	60.0			gives PsychicFocus
+GhoulFrenzy	ghoul frenzy	Anomaly	ability							15.0	0.03		gives GhoulFrenzy
+Heatspikes	heatspikes	Anomaly	ability				24.9		0		0.0~0.0		
+HellcatBurner	bioferrite burner	Anomaly	ability				9.9		0.5				
+ImmunityDrive	Immunity drive	Ideology	ability						1.5	1000.0			gives ImmunityDrive
+IncineratorBurner	incinerator burner	Anomaly	ability				11.9		0.5				
+Invisibility	invisibility	Royalty	psycast	5	45	0.03	19.9		1	15.0			gives PsychicInvisibility
+LaunchEMPShell	launch EMP shell	Odyssey	ability				23.9		3.5				
+LaunchFragGrenade	launch frag grenade	Odyssey	ability				12.9		1.5				
+LaunchIncendiaryShell	launch incendiary shell	Odyssey	ability				23.9		3.5				
+LaunchSmokeShell	launch smoke shell	Odyssey	ability				23.9		3.5				
+LeaderSpeech	leader speech	Ideology	ability										
+Longjump	longjump	Biotech	ability				19.9		0.5		0.0		hemogen cost 0.05
+LongjumpMech	mech longjump	Biotech	ability				9.9		0.5		0.01		
+LongjumpMechLauncher	jump launcher	Biotech	ability				15		0.5		0.33	2	
+ManhunterPulse	manhunter pulse	Royalty	psycast	6	50	0.04	34.9	27.9	1	60.0			mental state Manhunter, goodwill -75
+MarksmanCommand	marksman command	Ideology	ability				9.9	9.9	0.5	1000.0			gives MarksmanCommand
+MassChaosSkip	mass chaos skip	Royalty	psycast	6	40	0.03	24.9	7.9	1				goodwill -5
+MetalbloodInjection	metalblood injection	Anomaly	ability							40.0	0.25		gives Metalblood
+MiningCommand	mining command	Ideology	ability				9.9	9.9	0.5	1000.0			gives MiningCommand
+Neuroquake	neuroquake	Royalty	psycast	6		0.5	5.9	5.9	12	4800.0			goodwill for berserk -75, gives PsychicComa
+Painblock	painblock	Royalty	psycast	1	8	0.02	24.9		0.25	120.0			gives PsychicAnesthesia
+PiercingSpine	piercing spine	Biotech	Sanguophage				3.9		0.5		0.0		hemogen cost 0.2
+PreachHealth	preach health	Ideology	ability						12.0	1000.0			gives PreachHealth
+ProductionCommand	production command	Ideology	ability				9.9	9.9	0.5	1000.0			gives ProductionCommand
+PsychicSlaughter	psychic slaughter	Anomaly	ability				4.9		2		1.0		
+Reassure	reassure	Ideology	ability						3.0				
+ReimplantXenogerm	implant genes	Biotech	Sanguophage						4				
+ReleaseDeadlifeDust	release deadlife dust	Anomaly	ability						0.5		1.0		gas DeadlifeDust
+RemoteRepair	remote repair	Biotech	ability				7.9		0				
+RemoteShield	remote shield	Biotech	ability				7.9		0		0.01		
+ResearchCommand	research command	Ideology	ability				9.9	9.9	0.5	1000.0			gives ResearchCommand
+Resurrect	resurrect	Biotech	Sanguophage						2		114.0~126.0		hemogen cost 0.90
+ResurrectionMech	resurrect mech	Biotech	ability				9.9	5	4		0.0		
+RevenantInvisibility	revenant invisibility	Anomaly	ability				19.9		1	15.0	1.0		gives PsychicInvisibility
+ShapeFlesh	shape flesh	Anomaly	ability				24.9		2		0.04		
+Skip	skip	Royalty	psycast	4	25	0.02	27.9		0.25				goodwill -15
+SludgeSpew	sludge spew	Odyssey	ability				6.9		0.5		0.08		
+Smokepop	smokepop	Royalty	psycast	4	30	0.02	24.9		1				
+SmokepopMech	mech smokepop	Biotech	ability				3.9		1		15.0		
+SolarPinhole	solar pinhole	Royalty	psycast	1		0.08	24.9	14.9	0.2	5000.0			makes SolarPinhole
+Speech	throne speech	Royalty	ability										
+SpikeLaunch_Fingerspike	spike launch	Anomaly	ability				3.9		0.5		0.0		
+SpikeLaunch_Toughspike	spike launch	Anomaly	ability				5.9		0.5		0.0		
+SpineLaunch_Gorehulk	spine launch	Anomaly	ability				17.9		0.5		0.0		
+Stun	stun	Royalty	psycast	1	12	0.01	24.9		0.25	3.0			goodwill -15
+TerrorRoar	terror roar	Odyssey	ability				23.9	23.9	0.5		0.12		mental state Terror
+ThrumboRoar	thrumbo roar	Odyssey	ability				23.9	23.9	0.5		0.12		gives ThrumboRoar
+TransmuteSteel	transmute steel	Anomaly	ability						2		0.83		
+Trial	trial	Ideology	ability										
+UnnaturalCorpseSkip	entity skip	Anomaly	Skip				99.9		0		0.02		
+UnnaturalHealing	unnatural healing	Anomaly	ability						4.5		6.0		
+VertigoPulse	vertigo pulse	Royalty	psycast	3	30	0.02	24.9	3.9	1	20.0			gives PsychicVertigo, goodwill -15
+VoidTerror	void terror	Anomaly	ability				31.9		0.5		0.12	5	mental state TerrifyingHallucinations, goodwill -25
+Wallraise	wallraise	Royalty	psycast	4	35	0.02	24.9		1				
+WarTrumpet	war trumpet	Odyssey	ability				23.9	19.9	0.5		0.12		gives WarTrumpet
+Waterskip	waterskip	Royalty	psycast	2	25	0.015	24.9	1.9	1				
+WordOfInspiration	word of inspiration	Royalty	psycast	5		0.8			2				
+WordOfJoy	word of joy	Royalty	psycast	2		0.4			2	5000.0			gives Joyfuzz, goodwill -25
+WordOfLove	word of love	Royalty	psycast	3		0.5			2	8000.0			
+WordOfSerenity	word of serenity	Royalty	psycast	4		0.3			2	246.0			gives PsychicComa
+WordOfTrust	word of trust	Royalty	psycast	1		0.6			2				
+WorkDrive	work drive	Ideology	ability						3.0	3000.0			gives WorkDrive

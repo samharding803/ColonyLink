@@ -1,0 +1,269 @@
+defName	label	dlc	size	cost	work	hp	beauty	comfort	restEff	cover	powerW(neg=makes)	skill	research	tab	flammability
+Altar_Grand	grand altar	Ideology	(3,3)	300 of any Metallic/Woody/Stony	30000	350	30			0.5				Ideology	
+Altar_Large	large altar	Ideology	(3,2)	200 of any Metallic/Woody/Stony	20000	250	20			0.5				Ideology	
+Altar_Medium	medium altar	Ideology	(3,1)	100 of any Metallic/Woody/Stony	15000	150	15			0.5				Ideology	
+Altar_Small	small altar	Ideology	(1,1)	50 of any Metallic/Woody/Stony	5000	50	10			0.5				Ideology	
+AncientBlastDoor	ancient blast door	Odyssey		0 of any		6000				1				Structure	0
+AncientConcreteBarrier	ancient concrete barrier	Core		Steel 15	600	500	-10			0.5					0
+AncientCryptosleepCasket	ancient cryptosleep casket	Core	(1,2)	Steel 180, Uranium 5		250				0.5					1.0
+AncientFortifiedWall	fortified wall	Odyssey		0 of any	135	7500				1				Structure	0
+AncientLamppost	ancient lamppost	Core		Steel 15	400	300				0.25					
+AncientUplink	ancient uplink	Odyssey	(2,2)	Steel 100		200				0.60					0.5
+AnimalBed	animal bed	Core		40 of any Fabric/Leathery	400	140		0.75	1	0.15				Furniture	1.0
+AnimalFlap	animal flap	Core		25 of any Fabric/Leathery	850	20				1				Structure	1.0
+AnimalSleepingBox	animal sleeping box	Core		25 of any Metallic/Woody/Stony	180	75		0.60	0.93	0.15				Furniture	1.0
+AnimalSleepingSpot	animal sleeping spot	Core	(1,1)		0									Furniture	
+Armchair	armchair	Core		110 of any Fabric/Leathery	14000	120	4	0.8		0.40		Construction 5	ComplexFurniture	Furniture	1.0
+AtmosphericHeater	atmospheric heater	Anomaly	(3,3)	Shard 2, Bioferrite 150, Steel 150, ComponentIndustrial 8	12000	300	-40			0.75	1500	Construction 6	AtmosphericHeater	Anomaly	0.5
+Autobong	autobong	Ideology	(2,2)	100 of any Metallic/Woody, SmokeleafLeaves 25, ComponentIndustrial 3	800	80				0.20	150		MicroelectronicsBasics	Ideology	
+Autodoor	autodoor	Core		25 of any Metallic/Woody/Stony, Steel 40, ComponentIndustrial 2	1100	160				1	50	Construction 6	Autodoors	Structure	1.0
+BabyDecoration	baby decoration	Biotech	(1,1)	60 of any Woody/Stony/Metallic	800	30				0.30			ComplexFurniture	Furniture	1.0
+BabySleepingSpot	baby sleeping spot	Biotech	(1,1)		0			0.4						Furniture	
+BandNode	band node	Biotech	(2,2)	Steel 200, ComponentIndustrial 4	8000	150				0.4	300	Construction 4	BasicMechtech	Biotech	0.5
+Barricade	barricade	Core		5 of any Metallic/Woody/Stony	320	300	-3			0.55				Security	1
+BasicRecharger	mech recharger	Biotech	(3,1)	Steel 125, ComponentIndustrial 1	8000	150				0.3	200		BasicMechtech	Biotech	0.5
+Battery	battery	Core	(1,2)	Steel 70, ComponentIndustrial 2	800	100	-15			0.40			Batteries	Power	1.0
+Bed	bed	Core	(1,2)	45 of any Metallic/Woody/Stony	800	140	1	0.75	1	0.4			ComplexFurniture	Furniture	1.0
+Bedroll	bedroll	Core	(1,2)	40 of any Fabric/Leathery	600	75		0.68	0.95					Furniture	1.0
+BedrollDouble	double bedroll	Core	(2,2)	85 of any Fabric/Leathery	1100			0.68	0.95					Furniture	1.0
+BilliardsTable	billiards table	Core	(2,3)	80 of any Metallic/Woody/Stony, Cloth 80, WoodLog 30	12000	250	0			0.40		Construction 6	ComplexFurniture	Joy	1.0
+BioferriteGenerator	bioferrite generator	Anomaly	(3,2)	Shard 1, ComponentIndustrial 4, Bioferrite 100, Steel 50	12000	400	-40			0.75	-4000	Construction 6	BioferriteGenerator	Power	0.75
+BioferriteHarvester	bioferrite harvester	Anomaly	(1,2)	ComponentIndustrial 1, Steel 50	4000	200	-10			0.5	100		BioferriteHarvesting	Anomaly	0.75
+BioferriteShaper	bioferrite shaper	Anomaly	(3,1)	ComponentIndustrial 2, Bioferrite 40, Steel 50	3000	180				0.5	250		BioferriteShaping	Anomaly	0.75
+BiofuelRefinery	biofuel refinery	Core	(3,2)	Steel 150, ComponentIndustrial 3	2000	200				0.5	170	Construction 4	BiofuelRefining	Production	1.0
+BiosculpterPod	biosculpter pod	Ideology	(3,2)	Steel 120, ComponentIndustrial 4	28000	250	-5			0.5	200	Construction 8	Biosculpting	Ideology	0.5
+Blackboard	blackboard	Biotech	(2,1)	15 of any Woody/Stony	1000	60	2			0.5			ComplexFurniture	Furniture	1.0
+Bookcase	bookcase	Core	(2,1)	20 of any Metallic/Woody/Stony	500	100	0.5			0.4			ComplexFurniture	Furniture	1.0
+BookcaseSmall	small bookcase	Core	(1,1)	10 of any Metallic/Woody/Stony	250	50	0.5			0.4			ComplexFurniture	Furniture	1.0
+Brazier	brazier	Royalty		50 of any Metallic/Stony	1000	80				0.15			ComplexFurniture	Furniture	0
+Brewery	brewery	Core	(3,1)	WoodLog 120, Steel 30	2000	180				0.5			Brewing	Production	1.0
+Building_KidOutfitStand	kid outfit stand	Odyssey		30 of any Metallic/Woody/Stony	350	60	0.5			0.4			ComplexFurniture	Furniture	1.0
+Building_OutfitStand	outfit stand	Odyssey		35 of any Metallic/Woody/Stony	350	60	0.5			0.4			ComplexFurniture	Furniture	1.0
+Burnbong	burnbong	Ideology	(1,1)	WoodLog 30, SmokeleafLeaves 150	10000	50								Ideology	
+BurnoutMechlinkBooster	mechband antenna	Biotech	(2,1)	Steel 50, ComponentIndustrial 4	8000	80				0.3			StandardMechtech	Biotech	0.5
+ButcherSpot	butcher spot	Core	(1,1)		0									Production	
+Campfire	campfire	Core		WoodLog 20	200	80				0.20				Temperature	0
+CannibalPlatter	cannibal platter	Ideology	(2,3)	Meat_Human 120	10000	50								Ideology	
+CaravanPackingSpot	caravan hitching spot	Core			0									Misc	
+ChemfuelPoweredGenerator	chemfuel powered generator	Core	(2,2)	Steel 100, ComponentIndustrial 3	2500	300	-20			0.9	-1000	Construction 6	Electricity	Power	1.0
+ChemfuelTank	small chemfuel tank	Odyssey	(2, 2)	Steel 120	2000	200	-10			0.6			BasicGravtech	Odyssey	1
+ChessTable	chess table	Core		70 of any Metallic/Woody/Stony	8000	100	4			0.40			ComplexFurniture	Joy	1.0
+ChristmasTree	christmas tree	Ideology	(1,1)	WoodLog 70, Steel 20	10000	50	10							Ideology	
+Column	column	Core		20 of any Metallic/Woody/Stony	750	160	5			0.25				Structure	1.0
+CommsConsole	comms console	Core	(3,2)	Steel 120, ComponentIndustrial 4	2200	250				0.5	200	Construction 5	MicroelectronicsBasics	Misc	0.6
+Cooler	cooler	Core		Steel 90, ComponentIndustrial 3	1600	100				1	200	Construction 5	AirConditioning	Temperature	0.7
+Couch	couch	Core	(2,1)	200 of any Fabric/Leathery	20000	160	8	0.85		0.40		Construction 5	ComplexFurniture	Furniture	1.0
+CraftingSpot	crafting spot	Core	(1,1)		0									Production	
+Crib	crib	Biotech	(1,1)	25 of any Metallic/Woody/Stony	400	70	1		1	0.4				Furniture	1.0
+CryptosleepCasket	cryptosleep casket	Core	(1,2)	Steel 180, Uranium 5, ComponentIndustrial 4, ComponentSpacer 1	3200	250				0.5		Construction 8	Cryptosleep	Misc	0.5
+DarklightBrazier	darklight brazier	Royalty		50 of any Metallic/Stony	1000	80				0.15			ComplexFurniture	Furniture	0
+Darktorch	darktorch	Ideology		WoodLog 20	100	75				0.15				Furniture	0
+DarktorchFungus	fungus darktorch	Ideology		RawFungus 20	100	75				0.15				Furniture	0
+DeathrestAccelerator	deathrest accelerator	Biotech	(1,2)	Steel 300, ComponentIndustrial 4	4000	200				0.4	800	Construction 4	Deathrest	Biotech	0.4
+DeathrestCasket	deathrest casket	Biotech	(1,2)	Steel 100, ComponentIndustrial 3	2500	200	5	0.75	1	0.4	100		Deathrest	Biotech	0.5
+DeepDrill	deep drill	Core	(1,1)	Steel 100, ComponentIndustrial 2	10000	300	-25			0.5	200	Construction 4	DeepDrilling	Production	0.5
+DiningChair	dining chair	Core		45 of any Metallic/Woody	8000	100	8	0.70		0.35		Construction 4	ComplexFurniture	Furniture	1.0
+Door	door	Core		25 of any Metallic/Woody/Stony	850	160				1				Structure	1.0
+DoubleBed	double bed	Core	(2,2)	85 of any Metallic/Woody/Stony	1500	200	2	0.75	1	0.4			ComplexFurniture	Furniture	1.0
+DoubleSleepingSpot	double sleeping spot	Core	(2,2)		0			0.4						Furniture	
+Drape	drape	Royalty	(2,1)	150 of any Fabric/Leathery, WoodLog 50	2000	100	7.5			0.40			ComplexFurniture	Furniture	1.0
+Dresser	dresser	Core	(2,1)	50 of any Metallic/Woody/Stony	2000	120	5			0.4			ComplexFurniture	Furniture	1.0
+DrugLab	drug lab	Core	(3,1)	50 of any Metallic/Woody, Steel 75, ComponentIndustrial 6	3500	120				0.5		Construction 4	DrugProduction	Production	1.0
+Drum	drum	Ideology	(1,1)	30 of any Leathery/Fabric, WoodLog 50	800	100				0.35				Ideology	
+Effigy	effigy	Ideology	(1,1)	WoodLog 80	3000	50								Ideology	
+EggBox	egg box	Core		20 of any Metallic/Woody	2000	50				0.3				Misc	1
+ElectricCrematorium	electric crematorium	Core	(3,2)	150 of any Stony, Steel 20, ComponentIndustrial 2	4500	300	-10			1	250	Construction 4	Electricity	Production	
+ElectricInhibitor	electric inhibitor	Anomaly	(1,2)	ComponentIndustrial 2, Steel 25	6000	100				0.5	70	Construction 4	EntityContainment	Anomaly	0.7
+ElectricSmelter	electric smelter	Core	(3,1)	Steel 170, ComponentIndustrial 2	3500	180				0.5	700	Construction 4	Electricity	Production	1.0
+ElectricSmithy	electric smithy	Core	(3,1)	Steel 100, ComponentIndustrial 3	3000	180				0.5	210	Construction 5	Smithing + Electricity	Production	1.0
+ElectricStove	electric stove	Core	(3,1)	Steel 80, ComponentIndustrial 2	2000	180				0.5	350	Construction 4	Electricity	Production	1.0
+ElectricTailoringBench	electric tailor bench	Core	(3,1)	75 of any Metallic/Woody, Steel 50, ComponentIndustrial 2	2500	180				0.5	120	Construction 4	ComplexClothing + Electricity	Production	1.0
+Electroharvester	electroharvester	Anomaly	(2,1)	ComponentIndustrial 1, Bioferrite 25, Steel 50	4000	250	-10			0.5	-2000	Construction 4	Electroharvester	Anomaly	0.75
+EndTable	end table	Core		30 of any Metallic/Woody/Stony	1000	75	3			0.4			ComplexFurniture	Furniture	1.0
+FabricationBench	fabrication bench	Core	(5,2)	Steel 200, ComponentIndustrial 12, ComponentSpacer 2	5000	300				0.5	250	Construction 6	Fabrication	Production	1.0
+Fence	fence	Core		1 of any Metallic/Woody/Stony	70	40				0.25				Structure	1.0
+FenceGate	fence gate	Core		25 of any Metallic/Woody/Stony	500	20				1				Structure	1.0
+FermentingBarrel	fermenting barrel	Core		Steel 10, WoodLog 30	600	100				0.45			Brewing	Production	1.0
+FirefoamPopper	firefoam popper	Core		Steel 75, ComponentIndustrial 1	1500	50	-8			0.30		Construction 5	Firefoam	Misc	1.0
+FlatscreenTelevision	flatscreen television	Core	(2,1)	Steel 140, ComponentIndustrial 16	40000	80				0.35	330	Construction 8	FlatscreenTelevision	Joy	1.0
+FloodLight	flood light	Core		Steel 50	600	120	-5			0.20	100		Electricity + ColoredLights	Furniture	0
+FrenzyInducer	frenzy inducer	Anomaly		Shard 1, Bioferrite 100	6000	100	-10			0.40	150	Construction 5	FrenzyInducer	Anomaly	0.5
+FuelOptimizer	fuel optimizer	Odyssey	(2, 2)	Steel 100, GravlitePanel 40, ComponentSpacer 6		150	-10			0.4					0.3
+FueledSmithy	fueled smithy	Core	(3,1)	Steel 100	3000	180				0.5		Construction 4	Smithing	Production	1.0
+FueledStove	fueled stove	Core	(3,1)	Steel 80	2000	180				0.5				Production	1.0
+GameOfUrBoard	Game-of-Ur board	Core		35 of any Metallic/Woody/Stony	6000	90	2			0.20				Joy	1.0
+GeneAssembler	gene assembler	Biotech	(3, 2)	Steel 200, ComponentIndustrial 4	12000	500				0.4	100	Construction 4	Xenogermination	Biotech	0.5
+GeneBank	gene bank	Biotech	(2, 1)	Steel 50, ComponentIndustrial 1	5000	200				0.4	40	Construction 4	Xenogermination	Biotech	0.5
+GeneExtractor	gene extractor	Biotech	(2, 2)	Steel 200, ComponentIndustrial 8	9000	350				0.4	200	Construction 4	Xenogermination	Biotech	0.5
+GeneProcessor	gene processor	Biotech	(2, 2)	Steel 100, Plasteel 25, ComponentIndustrial 2	9000	350				0.4	50	Construction 6	GeneProcessor	Biotech	0.5
+GeothermalGenerator	geothermal generator	Core	(6,6)	Steel 340, ComponentIndustrial 8	12000	500	-30			1	-3600	Construction 8	GeothermalPower	Power	0.5
+GibbetCage	gibbet cage	Ideology	(1,1)	60 of any Metallic	1600	150				0.5		Construction 4		Ideology	0
+GlucosoidPump	glucosoid pump	Biotech	(1,2)	Steel 150, ComponentIndustrial 6, HemogenPack 5	4000	200				0.4	100	Construction 4	Deathrest	Biotech	0.4
+GrandThrone	grand meditation throne	Royalty	(3,2)	300 of any Metallic/Stony, Gold 75	40000	350	30	0.9		0.4		Construction 6	ComplexFurniture	Furniture	1.0
+GravAnchor	grav anchor	Odyssey	(4, 4)	Plasteel 300, GravlitePanel 80, ComponentSpacer 5	38000	500	-10			0.6			BasicGravtech	Odyssey	0
+GravFieldExtender	grav field extender	Odyssey		Gravcore 1, GravlitePanel 35, ComponentIndustrial 2, Steel 80	1500	200	-10			0.4		Construction 4	BasicGravtech	Odyssey	0
+GravcorePowerCell	gravcore power cell	Odyssey	(1, 1)	Gravcore 1, GravlitePanel 50, ComponentSpacer 2, Steel 60	4000	200	-5			0.4	-1200	Construction 8	AdvancedGravtech	Power	0.3
+Grave	grave	Core	(1,2)		800									Misc	
+GravshipHull	gravship hull	Odyssey		7 of any Metallic	300	420				1			BasicGravtech	Odyssey	0
+GravshipShieldGenerator	gravship shield generator	Odyssey	(3, 3)	Steel 200, GravlitePanel 80, ComponentSpacer 8		250	-10			0.6	200				0.3
+GrayDoor	door	Anomaly		25 of any Metallic/Woody/Stony	850	160				1				Structure	0
+GrayWall	wall	Anomaly		5 of any Metallic/Woody/Stony	135	300				1				Structure	0
+GroundPenetratingScanner	ground-penetrating scanner	Core	(3,3)	Steel 150, ComponentIndustrial 4, ComponentSpacer 1	12000	200	-8			0.40	700	Construction 8	GroundPenetratingScanner	Misc	0.5
+GrowthVat	growth vat	Biotech	(1,2)	Steel 150, ComponentIndustrial 4	8000	500				0.5	200	Construction 4	GrowthVats	Biotech	0.5
+HandTailoringBench	hand tailor bench	Core	(3,1)	75 of any Metallic/Woody	2000	180				0.5			ComplexClothing	Production	1.0
+Harp	harp	Royalty	(1,1)	WoodLog 150	18000	70	10					Crafting 3	Harp		
+Harpsichord	harpsichord	Royalty	(2,3)	WoodLog 250	32000	150	14					Crafting 5	Harpsichord		
+Heater	heater	Core		Steel 50, ComponentIndustrial 1	1000	100				0.4	175	Construction 5	Electricity	Temperature	0.5
+HemogenAmplifier	hemogen amplifier	Biotech	(1,2)	Steel 200, ComponentIndustrial 4, HemogenPack 5	5000	200				0.4	100	Construction 4	Deathrest	Biotech	0.4
+Hemopump	hemopump	Biotech	(1,2)	Steel 100, ComponentIndustrial 4, HemogenPack 5	5000	200				0.4	100	Construction 4	Deathrest	Biotech	0.4
+HiTechResearchBench	hi-tech research bench	Core	(5,2)	150 of any Metallic, Steel 100, ComponentIndustrial 10	5000	250				0.5	250	Construction 6	MicroelectronicsBasics	Production	1.0
+HiddenConduit	hidden conduit	Core		Steel 2	280	100	0						Electricity	Power	0
+HoldingPlatform	holding platform	Anomaly	(3, 3)	Steel 40	2000	500				0.4			EntityContainment	Anomaly	0.5
+HoldingSpot	holding spot	Anomaly	(3, 3)		0	0				0				Anomaly	
+HoopstoneRing	hoopstone ring	Core		20 of any Metallic/Woody/Stony	100	100								Joy	1.0
+Hopper	hopper	Core		Steel 15	300	100				0.5			NutrientPaste	Production	0.5
+HorseshoesPin	horseshoes pin	Core		10 of any Metallic/Woody/Stony	100	75								Joy	1.0
+HospitalBed	hospital bed	Core	(1,2)	40 of any Metallic, Steel 80, ComponentIndustrial 5	2800	150		0.80	1	0.4		Construction 8	HospitalBed	Furniture	1.0
+HunterDroneTrap	hunter trap	Odyssey		Steel 40, Chemfuel 40	3600	50	-15					Construction 6	HunterDrones	Security	1
+HydroponicsBasin	hydroponics basin	Core	(1,4)	Steel 100, ComponentIndustrial 1	2800	180				0.30	70	Construction 4	Hydroponics	Production	0.5
+Ideogram	ideogram	Ideology	(3,3)	Steel 50	25000	50	10							Ideology	
+IncenseShrine	incense shrine	Ideology	(2,2)	WoodLog 100	12000	80								Ideology	
+InfiniteChemreactor	infinite chemreactor	Core	(2, 2)	Steel 200, ComponentSpacer 6	8000	200	-10			1.0	300				1.0
+KneelPillow	kneel pillow	Ideology	(1,1)	25 of any Fabric/Leathery	2400	20	10	0.60		0.05				Ideology	1.0
+KneelSheet	kneel sheet	Ideology	(2,2)	80 of any Fabric/Leathery	2400	40	10	0.60		0.05				Ideology	1.0
+LargeChemfuelTank	large chemfuel tank	Odyssey	(3, 3)	Steel 200	3000	300	-10			0.6			StandardGravtech	Odyssey	1
+LargeMechGestator	large mech gestator	Biotech	(4,3)	Steel 300, ComponentIndustrial 6	16000	350				0.5	500	Construction 6	StandardMechtech	Biotech	0.5
+LargeThruster	large thruster	Odyssey	(2, 2)	Steel 220, BlocksVacstone 50, ComponentIndustrial 6	13200	500	-10			1		Construction 5	StandardGravtech	Odyssey	0
+Lectern	lectern	Ideology	(1,1)	50 of any Metallic/Woody/Stony	5000	100	10			0.35				Ideology	1.0
+LightBall	lightball	Ideology	(1,1)	Steel 30, ComponentIndustrial 1	1000	100				0.35	60		Electricity	Ideology	
+LongRangeMineralScanner	long-range mineral scanner	Core	(3, 3)	Steel 200, ComponentIndustrial 6, ComponentSpacer 2	10000	250	-8			0.40	700	Construction 8	LongRangeMineralScanner	Misc	0.5
+Loudspeaker	loudspeaker	Ideology	(1,1)	Steel 80, ComponentIndustrial 2	1000	100				0.35	150		Electricity	Ideology	
+MarriageSpot	marriage spot	Core	(2,1)		0									Misc	
+MechBooster	mech booster	Biotech	(2,2)	Steel 100, ComponentIndustrial 4	8000	150				0.4	200	Construction 5	HighMechtech	Biotech	0.5
+MechGestator	mech gestator	Biotech	(3,2)	Steel 150, ComponentIndustrial 3	8000	250				0.5	350		BasicMechtech	Biotech	0.5
+MechbandDish	mechband dish	Biotech	(2,2)	Steel 75, Plasteel 25, ComponentSpacer 2	8000	150				0.3			HighMechtech	Biotech	0.5
+MeditationSpot	meditation spot	Royalty			0									Misc	
+MegascreenTelevision	megascreen television	Core	(3,1)	Steel 260, ComponentIndustrial 22	80000	85				0.35	450				1.0
+MoisturePump	moisture pump	Core		Steel 75, ComponentIndustrial 4	1500	50	-8			0.15	150	Construction 6	MoisturePump	Misc	1.0
+MultiAnalyzer	multi-analyzer	Core	(2,2)	Steel 40, Plasteel 50, Gold 20, ComponentIndustrial 8	10000	200				0.5	200	Construction 8	MultiAnalyzer	Misc	1.0
+NatureShrine_Large	large nature shrine	Royalty	(3,3)	300 of any Metallic/Woody/Stony	30000	300	20			0.5				Misc	1.0
+NatureShrine_Small	small nature shrine	Royalty	(2,2)	150 of any Metallic/Woody/Stony	15000	150	10			0.5				Misc	1.0
+NeuralSupercharger	neural supercharger	Ideology	(1, 3)	Steel 50, ComponentIndustrial 4	6000	100				0.25	400		NeuralSupercharger	Ideology	0.3
+NutrientPasteDispenser	nutrient paste dispenser	Core	(3,4)	Steel 125, ComponentIndustrial 3	2200	350				1	200	Construction 5	NutrientPaste	Production	0.5
+OrbitalAncientFortifiedWall	fortified wall	Odyssey		0 of any	135	7500				1				Structure	0
+OrbitalScanner	orbital scanner	Odyssey	(2,2)	Steel 180, ComponentIndustrial 6, ComponentSpacer 2	10000	180	-8			0.40	500	Construction 8	OrbitalTech	Odyssey	0.3
+OrbitalTradeBeacon	orbital trade beacon	Core		Steel 40, ComponentIndustrial 1	800	75				0.15	40		MicroelectronicsBasics	Misc	0.5
+OrnateDoor	ornate door	Core	(2, 1)	75 of any Metallic/Woody/Stony, Gold 50	15000	250	30			1		Construction 5	ComplexFurniture	Structure	1.0
+OxygenPump	oxygen pump	Odyssey		Steel 100, ComponentIndustrial 2	2000	80					150		OrbitalTech	Odyssey	
+PartySpot	party spot	Core			0									Misc	
+PassengerShuttle	passenger shuttle	Odyssey	(3,5)	Steel 250, Plasteel 150, ComponentIndustrial 6, ShuttleEngine 1	36000	600		0.65		0.5		Construction 6	Shuttles	Odyssey	0.5
+PassiveCooler	passive cooler	Core		WoodLog 50	200	80				0.40			PassiveCooler	Temperature	1
+PenMarker	pen marker	Core		30 of any Metallic/Woody/Stony	600	100	0			0.15				Misc	1.0
+Pew	pew	Ideology	(3,1)	100 of any Metallic/Woody/Stony	2400	100	10	0.60		0.35				Ideology	1.0
+Piano	piano	Royalty	(3,3)	WoodLog 220, Steel 120	50000	180	18					Crafting 6	Piano		
+PilotConsole	pilot console	Odyssey	(3, 2)	Steel 140, ComponentIndustrial 3	2500	150	0			0.4		Construction 4	BasicGravtech	Odyssey	0
+PilotSubpersonaCore	pilot subpersona core	Odyssey	(1, 1)	Steel 50, GravlitePanel 20, ComponentSpacer 4		100	-10			0.4	30				0.7
+PlantPot	plant pot	Core		20 of any Metallic/Woody/Stony	250	75				0.20				Furniture	1.0
+PlantPot_Bonsai	bonsai pot	Ideology		24 of any Metallic/Woody/Stony	275	80				0.20			TreeSowing	Furniture	1.0
+PodLauncher	pod launcher	Core	(1,2)	Steel 50, ComponentIndustrial 1	3000	200				1.0		Construction 6	TransportPod	Misc	0.5
+PokerTable	poker table	Core	(2,2)	50 of any Metallic/Woody/Stony, Cloth 50, WoodLog 25	10000	250	0			0.40		Construction 6	ComplexFurniture	Joy	1.0
+PollutionPump	pollution pump	Biotech	(1,1)	Steel 75, ComponentIndustrial 1	4000	200				0.2	200	Construction 3	Electricity	Biotech	0.5
+PowerConduit	power conduit	Core		Steel 1	35	80	-2						Electricity	Power	0.7
+PowerSwitch	power switch	Core		Steel 15, ComponentIndustrial 1	200	120	-2						Electricity	Power	0.5
+ProximityDetector	proximity detector	Anomaly	(1,1)	ComponentIndustrial 1, Bioferrite 15	6000	100				0.25	75		ProximityDetector	Anomaly	0.7
+PsychicEmanator	psychic emanator	Core		Steel 50, ComponentSpacer 6	2000	100	0			0.2	200				0
+PsychicRitualSpot	psychic ritual spot	Anomaly	(3, 3)		0								BasicPsychicRituals	Anomaly	
+PsychofluidPump	psychofluid pump	Biotech	(1,2)	Steel 50, Plasteel 100, ComponentIndustrial 6, HemogenPack 5	4000	200				0.4	100	Construction 4	Deathrest	Biotech	0.4
+Pyre	pyre	Ideology	(2,2)	WoodLog 100	5000	100								Ideology	
+Reliquary	reliquary	Ideology	(3,2)	300 of any Metallic/Stony, Gold 75	40000	350				0.4			ComplexFurniture	Ideology	1.0
+RitualSpot	ritual spot	Ideology			0									Ideology	
+RoyalBed	royal bed	Core	(2,2)	100 of any Metallic/Woody/Stony, Gold 50	50000	200	75	0.90	1.05	0.4		Construction 8	ComplexFurniture	Furniture	1.0
+SacrificialFlag	sacrificial flag	Ideology	(1,1)	Cloth 40, WoodLog 40	3000	20								Ideology	
+Sandbags	sandbags	Core		5 of any Fabric/Leathery	180	300	-10			0.55				Security	0
+SanguphageMeetingTorch	blood torch	Biotech		WoodLog 20	100	75				0.15					0
+Sarcophagus	sarcophagus	Core	(1,2)	60 of any Woody/Metallic/Stony	2400	250	0			0.5		Construction 5	ComplexFurniture	Misc	1.0
+SchoolDesk	school desk	Biotech	(2,1)	30 of any Woody/Stony/Metallic	750	75	0.5			0.5			ComplexFurniture	Furniture	1.0
+SculptureGrand	grand sculpture	Core	(2,2)	400 of any Metallic/Woody/Stony	105000	300	400			0.5					1.0
+SculptureLarge	large sculpture	Core		100 of any Metallic/Woody/Stony	30000	150	100			0.5					1.0
+SculptureSmall	small sculpture	Core		50 of any Metallic/Woody/Stony	18000	90	50			0.35					1.0
+SculptureTerror	terror sculpture	Ideology		100 of any Metallic/Woody/Stony	30000	150	-5			0.5					1.0
+SecurityDoor	security door	Anomaly	(2, 1)	Plasteel 50, ComponentIndustrial 2	6000	800				1	50	Construction 7	SecurityDoor	Structure	0
+SerumCentrifuge	serum lab	Anomaly	(2,2)	Shard 1, ComponentIndustrial 2, Bioferrite 80, Steel 100	3000	180				0.5	375		SerumSynthesis	Anomaly	0.75
+ShardBeacon	shard beacon	Anomaly		Bioferrite 30, Shard 1	1000	100				0.15			AdvancedPsychicRituals	Anomaly	0
+ShardInhibitor	shard inhibitor	Anomaly	(1,1)	Steel 15, Shard 1	1000	100				0.5			EntityContainment	Anomaly	
+Shelf	shelf	Core	(2,1)	20 of any Metallic/Woody/Stony	500	100	0.5			0.4			ComplexFurniture	Furniture	1.0
+ShelfSmall	small shelf	Core	(1,1)	10 of any Metallic/Woody/Stony	250	50	0.5			0.4			ComplexFurniture	Furniture	1.0
+ShipLandingBeacon	ship landing beacon	Royalty		Steel 40, ComponentIndustrial 1	800	75				0.15	50		Electricity	Misc	0.5
+Ship_Beam	ship structural beam	Core	(2,6)	Steel 200, Plasteel 40, ComponentIndustrial 3, ComponentSpacer 1	8000	400				1		Construction 5	ShipBasics	Ship	0
+Ship_ComputerCore	ship computer core	Core	(2,2)	Steel 150, ComponentSpacer 4, Gold 70, AIPersonaCore 1	16000	150				1		Construction 8	ShipComputerCore	Ship	0
+Ship_CryptosleepCasket	ship cryptosleep casket	Core	(1,2)	Steel 120, Uranium 14, ComponentIndustrial 3, ComponentSpacer 3	8000	200				0.5		Construction 8	ShipCryptosleep	Ship	0
+Ship_Engine	ship engine	Core	(3,4)	Steel 260, Plasteel 140, Uranium 70, ComponentSpacer 6	50000	400				1		Construction 8	ShipEngine	Ship	0
+Ship_Reactor	ship reactor	Core	(6,7)	Steel 350, Plasteel 280, Uranium 70, ComponentSpacer 8	65000	500				1	-1000	Construction 8	ShipReactor	Ship	0
+Ship_SensorCluster	sensor cluster	Core	(2,2)	Steel 140, Gold 4, ComponentIndustrial 6, ComponentSpacer 6	30000	100				1		Construction 8	ShipSensorCluster	Ship	0
+SignalJammer	signal jammer	Odyssey	(2, 2)	Gravcore 1, Steel 200, GravlitePanel 80, ComponentSpacer 4	30000	400	-10			0.6		Construction 8	AdvancedGravtech	Odyssey	0.3
+SimpleResearchBench	simple research bench	Core	(3,2)	75 of any Metallic/Woody/Stony, Steel 25	2800	250				0.5				Production	1.0
+Skullspike	skullspike	Ideology	(1,1)	25 of any Woody/Metallic, Skull 1	1600	150	0			0.5		Construction 4		Ideology	
+SlabBed	slab bed	Ideology	(1,2)	30 of any Metallic/Woody/Stony	400	140			1	0.3			ComplexFurniture	Furniture	1.0
+SlabDoubleBed	slab double bed	Ideology	(2,2)	85 of any Metallic/Woody/Stony	750	200			1	0.3			ComplexFurniture	Furniture	1.0
+SleepAccelerator	sleep accelerator	Ideology	(1,1)	Steel 50, ComponentIndustrial 5	6000	100				0.2	50	Construction 8	MicroelectronicsBasics	Ideology	0.7
+SleepSuppressor	sleep suppressor	Anomaly	(2,1)	Shard 1, Bioferrite 100, Steel 25	6000	200	-10			0.40	300	Construction 5	SleepSuppressor	Anomaly	0.5
+SleepingSpot	sleeping spot	Core	(1,2)		0			0.4						Furniture	
+SmallThruster	small thruster	Odyssey	(1, 2)	Steel 180, ComponentIndustrial 4	10000	250	-10			1		Construction 4	BasicGravtech	Odyssey	0
+SolarGenerator	solar generator	Core	(4,4)	Steel 100, ComponentIndustrial 3	2500	300				0.5	-1700	Construction 6	SolarPanels	Power	0.7
+StandardRecharger	large mech recharger	Biotech	(3,2)	Steel 250, ComponentIndustrial 2	8000	250				0.3	400	Construction 5	StandardMechtech	Biotech	0.5
+StandingLamp	standing lamp	Core		Steel 20	300	50				0.20	30		Electricity	Furniture	1.0
+Statue	statue	Odyssey		65 of any Metallic/Woody/Stony	21000	100	60			0.5		Artistic 4			1.0
+SteleGrand	grand stele	Core	(3,3)	250 of any Stony	16000	400	30			0.50			ComplexFurniture	Misc	
+SteleLarge	large stele	Core	(2,2)	125 of any Stony	8000	200	15			0.50			ComplexFurniture	Misc	
+Stool	stool	Core		25 of any Metallic/Woody/Stony	450	75	0	0.5		0.20				Furniture	1.0
+StylingStation	styling station	Ideology	(3,1)	80 of any Metallic/Woody, Steel 30	2000	120				0.5			ComplexFurniture	Ideology	0.8
+SubcoreEncoder	subcore encoder	Biotech	(3,2)	Steel 100, ComponentIndustrial 3	8000	200				0.3	50	Construction 4	BasicMechtech	Biotech	0.5
+SubcoreRipscanner	subcore ripscanner	Biotech	(3,2)	Steel 200, Plasteel 150, ComponentIndustrial 6	1200	250				0.3	150	Construction 6	HighMechtech	Biotech	0.5
+SubcoreSoftscanner	subcore softscanner	Biotech	(3,2)	Steel 200, Plasteel 50, ComponentIndustrial 4	8000	250				0.3	150	Construction 5	StandardMechtech	Biotech	0.5
+SunLamp	sun lamp	Core		Steel 40	330	50				0.20	2900		Electricity	Furniture	1.0
+Table1x2c	table (1x2)	Core	(1,2)	28 of any Metallic/Woody/Stony	750	75	0.5			0.4				Furniture	1.0
+Table2x2c	table (2x2)	Core	(2,2)	50 of any Metallic/Woody/Stony	1500	100	1			0.4				Furniture	1.0
+Table2x4c	table (2x4)	Core	(2,4)	95 of any Metallic/Woody/Stony	3000	150	2			0.4				Furniture	1.0
+Table3x3c	table (3x3)	Core	(3,3)	100 of any Metallic/Woody/Stony	3300	175	2			0.4				Furniture	1.0
+TableButcher	butcher table	Core	(3,1)	75 of any Metallic/Woody, WoodLog 20	2000	180				0.5				Production	1.0
+TableMachining	machining table	Core	(3,1)	Steel 150, ComponentIndustrial 5	3000	180				0.5	350	Construction 4	Machining	Production	1.0
+TableSculpting	art bench	Core	(3,1)	75 of any Metallic/Woody, Steel 50	2500	180				0.5				Production	1.0
+TableStonecutter	stonecutter's table	Core	(3,1)	75 of any Metallic/Woody, Steel 30	2000	180				0.5			Stonecutting	Production	1.0
+Telescope	telescope	Core		Steel 50, ComponentIndustrial 1		75				0.15					1.0
+Throne	meditation throne	Royalty		125 of any Metallic/Woody/Stony	10000	150	15	0.75		0.4		Construction 4	ComplexFurniture	Furniture	1.0
+ToolCabinet	tool cabinet	Core	(2,1)	Steel 200	1800	100				0.5		Construction 4	ComplexFurniture	Misc	0.5
+TorchLamp	torch lamp	Core		WoodLog 20	100	75				0.15				Furniture	0
+TorchWallLamp	wall torch lamp	Core		WoodLog 15	100	50				0.15				Furniture	0
+ToxifierGenerator	toxifier generator	Biotech	(2,2)	Steel 125, ComponentIndustrial 3	8000	300				1	-1400	Construction 4	ToxifierGenerator	Power	0.5
+ToyBox	toy box	Biotech	(1,1)	80 of any Woody/Stony/Metallic	1200	50				0.30			ComplexFurniture	Furniture	1.0
+TransportPod	transport pod	Core	(1,1)	Steel 60, ComponentIndustrial 1	1600	250				0.5		Construction 6	TransportPod	Misc	0.5
+TrapIED_AntigrainWarhead	IED antigrain warhead trap	Core		Shell_AntigrainWarhead 1	1400	40	-4					Construction 3	IEDs	Security	1
+TrapIED_Deadlife	IED deadlife trap	Anomaly		Shell_Deadlife 2	1400	40	-4					Construction 3	IEDs	Security	1
+TrapIED_EMP	IED EMP trap	Core		Shell_EMP 2	1400	40	-4					Construction 3	IEDs	Security	1
+TrapIED_Firefoam	IED firefoam trap	Core		Shell_Firefoam 2	1400	40	-4					Construction 3	IEDs	Security	1
+TrapIED_HighExplosive	IED trap	Core		Shell_HighExplosive 2	1400	40	-4					Construction 3	IEDs	Security	1
+TrapIED_Incendiary	IED incendiary trap	Core		Shell_Incendiary 2	1400	40	-4					Construction 3	IEDs	Security	1
+TrapIED_Smoke	IED smoke trap	Core		Shell_Smoke 2	1400	40	-4					Construction 3	IEDs	Security	1
+TrapIED_ToxGas	IED tox trap	Biotech		Shell_Toxic 2	1400	40	-4					Construction 3	IEDs	Security	1
+TrapSpike	spike trap	Core		45 of any Metallic/Woody/Stony	3200	40	-18					Construction 3		Security	1
+TubeTelevision	tube television	Core		Steel 80, ComponentIndustrial 4	10000	100				0.40	200	Construction 7	TubeTelevision	Joy	1.0
+Turret_Autocannon	autocannon turret	Core	(2,2)	Steel 350, Plasteel 40, ComponentIndustrial 6	15000	380	-20			0.5	150	Construction 6	HeavyTurrets	Security	0.7
+Turret_FoamTurret	foam turret	Core		30 of any Metallic, Steel 70, ComponentIndustrial 3, Chemfuel 140	1800	100	-20			0.4	80	Construction 5	FoamTurret	Security	0.7
+Turret_MiniTurret	mini-turret	Core		30 of any Metallic, Steel 70, ComponentIndustrial 3	1800	100	-20			0.4	80	Construction 5	GunTurrets	Security	0.7
+Turret_Mortar	mortar	Core	(2,2)	75 of any Metallic, Steel 150, ComponentIndustrial 6	2000	180	-20			0.4		Construction 5	Mortars	Security	0.7
+Turret_RocketswarmLauncher	rocketswarm launcher	Core	(2,2)	Plasteel 20, Steel 200, ComponentIndustrial 2, Chemfuel 180	10000	200	-20			0.4	150	Construction 5	RocketswarmLauncher	Security	0.7
+Turret_Sniper	uranium slug turret	Core	(2,2)	Steel 300, Plasteel 30, Uranium 60, ComponentIndustrial 6	15000	380	-20			0.5	150	Construction 6	SniperTurret	Security	0.7
+Turret_TacticalTurret	tactical turret	Anomaly		Steel 40	1800	100	-20			0.4					0.7
+Urn	urn	Core		20 of any Metallic/Stony	500	40	5			0.40					1.0
+VacBarrier	vac barrier	Odyssey		Steel 40, ComponentIndustrial 2, GravlitePanel 2	2000	100				1	50	Construction 6	OrbitalTech	Odyssey	0
+VanometricPowerCell	vanometric power cell	Core	(1, 2)	Steel 100, ComponentSpacer 6		200				0.4	-1000				0
+Vent	vent	Core		Steel 30	400	100				1			ComplexFurniture	Temperature	1.0
+VitalsMonitor	vitals monitor	Core	(1,1)	Steel 50, ComponentIndustrial 3	6000	100				0.2	80	Construction 8	VitalsMonitor	Misc	0.7
+VoidSculpture	void sculpture	Anomaly		Bioferrite 50	24000	90	60			0.35			VoidSculptures		1.0
+Wall	wall	Core		5 of any Metallic/Woody/Stony	135	300				1				Structure	1.0
+WallLamp	wall lamp	Core		Steel 15	330	35				0.20	30		Electricity	Furniture	1.0
+WastepackAtomizer	wastepack atomizer	Biotech	(3,2)	Steel 200, Plasteel 50, NanostructuringChip 1	30000	500				0.5	400	Construction 8	WastepackAtomizer	Biotech	0.5
+WatermillGenerator	watermill generator	Core	(5,6)	WoodLog 280, Steel 80, ComponentIndustrial 3	4000	400	-20			1	-1100	Construction 6	WatermillGenerator	Power	1.0
+WaterproofConduit	waterproof conduit	Core		Steel 10	35	80	-2						Electricity	Power	0.7
+WindTurbine	wind turbine	Core	(7,2)	Steel 100, ComponentIndustrial 2	3300	150	-12			0.5	-2300	Construction 4	Electricity	Power	0.5
+WoodFiredGenerator	wood-fired generator	Core	(2,2)	Steel 100, ComponentIndustrial 2	2500	300	-20			0.9	-1000	Construction 4	Electricity	Power	1.0

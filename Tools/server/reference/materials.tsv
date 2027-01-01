@@ -1,0 +1,56 @@
+defName	label	dlc	kind	sharp	blunt	heat	insulCold	insulHeat	hpMult	beautyMult	beautyAdd	workMult	doorSpeed	flammability	sharpDmg	bluntDmg	value
+Bioferrite	bioferrite	Anomaly	Metallic/Bioferrite	1.1	0.5	0.5	2.5	0	2	0.25	0	2.5	1	0.75	1.3	0.9	0.75
+BlocksGranite	granite blocks	Core	Stony						1.7			6.0	0.45	0	0.65	1.0	0.9
+BlocksLimestone	limestone blocks	Core	Stony						1.55			6.0	0.45	0	0.6	1.0	0.9
+BlocksMarble	marble blocks	Core	Stony						1.2	1.35	1	5.5	0.45	0	0.6	1.0	0.9
+BlocksSandstone	sandstone blocks	Core	Stony						1.4	1.1		5.0	0.45	0	0.5	1.0	0.9
+BlocksSlate	slate blocks	Core	Stony						1.3	1.1		6.0	0.45	0	0.6	1.0	0.9
+BlocksVacstone	vacstone blocks	Odyssey	Stony						1.8	1.2		6.0	0.45	0	0.6	1.0	2
+Cloth	cloth	Core	Fabric	0.36	0	0.18	18	18		1				1.2			1.5
+ComponentIndustrial	component	Core															32
+DevilstrandCloth	devilstrand	Core	Fabric	1.40	0.36	3.00	20	24	1.3	3.2				0.4			5.5
+Gold	gold	Core	Metallic	0.72	0.36	0.36	3	0	0.6	4	20	0.9		0.4	0.75	1.0	10
+Hyperweave	hyperweave	Core	Fabric	2.00	0.54	2.88	26	26	2.4	5.5				0.4			9
+Jade	jade	Core	Stony	0.9	0.45	0.54	3	0	0.5	2.5	10	5.0		0		1.5	5
+LabyrinthMatter	gray	Anomaly					3	0	1	1				0	0	0	
+Leather_AlphaThrumbo	thrumbomane	Odyssey	Leathery	2.12	0.4	1.5	36	24	2.2	8	5						20.0
+Leather_Armadillo	armadillo leather	Odyssey	Leathery	1.24	0.24	1.5	16	18	1.3	2							3.2
+Leather_Bear	bearskin	Core	Leathery	1.12	0.24	1.5	20	20	1.3	1.9							3.4
+Leather_Bird	birdskin	Core	Leathery	0.67	0.14	1.5	10	10	1.0								1.8
+Leather_Bluefur	bluefur	Core	Leathery	0.81	0.24	1.5	20	16	1.3	1.3							2.3
+Leather_Camel	camelhide	Core	Leathery	0.81	0.24	1.5	16	24	1.3	1.3							2.3
+Leather_Chinchilla	chinchilla fur	Core	Leathery	0.67	0.14	1.5	30	16	1.0	3.6							6.5
+Leather_Dog	dog leather	Core	Leathery	0.81	0.24	1.5	14	16	1.3								2.0
+Leather_Dread	dread leather	Anomaly	Leathery	1.27	0.24	1.5	20	12	1.3	1							3.5
+Leather_Elephant	elephant leather	Core	Leathery	1.12	0.24	1.5	14	12	1.5	1.6							3.0
+Leather_Fox	foxfur	Core	Leathery	0.81	0.21	1.5	20	16	1.0	2.0							3.5
+Leather_GuineaPig	guinea pig fur	Core	Leathery	0.67	0.14	1.5	38	18	0.6	2.8							5
+Leather_Heavy	heavy fur	Core	Leathery	1.24	0.24	1.5	30	14	1.5	1.85							3.3
+Leather_Hippo	hippo leather	Odyssey	Leathery	1.12	0.24	1.5	14	16	1.5	2							3.7
+Leather_Human	human leather	Core	Leathery	0.64	0.24	1.5	12	12	1.3								4.2
+Leather_Light	lightleather	Core	Leathery	0.54	0.14	1.5	12	12	1.0								1.9
+Leather_Lizard	lizardskin	Core	Leathery	0.81	0.27	1.5	12	12	1.0	1.2							2.1
+Leather_Mastodon	mastodon leather	Odyssey	Leathery	1.12	0.24	1.5	30	12	1.5	1.3							3.0
+Leather_Mink	mink fur	Odyssey	Leathery	0.67	0.14	1.5	32	12	1.0	3							5.2
+Leather_Panthera	panthera fur	Core	Leathery	0.93	0.24	1.5	16	24	1.3	1.7							3.0
+Leather_Patch	patchleather	Core	Leathery	0.45	0.19	0.9	9	9	1.0								1.5
+Leather_Pig	pigskin	Core	Leathery	0.64	0.24	1.5	12	12	1.3								1.9
+Leather_Plain	plainleather	Core	Leathery	0.81	0.24	1.5	16	16	1.3								2.1
+Leather_Rhinoceros	rhinoceros leather	Core	Leathery	1.29	0.24	1.5	14	14	1.5	2.4							4.2
+Leather_Sealskin	sealskin	Odyssey	Leathery	0.81	0.24	1.5	36	20	1	2							4
+Leather_Thrumbo	thrumbofur	Core	Leathery	2.08	0.36	1.5	34	22	2.0	8							14.0
+Leather_Wolf	wolfskin	Core	Leathery	1.02	0.24	1.5	24	16	1.3	1.7							3.0
+Obsidian	obsidian	Odyssey	Stony/Metallic	0.85	0.4	0.7	3	0	0.5	2	8	5.5		0	1.4		5
+Plasteel	plasteel	Core	Metallic	1.14	0.55	0.65	3	0	2.8	1		2.2		0	1.1	0.9	9
+Silver	silver	Core	Metallic	0.72	0.36	0.36	3	0	0.7	2	6			0.4	0.85	1.0	1
+Steel	steel	Core	Metallic	0.9	0.45	0.60	3	0	1	1				0.4	1	1	1.9
+Synthread	synthread	Core	Fabric	0.94	0.26	0.90	22	22	1.3	2.3				0.7			4
+Uranium	uranium	Core	Metallic	1.08	0.54	0.65	3	0	2.5	0.5		1.9	0.75	0.0	1.1	1.5	6
+WoodLog	wood	Core	Woody	0.54	0.54	0.40	8	4	0.65	1		0.7	1.2	1	0.40	0.9	1.2
+WoolAlpaca	alpaca wool	Core	Fabric	0.36	0.00	1.10	30	16		1.5				1.7			3.8
+WoolBison	bison wool	Core	Fabric	0.36	0.00	1.10	26	12		1.5				1.7			2.7
+WoolMastodon	mastodon wool	Odyssey	Fabric	0.36	0.00	1.10	32	14		1.5				1.7			2.7
+WoolMegasloth	megasloth wool	Core	Fabric	0.80	0.00	1.10	34	12		1.5				1.7			2.7
+WoolMuffalo	muffalo wool	Core	Fabric	0.36	0.00	1.10	28	12		1.5				1.7			2.7
+WoolMuskox	muskox wool	Odyssey	Fabric	0.36	0.00	1.10	30	10		1.5				1.7			2.7
+WoolSheep	sheep wool	Core	Fabric	0.36	0.00	1.10	26	10		1.5				1.7			2.7

@@ -1,0 +1,24 @@
+defName	label	dlc	attacks	mass	cost	bench	skill	research	value
+AlphaThrumboHorn	alpha thrumbo horn	Odyssey	point Scratch/Stab 32 per 1.6s; base Blunt 9 per 1.4s	2					3000
+ElephantTusk	elephant tusk	Core	point Scratch/Stab 18.2 per 2.6s; base Blunt 9 per 2s	1.8					80
+Gun_BeamGraser	beam graser	Biotech	barrel Blunt/Poke 9 per 2s	4					
+Gun_Incinerator	incinerator	Anomaly	stock Blunt 9 per 2s; barrel Blunt/Poke 9 per 2s	3.4	Steel 75, ComponentIndustrial 6, Bioferrite 30	BioferriteShaper	Crafting 6	BioferriteIgnition	
+Gun_MiniFlameblaster	mini-flameblaster	Biotech	barrel Blunt/Poke 9 per 2.6s	1.5					1000
+MastodonTusk	mastodon tusk	Odyssey	point Scratch/Stab 20 per 2.8s; base Blunt 10 per 2.2s	2.2					120
+MeleeWeapon_Axe	axe	Royalty	handle Poke 9 per 2s; edge Cut 15 per 2s	1.5	50 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 3	Smithing	
+MeleeWeapon_Club	club	Core	handle Poke 9 per 2s; head Blunt 14 per 2s	2	40 of any Metallic/Woody/Stony	ElectricSmithy/FueledSmithy/CraftingSpot			
+MeleeWeapon_Gladius	gladius	Core	handle Blunt 9 per 2s; point Stab 16 per 2s; edge Cut 16 per 2s	0.85	50 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 3	Smithing	
+MeleeWeapon_Ikwa	ikwa	Core	handle Blunt/Poke 9 per 2s; head Stab 15 per 2s; edge Cut 15 per 2s	1.1	50 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 3	Smithing	
+MeleeWeapon_Knife	knife	Core	handle Blunt 9 per 2s; blade Cut 12 per 1.5s; point Stab 13 per 2s	0.5	30 of any Metallic	ElectricSmithy/FueledSmithy/CraftingSpot			
+MeleeWeapon_LongSword	longsword	Core	handle Blunt 9 per 2s; point Stab 23 per 2.6s; edge Cut 23 per 2.6s	2	100 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 5	LongBlades	
+MeleeWeapon_Mace	mace	Core	handle Poke 9 per 2s; head Blunt 15.7 per 2s	1.25	50 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 3	Smithing	
+MeleeWeapon_MonoSword	monosword	Royalty	handle Blunt 12 per 1.6s; point Stab 25 per 2s; edge Cut 25 per 2s	2					2000
+MeleeWeapon_MonoSwordBladelink	persona monosword	Royalty	handle Blunt 12 per 1.6s; point Stab 27 per 1.6s; edge Cut 27 per 1.6s	2					3000
+MeleeWeapon_PlasmaSword	plasmasword	Royalty	handle Blunt 12 per 2s; point Stab 21 per 2.6s; edge Cut 21 per 2.6s	2					2000
+MeleeWeapon_PlasmaSwordBladelink	persona plasmasword	Royalty	handle Blunt 12 per 1.6s; point Stab 23 per 2s; edge Cut 23 per 2s	2					3000
+MeleeWeapon_PsyfocusStaff	eltex staff	Royalty	head Blunt 12 per 2.6s	1.2					2000
+MeleeWeapon_Spear	spear	Core	shaft Blunt/Poke 13 per 2.6s; point Stab 23 per 2.6s	2	75 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 4	LongBlades	
+MeleeWeapon_Warhammer	warhammer	Royalty	handle Poke 11 per 2.6s; head Blunt 20 per 2.6s	5	150 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 5	LongBlades	
+MeleeWeapon_ZeusHammerBladelink	persona zeushammer	Royalty	handle Poke 15 per 1.6s; head Blunt 31 per 2.2s	2					3000
+MeleeWeapon_Zeushammer	zeushammer	Royalty	handle Poke 15 per 2s; head Blunt 31 per 3s	2					2000
+ThrumboHorn	thrumbo horn	Core	point Scratch/Stab 28 per 2.6s; base Blunt 9 per 2s	3					800

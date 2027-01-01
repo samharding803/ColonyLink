@@ -1,0 +1,44 @@
+defName	label	dlc	growDays	harvest	yield	sowSkill	fertilityMin	fertilitySensitivity	minLight	sowTags	research
+BurnedTree	burned stump	Core	30	WoodLog	4		0.01	0	0		
+Plant_Corn	corn plant	Core	11.3	RawCorn	22		0.70	1.0		Ground	
+Plant_Cotton	cotton plant	Core	8	Cloth	10		0.7	1.0		Ground/Hydroponic	
+Plant_Cotton_Wild	wild cotton plant	Odyssey	8	Cloth	10		0.7	1.0			
+Plant_Dandelion	dandelions	Core	2.5				0.05	0.0		Ground	
+Plant_Daylily	daylily	Core	1.5				0.7	1.0	0.3	Ground/Decorative	
+Plant_Devilstrand	devilstrand	Core	22.5	DevilstrandCloth	6	10	0.50	1.0		Ground	Devilstrand
+Plant_Fibercorn	fibercorn	Ideology	6	WoodLog	2		0.2	0.1	0.3	Ground/Hydroponic	
+Plant_Fibercorn_Wild	wild fibercorn	Odyssey	6	WoodLog	2		0.2	0.1	0.3		
+Plant_Haygrass	haygrass	Core	7	Hay	18		0.7	0.6		Ground	
+Plant_Healroot	healroot	Core	7	MedicineHerbal	1	8	0.7	1.0		Ground/Hydroponic	
+Plant_Hops	hop plant	Core	5	RawHops	8	3	0.7	0.7		Ground/Hydroponic	
+Plant_Nutrifungus	nutrifungus	Ideology	6	RawFungus	11		0.3	0.15	0	Ground/Hydroponic	
+Plant_PebbleCactus	pebble cactus	Biotech	28	WoodLog	6	6	0.50	0		Ground	TreeSowing
+Plant_Potato	potato plant	Core	5.8	RawPotatoes	11		0.7	0.4		Ground/Hydroponic	
+Plant_Psychoid	psychoid plant	Core	9.00	PsychoidLeaves	8	6	0.50	0.4		Ground/Hydroponic	
+Plant_Psychoid_Wild	wild psychoid plant	Odyssey	9.00	PsychoidLeaves	8	6	0.50	0.4			
+Plant_RatPalm	rat palm tree	Biotech	28	WoodLog	8	6	0.50	0		Ground	TreeSowing
+Plant_Rice	rice plant	Core	3	RawRice	6		0.7	1.0		Ground/Hydroponic	
+Plant_Rose	rose	Core	1.5				0.7	1.0	0.3	Ground/Decorative	
+Plant_Smokeleaf	smokeleaf plant	Core	7.50	SmokeleafLeaves	9	4	0.7	1.0		Ground/Hydroponic	
+Plant_Smokeleaf_Wild	wild smokeleaf plant	Odyssey	7.50	SmokeleafLeaves	9	4	0.7	1.0			
+Plant_Strawberry	strawberry plant	Core	4.6	RawBerries	8	5	0.7	1.0		Ground/Hydroponic	
+Plant_Strawberry_Wild	wild strawberry plant	Odyssey	4.6	RawBerries	8	5	0.7	1.0			
+Plant_Timbershroom	timbershroom	Core	20	WoodLog	25	6	0.01	0.5	0	Ground	TreeSowing
+Plant_Tinctoria	tinctoria	Core	2	Dye	1		0.7	1.0	0.3	Ground/Hydroponic	
+Plant_Tinctoria_Wild	wild tinctoria	Odyssey	2	Dye	1		0.7	1.0	0.3		
+Plant_Toxipotato	toxipotato plant	Biotech	4.9	RawToxipotato	7		0.50	0		Ground/Hydroponic	
+Plant_TreeAnima	anima tree	Royalty	25	WoodLog	25	0	0.08	0			
+Plant_TreeArchean	archean tree	Odyssey	30	WoodLog	30	0	0	0	0		
+Plant_TreeBirch	birch tree	Core	20	WoodLog	27	6	0.7	0.5		Ground	TreeSowing
+Plant_TreeBonsai	bonsai tree	Ideology	1.5	WoodLog	2	6	0.7	0.5	0.3	DecorativeTree	TreeSowing
+Plant_TreeCocoa	cocoa tree	Core	16	Chocolate	20	8	0.7	0.5		Ground/Ground	Cocoa
+Plant_TreeCocoa_Wild	wild cocoa tree	Odyssey	16	Chocolate	20	8	0.7	0.5			
+Plant_TreeGauranlen	Gauranlen tree	Ideology	10	WoodLog	35	0	0.08	0	0		
+Plant_TreeGrayPine	gray pine tree	Biotech	28	WoodLog	8	6	0.50	0		Ground	TreeSowing
+Plant_TreeHarbinger	harbinger tree	Anomaly	10	Bioferrite	15	0	0.5	0.5	0		
+Plant_TreeOak	oak tree	Core	30	WoodLog	46	6	0.7	0.5		Ground	TreeSowing
+Plant_TreePine	pine tree	Core	20	WoodLog	27	6	0.7	0.5		Ground	TreeSowing
+Plant_TreePolux	polux tree	Biotech	10	WoodLog	30	0	0.08	0	0		
+Plant_TreePoplar	poplar tree	Core	15.05	WoodLog	27	6	0.7	0.5		Ground	TreeSowing
+Plant_TreeSnagroot	snagroot tree	Odyssey	52	WoodLog	8	6	0.50	0		Ground	TreeSowing
+Plant_Witchwood	witchwood tree	Biotech	28	WoodLog	8	6	0.50	0		Ground	TreeSowing

@@ -1,0 +1,28 @@
+defName	label	dlc	level	unlocksResearch
+BloodRain	blood rain	Anomaly	Advanced	BloodRain, NeurosisPulse
+Chimera	chimera	Anomaly	Advanced	JuggernautSerum
+CorruptedObelisk	corrupted obelisk	Anomaly	Advanced	
+Deathpall	deathpall	Anomaly	Basic	DeadlifeDust
+Devourer	devourer	Anomaly	Advanced	
+Dreadmeld	dreadmeld	Anomaly	Advanced	SummonPitGate
+Fleshbeasts	fleshbeast	Anomaly	Basic	SummonFleshbeastsPlayer
+FleshmassHeart	fleshmass heart	Anomaly	Advanced	
+FleshmassNucleus	fleshmass nucleus	Anomaly	Advanced	MutationWeaponry
+Ghoul	ghoul	Anomaly	Basic	GhoulInfusion, GhoulEnhancements, GhoulResurrection
+GoldenCube	golden cube	Anomaly	Advanced	PleasurePulse
+Gorehulk	gorehulk	Anomaly	Basic	BlissLobotomy
+HarbingerTree	harbinger tree	Anomaly	Basic	
+Metalhorror	metalhorror	Anomaly	Advanced	MetalbloodSerum
+Nociosphere	nociosphere	Anomaly	Advanced	InsanityWeaponry
+Noctol	noctol	Anomaly	Advanced	
+Noctolith	noctolith	Anomaly	Advanced	
+PitGate	pit gate	Anomaly	Advanced	
+Revenant	revenant	Anomaly	Advanced	RevenantInvisibility, Brainwipe
+Shambler	shambler	Anomaly	Basic	SummonShamblers
+Sightstealer	sightstealer	Anomaly	Basic	ProximityDetector
+TwistedObelisk	twisted obelisk	Anomaly	Advanced	
+UnnaturalCorpse	unnatural corpse	Anomaly	Advanced	DeathRefusal
+VoidMonolith	void monolith	Anomaly	Basic	
+VoidNode	void node	Anomaly	Ultimate	
+VoidStructure	void structure	Anomaly	Ultimate	
+WarpedObelisk	warped obelisk	Anomaly	Advanced	

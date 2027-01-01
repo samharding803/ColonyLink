@@ -1,0 +1,23 @@
+defName	label	dlc	type	minCombatPoints	weight	with	conflicts
+Aggressive	aggressive	Anomaly	Downside				
+Alchemist	alchemist	Anomaly	Benefit			ability TransmuteSteel	
+Assault	basic assault	Anomaly	Aggressive		3		
+BodyMastery	body mastery	Anomaly	Benefit			trait BodyMastery	
+CrumblingMind	crumbling mind	Anomaly	Downside			has CrumblingMindUndiagnosedCreepjoiner	
+DeathRefusal	death refusal	Anomaly	Benefit			has DeathRefusalCreepJoiner	
+Disturbing	disturbing	Anomaly	Downside			trait Disturbing	
+EntityJailbreaker	entity jailbreaker	Anomaly	Downside			trait VoidFascination	
+FleshbeastEmergence	fleshbeast emergence	Anomaly	Aggressive	150	1		
+Fleshcrafter	fleshcrafter	Anomaly	Benefit			ability ShapeFlesh	
+Joybringer	joybringer	Anomaly	Benefit			trait Joyous	Disturbing
+Leaves	leaves	Anomaly	Downside		3		
+Metalhorror	metalhorror	Anomaly	Downside	300			FleshbeastEmergence
+Nothing	nothing	Anomaly	Downside		1		
+Occultist	occultist	Anomaly	Benefit			trait Occultist	
+OrganDecay	organ decay	Anomaly	Downside			has OrganDecayUndiagnosedCreepjoiner	
+PerfectHuman	perfect human	Anomaly	Benefit			trait PerfectMemory, trait Industriousness	
+PsychicAgony	psychic agony	Anomaly	Downside				
+PsychicButcher	psychic butcher	Anomaly	Benefit			ability PsychicSlaughter	
+ShamblerOverlord	shambler overlord	Anomaly	Benefit			ability ReleaseDeadlifeDust	
+SightstealerAttack	sightstealer attack	Anomaly	Aggressive		1		
+UnnaturalHealing	unnatural healing	Anomaly	Benefit		0.5	ability UnnaturalHealing	

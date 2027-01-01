@@ -1,0 +1,113 @@
+defName	label	dlc	sharp	blunt	heat	stuffArmorMult	insulCold	insulHeat	moveSpeed	layers	covers	mass	hp	cost	bench	skill	research	value
+Apparel_AdvancedHelmet	flak helmet	Core				0.7	x0.15	x0		Overhead	UpperHead	1.2	120	40 of any Metallic, ComponentIndustrial 2, Plasteel 10	TableMachining	Crafting 5	FlakArmor	
+Apparel_AirwireHeadset	airwire headset	Biotech					x-	x-		Overhead	UpperHead	0.08	60	Steel 50, ComponentIndustrial 4	TableMachining	Crafting 4	BasicMechtech	
+Apparel_ArmorCataphract	cataphract armor	Royalty	1.2	0.5	0.6		70	12	-0.5	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	15	400	ComponentSpacer 6, Plasteel 150, Uranium 50	FabricationBench	Crafting 8	CataphractArmor	
+Apparel_ArmorCataphractPhoenix	phoenix armor	Royalty	1.15	0.45	0.75		70	100	-0.5	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	15	400	ComponentSpacer 6, Plasteel 150, Uranium 50, Steel 75, ComponentIndustrial 4, Chemfuel 40	FabricationBench	Crafting 8	CataphractArmor	
+Apparel_ArmorCataphractPrestige	prestige cataphract armor	Royalty	1.2	0.5	0.6		70	12	-0.5	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	15	400	ComponentSpacer 6, Plasteel 190, Uranium 50, Gold 18	FabricationBench	Crafting 8	CataphractArmor	
+Apparel_ArmorHelmetCataphract	cataphract helmet	Royalty	1.2	0.5	0.6		4	2		Overhead	FullHead	2	180	ComponentSpacer 1, Plasteel 50	FabricationBench	Crafting 8	CataphractArmor	
+Apparel_ArmorHelmetCataphractPrestige	prestige cataphract helmet	Royalty	1.2	0.5	0.6		4	2		Overhead	FullHead	2	180	ComponentSpacer 1, Plasteel 75, Gold 9	FabricationBench	Crafting 8	CataphractArmor	
+Apparel_ArmorHelmetMechCommander	mechcommander helmet	Biotech	0.69	0.3	0.345		3	1.5		Overhead	FullHead	1	150	SignalChip 1, Plasteel 60, ComponentIndustrial 6	TableMachining	Crafting 6	StandardMechtech	
+Apparel_ArmorHelmetMechlordHelmet	mechlord helmet	Biotech	0.92	0.4	0.46		4	2		Overhead	FullHead	1	240	Plasteel 120, ComponentSpacer 6, NanostructuringChip 2	FabricationBench	Crafting 7	UltraMechtech	
+Apparel_ArmorHelmetRecon	recon helmet	Core	0.92	0.4	0.46		4	2		Overhead	FullHead	1	120	ComponentSpacer 1, Plasteel 30	FabricationBench	Crafting 6	ReconArmor	
+Apparel_ArmorHelmetReconPrestige	prestige recon helmet	Royalty	0.92	0.4	0.46		4	2		Overhead	FullHead	1	120	ComponentSpacer 1, Plasteel 40, Gold 4	FabricationBench	Crafting 6	ReconArmor	
+Apparel_ArmorLocust	locust armor	Royalty	0.87	0.35	0.41		64	9		Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	9	280	ComponentSpacer 3, Plasteel 120, Uranium 10, ComponentIndustrial 3, Chemfuel 100	FabricationBench	Crafting 6	JumpPack + ReconArmor	
+Apparel_ArmorMarineGrenadier	grenadier armor	Royalty	1.01	0.40	0.49		68	10	-0.25	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	12	340	ComponentSpacer 4, Plasteel 100, Uranium 20, Steel 75, ComponentIndustrial 4	FabricationBench	Crafting 7	PoweredArmor	
+Apparel_ArmorMarineHelmetPrestige	prestige marine helmet	Royalty	1.06	0.45	0.54		4	2		Overhead	FullHead	1.5	150	ComponentSpacer 1, Plasteel 50, Gold 5	FabricationBench	Crafting 7	PoweredArmor	
+Apparel_ArmorMarinePrestige	prestige marine armor	Royalty	1.06	0.45	0.54		68	10	-0.25	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	12	340	ComponentSpacer 4, Plasteel 120, Uranium 20, Gold 10	FabricationBench	Crafting 7	PoweredArmor	
+Apparel_ArmorRecon	recon armor	Core	0.92	0.4	0.46		64	9		Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	9	280	ComponentSpacer 3, Plasteel 80, Uranium 10	FabricationBench	Crafting 6	ReconArmor	
+Apparel_ArmorReconPrestige	prestige recon armor	Royalty	0.92	0.4	0.46		64	9		Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	9	280	ComponentSpacer 3, Plasteel 100, Uranium 10, Gold 9	FabricationBench	Crafting 6	ReconArmor	
+Apparel_ArrayHeadset	array headset	Biotech					x-	x-		Overhead	UpperHead	0.08	60	Steel 50, ComponentIndustrial 8	TableMachining	Crafting 5	StandardMechtech	
+Apparel_AuthorityCap	authority cap	Ideology				0.2	x0.1	x0.1		Overhead	UpperHead	0.1	80	25 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_Bandolier	heavy bandolier	Biotech				0.1	x0.1	x0.1		Shell	Torso	1.5	50	75 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench	Crafting 4	ComplexClothing	
+Apparel_BasicShirt	T-shirt	Core				0.2	x0.22	x0.10		OnSkin	Torso/Shoulders	0.25	100	40 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_Beret	beret	Royalty					x0.07	x0.15		Overhead	UpperHead	0.1	80	35 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		NobleApparel	
+Apparel_BiomutationLance	biomutation lance	Anomaly					x-	x-		Belt	Waist	0.5	80	Shard 1, Bioferrite 50, Meat_Twisted 20	BioferriteShaper	Crafting 6	MutationWeaponry	850
+Apparel_Blindfold	blindfold	Ideology				0.1	x0.35	x0		EyeCover	Eyes	0.07	80	20 of any Fabric	ElectricTailoringBench/HandTailoringBench/ElectricTailoringBench/HandTailoringBench			
+Apparel_BodyStrap	slave body strap	Ideology				0.1	x0.10	x0.10		Shell	Torso	1.5	160	70 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_BowlerHat	bowler hat	Core				0.2	x0.10	x0.40		Overhead	UpperHead	0.14	80	20 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_Broadwrap	broadwrap	Ideology				0.25	x0.2	x0.2		Overhead	FullHead/Neck/Shoulders	0.1	80	30 of any Fabric	ElectricTailoringBench/HandTailoringBench			
+Apparel_Burka	burka	Ideology				0.2	x0.1	x0.2	-0.4	Shell	FullHead/UpperHead/Neck/Shoulders/Torso/Legs/Arms	1	100	60 of any Fabric	ElectricTailoringBench/HandTailoringBench			
+Apparel_Cape	cape	Core				0.3	x0.60	x0.85		Shell	Torso/Neck/Shoulders/Arms/Legs	2	200	80 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_CerebrexNode	cerebrex node	Odyssey					x-	x-		Belt	Waist	5	100					5000
+Apparel_CeremonialCultistMask	ceremonial hood	Anomaly				0.4	x0.5	x0.1		Overhead	FullHead	0.1	90	20 of any Fabric, Bioferrite 10	CraftingSpot/BioferriteShaper		BioferriteExtraction	
+Apparel_ClothMask	face mask	Core				0.2	x0.02	x0.02		Overhead	Mouth	0.04	40	10 of any Fabric	ElectricTailoringBench/HandTailoringBench/ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_Collar	slave collar	Ideology				0.0	x0.00	x0.00		Overhead	Neck	0.14	80	25 of any Metallic/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_CollarShirt	button-down shirt	Core				0.2	x0.26	x0.10		OnSkin	Torso/Neck/Shoulders/Arms	0.3	100	45 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_Coronet	coronet	Royalty					x-	x-		Overhead	UpperHead	0.7	80	50 of any Metallic	ElectricSmithy/FueledSmithy		RoyalApparel	
+Apparel_Corset	corset	Royalty				0.2	x0.4	x0.10		Middle	Torso	0.75	100	45 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		NobleApparel	
+Apparel_CowboyHat	cowboy hat	Core				0.2	x0.10	x0.50		Overhead	UpperHead	0.14	80	25 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_Crown	crown	Royalty					x-	x-		Overhead	UpperHead	0.9	80	75 of any Metallic	ElectricSmithy/FueledSmithy		RoyalApparel	
+Apparel_CrownStellic	stellic crown	Royalty					x-	x-		Overhead	UpperHead	0.9	80	85 of any Metallic				
+Apparel_CultistMask	ritual mask	Anomaly				0.3	x0.2	x0.1		Overhead	FullHead	1.4	80	25 of any Bioferrite	CraftingSpot/BioferriteShaper		BioferriteExtraction	
+Apparel_DeadlifePack	deadlife pack	Anomaly					x-	x-		Belt	Waist	3	100	Bioferrite 30, Shard 1	BioferriteShaper	Crafting 4	DeadlifeDust	
+Apparel_DisruptorFlarePack	disruptor flare pack	Anomaly					x-	x-		Belt	Waist	3	100	ComponentIndustrial 1, Bioferrite 30	BioferriteShaper	Crafting 4	DisruptorFlares	
+Apparel_Duster	duster	Core				0.3	x0.60	x0.85		Shell	Torso/Neck/Shoulders/Arms/Legs	2	200	80 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_EltexSkullcap	eltex skullcap	Royalty					x-	x-		Overhead	UpperHead	0.8	80					500
+Apparel_FirefoampopPack	firefoam pop pack	Core					x-	x-		Belt	Waist	3	100	ComponentIndustrial 1, Steel 20, Chemfuel 30	TableMachining	Crafting 3	Firefoam	
+Apparel_FlakJacket	flak jacket	Core	0.55	0.08	0.10		14.4	3	-0.12	Shell	Torso/Neck/Shoulders/Arms	7	200	Cloth 50, Steel 70, ComponentIndustrial 1	TableMachining	Crafting 4	FlakArmor	
+Apparel_FlakPants	flak pants	Core	0.55	0.08	0.10		3.5	1	-0.12	OnSkin/Middle	Legs	4	200	Cloth 30, Steel 60, ComponentIndustrial 1	TableMachining	Crafting 4	FlakArmor	
+Apparel_FlakVest	flak vest	Core	1.00	0.36	0.27		1	x-	-0.12	Middle	Torso/Neck	4	200	Cloth 30, Steel 60, ComponentIndustrial 1	TableMachining	Crafting 4	FlakArmor	
+Apparel_Flophat	flophat	Ideology				0.2	x0.50	x0		Overhead	UpperHead	0.07	80	20 of any Fabric	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_GasMask	gas mask	Biotech	0.18	0.3			1.5	x-		Overhead	FullHead	0.4	80	Steel 20, Chemfuel 20	TableMachining		Machining	
+Apparel_Gunlink	gunlink	Royalty	0	0	0		0	0		Overhead	UpperHead	1	120	ComponentSpacer 1, Plasteel 10	FabricationBench	Crafting 6	Gunlink	
+Apparel_HatHood	hood	Core				0.2	x0.10	x0.25		Overhead	UpperHead	0.1	80	50 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_HatLadies	ladies hat	Royalty					x0.10	x0.25		Overhead	UpperHead	0.1	80	50 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		NobleApparel	
+Apparel_HatTop	top hat	Royalty					x0.10	x0.25		Overhead	UpperHead	0.1	80	50 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		NobleApparel	
+Apparel_Headwrap	headwrap	Ideology				0.25	x0.1	x0.1		Overhead	UpperHead	0.08	80	20 of any Fabric	ElectricTailoringBench/HandTailoringBench			
+Apparel_HeavyShield	heavy shield unit	Biotech					x-	x-		Middle	Torso	3	100					
+Apparel_IntegratorHeadset	integrator headset	Biotech	0	0	0		0	0		Overhead	UpperHead	1	120	ComponentSpacer 4, Plasteel 50, ComponentIndustrial 4, PowerfocusChip 1	FabricationBench	Crafting 6	HighMechtech	
+Apparel_Jacket	jacket	Core				0.3	x0.80	x0.30		Shell	Torso/Neck/Shoulders/Arms	1.7	160	70 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_KidHelmet	kid helmet	Biotech				0.5	x0.15	x0		Overhead	UpperHead	1	60	20 of any Metallic	TableMachining/ElectricSmithy/FueledSmithy		Smithing	
+Apparel_KidPants	kid pants	Biotech				0.2	x0.20	x0.08		OnSkin	Legs	0.25	50	20 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_KidParka	kid parka	Biotech				0.2	x1.5	x0.00		Shell	Torso/Neck/Shoulders/Arms	1	100	40 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_KidRomper	kid romper	Biotech				0.2	x0.22	x0.10		OnSkin	Torso/Neck/Shoulders/Arms/Legs	0.18	50	30 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_KidShirt	kid shirt	Biotech				0.2	x0.22	x0.10		OnSkin	Torso/Shoulders	0.15	50	20 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_KidTribal	kid tribalwear	Biotech				0.2	x0.5	x0.5		OnSkin	Torso/Legs	0.5	60	30 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench/ElectricTailoringBench/HandTailoringBench/CraftingSpot			
+Apparel_LabCoat	lab coat	Anomaly				0.2	x0.50	x0.60		Shell	Torso/Neck/Shoulders/Arms	1.5	140	70 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_MechlordSuit	mechlord suit	Biotech	0.92	0.4	0.46		64	9	-0.25	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	12	340	ComponentSpacer 8, Plasteel 120, Uranium 20, NanostructuringChip 2, PowerfocusChip 1	FabricationBench	Crafting 7	UltraMechtech	
+Apparel_PackBandwidth	bandwidth pack	Biotech					x-	x-		Belt	Waist	3	100	SignalChip 2, Steel 50, ComponentIndustrial 8	TableMachining	Crafting 4	StandardMechtech	
+Apparel_PackBroadshield	low-shield pack	Royalty					x-	x-		Belt	Waist	3	100	BroadshieldCore 1, ComponentIndustrial 1	TableMachining	Crafting 4	ShieldBelt	
+Apparel_PackControl	control pack	Biotech					x-	x-		Belt	Waist	3	100	Steel 100, ComponentIndustrial 6	TableMachining	Crafting 4	BasicMechtech	
+Apparel_PackHunter	hunter pack	Odyssey					x-	x-		Belt	Waist	3	100	Steel 60, Chemfuel 40, ComponentIndustrial 2	TableMachining	Crafting 6	HunterDrones	
+Apparel_PackJump	jump pack	Royalty					x-	x-		Belt	Waist	3	100	Plasteel 30, ComponentIndustrial 3, Chemfuel 100	TableMachining	Crafting 4	JumpPack	
+Apparel_PackTox	tox pack	Biotech					x-	x-		Belt	Waist	3	100	Steel 10, ComponentIndustrial 1, Chemfuel 35	TableMachining	Crafting 3	ToxGas	
+Apparel_PackTurret	turret pack	Anomaly					x-	x-		Belt	Waist	3	100	Steel 70, ComponentIndustrial 2	TableMachining	Crafting 5	TurretPack	
+Apparel_Pants	pants	Core				0.2	x0.20	x0.08		OnSkin	Legs	0.5	100	40 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_Parka	parka	Core				0.2	x2.00	x0.00		Shell	Torso/Neck/Shoulders/Arms	2	180	80 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_PlateArmor	plate armor	Core				0.9	x1.0	x0	-0.8	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	15	290	170 of any Metallic/Woody	ElectricSmithy/FueledSmithy	Crafting 7	PlateArmor	
+Apparel_PowerArmor	marine armor	Core	1.06	0.45	0.54		68	10	-0.25	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	12	340	ComponentSpacer 4, Plasteel 100, Uranium 20	FabricationBench	Crafting 7	PoweredArmor	
+Apparel_PowerArmorHelmet	marine helmet	Core	1.06	0.45	0.54		4	2		Overhead	FullHead	1.5	150	ComponentSpacer 1, Plasteel 40	FabricationBench	Crafting 7	PoweredArmor	
+Apparel_PsychicFoilHelmet	psychic foil helmet	Core	0.09	0.09	0.27		2	1		Overhead	UpperHead	1.0	80					250
+Apparel_PsychicInsanityLance	psychic insanity lance	Core					x-	x-		Belt	Waist	0.5	80					650
+Apparel_PsychicShockLance	psychic shock lance	Core					x-	x-		Belt	Waist	0.5	80					550
+Apparel_PsyfocusHelmet	eltex helmet	Royalty	0.09	0.09	0.27		4	1		Overhead	UpperHead	0.8	80					500
+Apparel_PsyfocusRobe	eltex robe	Royalty	0.07	0	0.04		15	1		Shell	Torso/Neck/Shoulders/Arms/Legs	0.5	100					600
+Apparel_PsyfocusShirt	eltex shirt	Royalty	0.07	0	0.04		5	1		OnSkin	Torso/Shoulders	0.25	100					400
+Apparel_PsyfocusVest	eltex vest	Royalty	0.07	0	0.04		6	1		Middle	Torso/Neck/Shoulders	0.5	100					500
+Apparel_Robe	robe	Core				0.2	x0.80	x0.25		Shell	Torso/Shoulders/Arms/Legs	0.75	100	80 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench			
+Apparel_RobeRoyal	prestige robe	Royalty				0.2	x0.80	x0.25		Shell	Torso/Neck/Shoulders/Arms/Legs	0.75	100	100 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		RoyalApparel	
+Apparel_Sash	sash	Biotech				0.1	x0.1	x0.1		Middle	Torso	0.5	50	25 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench	Crafting 3	ComplexClothing	
+Apparel_Shadecone	shadecone	Ideology				0.2	x0.10	x0.50		Overhead	UpperHead	0.14	80	25 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_ShardPsychicInsanityLance	shard insanity lance	Anomaly					x-	x-		Belt	Waist	0.7	60	Shard 1, Bioferrite 75	BioferriteShaper	Crafting 5	InsanityWeaponry	
+Apparel_ShardPsychicShockLance	shard shock lance	Anomaly					x-	x-		Belt	Waist	0.7	60	Shard 1, Bioferrite 60	BioferriteShaper	Crafting 4	InsanityWeaponry	
+Apparel_ShieldBelt	shield belt	Core					x-	x-		Belt	Waist	3	100	ComponentIndustrial 2, Steel 50, Plasteel 20	TableMachining	Crafting 6	ShieldBelt	
+Apparel_ShirtRuffle	formal shirt	Royalty				0.2	x0.22	x0.10		OnSkin	Torso/Shoulders/Arms/Neck	0.25	100	65 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		NobleApparel	
+Apparel_SimpleHelmet	simple helmet	Core				0.5	x0.15	x0		Overhead	UpperHead	2	100	40 of any Metallic	TableMachining/ElectricSmithy/FueledSmithy		Smithing	
+Apparel_Slicecap	slicecap	Ideology				0.1	x0	x0.1		Overhead	UpperHead	0.8	80	15 of any Woody/Metallic	ElectricTailoringBench/HandTailoringBench			
+Apparel_SmokepopBelt	smokepop pack	Core					x-	x-		Belt	Waist	3	100	ComponentIndustrial 1, Steel 20, Chemfuel 40	TableMachining	Crafting 3	SmokepopBelt	
+Apparel_Tailcap	tailcap	Ideology				0.2	x0.5	x0		Overhead	UpperHead	0.1	80	20 of any Leathery	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_TortureCrown	torture crown	Ideology				0.15	x-	x-		Overhead	UpperHead	0.9	80	25 of any Metallic/Woody	ElectricSmithy/FueledSmithy			
+Apparel_TribalA	tribalwear	Core				0.2	x0.55	x0.55		OnSkin	Torso/Legs	0.5	100	60 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench/ElectricTailoringBench/HandTailoringBench/CraftingSpot			
+Apparel_TribalHeaddress	tribal headdress	Core				0.2	x0.1	x0.15		Overhead	UpperHead	0.11	100	50 of any Fabric	ElectricTailoringBench/HandTailoringBench/ElectricTailoringBench/HandTailoringBench/CraftingSpot	Crafting 4		
+Apparel_Tuque	tuque	Core				0.2	x0.50	x0		Overhead	UpperHead	0.07	80	20 of any Fabric	ElectricTailoringBench/HandTailoringBench		ComplexClothing	
+Apparel_Vacsuit	vacsuit	Odyssey	0.52	0.25	0.66		90	15	-1.25	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	12	180	ComponentIndustrial 3, Steel 90, Plasteel 20	TableMachining		OrbitalTech	
+Apparel_VacsuitChildren	kid vacsuit	Odyssey	0.52	0.20	0.66		90	15	-1.25	Middle/Shell	Torso/Neck/Shoulders/Arms/Legs	8	100	ComponentIndustrial 3, Steel 45, Plasteel 10	TableMachining		OrbitalTech	
+Apparel_VacsuitHelmet	vacsuit helmet	Odyssey	0.52	0.24	0.66		6	4		Overhead	FullHead	1.5	120	ComponentIndustrial 2, Steel 40	TableMachining/TableMachining		OrbitalTech	
+Apparel_VestRoyal	formal vest	Royalty				0.2	x0.4	x0.10		Middle	Torso	0.75	100	45 of any Fabric/Leathery	ElectricTailoringBench/HandTailoringBench		NobleApparel	
+Apparel_VisageMask	visage mask	Ideology				0.3	x0.05	x0.05		Overhead	FullHead	0.1	90	15 of any Woody/Metallic	ElectricTailoringBench/HandTailoringBench			
+Apparel_WarMask	war mask	Core				0.3	x0.05	x0.05		Overhead	FullHead	1.4	80	25 of any Woody	ElectricTailoringBench/HandTailoringBench/CraftingSpot			
+Apparel_WarVeil	veil	Core				0.2	x0.05	x0.05		Overhead	FullHead	0.08	80	20 of any Fabric	ElectricTailoringBench/HandTailoringBench/CraftingSpot/ElectricTailoringBench/HandTailoringBench			
+OrbitalTargeterBombardment	orbital bombardment targeter	Core					x-	x-		Belt	Waist	0.2	100					1200
+OrbitalTargeterMechCluster	orbital mech cluster targeter	Royalty					x-	x-		Belt	Waist	0.2	100					1200
+OrbitalTargeterPowerBeam	orbital power beam targeter	Core					x-	x-		Belt	Waist	0.2	100					1200
+TornadoGenerator	tornado generator	Core					x-	x-		Belt	Waist	0.2	100					800

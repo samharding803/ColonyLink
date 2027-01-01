@@ -1,0 +1,62 @@
+defName	label	dlc	weaponType	effect
+AimAssistance	aim assistance	Odyssey	Gun	MarketValue +70, AccuracyTouch x1.2, AccuracyShort x1.2, AccuracyMedium x1.2, AccuracyLong x1.2, ignoresAccuracyMaluses true
+BioferriteBurner	bioferrite burner	Odyssey	Attachable	MarketValue +80, ability HellcatBurner
+BirdshotPellets	birdshot pellets	Odyssey	PelletFiring	MarketValue +10, RangedWeapon_ArmorPenetrationMultiplier -0.25, AccuracyTouch x1.3, AccuracyShort x1.2, AccuracyMedium x0.95, AccuracyLong x0.9
+BroadheadArrows	broadhead arrows	Odyssey	Bow	RangedWeapon_DamageMultiplier +0.3, MarketValue +60
+ChargeCapacitor	charge capacitor	Odyssey	PulseCharge	RangedWeapon_ArmorPenetrationMultiplier +0.2, RangedWeapon_DamageMultiplier +0.35, MarketValue +120
+Cumbersome	cumbersome	Odyssey	Ranged	RangedWeapon_WarmupMultiplier +0.2, MarketValue x0.8
+CustomGrip	custom grip	Odyssey	Gun	Beauty +2, MarketValue +15, AccuracyTouch x1.1, AccuracyShort x1.1
+EMPLauncher	EMP cannon	Odyssey	Attachable	MarketValue +60, ability LaunchEMPShell
+EMPPulser	EMP pulser	Odyssey	PulseCharge	MarketValue +80, ability EMPPulse
+EMPRounds	EMP rounds	Odyssey	BulletFiring	MarketValue +75, extra EMP 4
+ExtendedBarrel	extended barrel	Odyssey	Rifle	RangedWeapon_RangeMultiplier +0.2, MarketValue +60
+ExtendedMagazine	extended magazine	Odyssey	BurstFire	MarketValue +60, burstShotCountMultiplier 1.5
+FrequencyAmplifier	frequency amplifier	Odyssey	BeamWeapon	RangedWeapon_RangeMultiplier +0.3, RangedWeapon_DamageMultiplier +0.5, MarketValue +120, RangedWeapon_Cooldown x1.5
+GoldInlay	gold inlay	Odyssey	Ranged	Beauty +20, MarketValue x2
+GrenadeLauncher	grenade launcher	Odyssey	Attachable	MarketValue +80, ability LaunchFragGrenade
+HighPowerRounds	high-power rounds	Odyssey	BulletFiring	RangedWeapon_DamageMultiplier +0.3, RangedWeapon_ArmorPenetrationMultiplier +0.15, MarketValue +60, AccuracyTouch x0.9, AccuracyShort x0.9, AccuracyMedium x0.9, AccuracyLong x0.9
+HollowPointRounds	hollow-point rounds	Odyssey	BulletFiring	RangedWeapon_DamageMultiplier +0.2, MarketValue +85
+HungerMaker	hunger pangs	Royalty	BladeLink	marketValueOffset -600, gives HungerMaker (hungerRateFactorOffset 0.5)
+ImprovedSights	tactical sight	Odyssey	Sighted	MarketValue +35, AccuracyMedium x1.2, AccuracyLong x1.2
+IncendiaryLauncher	incendiary launcher	Odyssey	Attachable	MarketValue +70, ability LaunchIncendiaryShell
+IncendiaryPellets	incendiary pellets	Odyssey	PelletFiring	MarketValue +100, damageDefOverride Bullet_TraitIncendiary
+IncendiaryRounds	incendiary rounds	Odyssey	BulletFiring	MarketValue +90, damageDefOverride Bullet_TraitIncendiary
+JadeInlay	jade inlay	Odyssey	Ranged	Beauty +10, MarketValue x1.4
+Jealous	jealous	Royalty	BladeLink	marketValueOffset -600
+Lightweight	lightweight	Odyssey	Ranged	RangedWeapon_WarmupMultiplier -0.2, MarketValue +80, Mass x0.75
+LightweightArrows	lightweight arrows	Odyssey	Bow	RangedWeapon_RangeMultiplier +0.3, RangedWeapon_DamageMultiplier -0.1, MarketValue +30
+NeedKill	kill thirst	Royalty	BladeLink	marketValueOffset -700
+NeuralHeatRecoveryGain	neural cooling	Royalty	BladeLink	marketValueOffset 500, gives NeuralHeatRecoveryGain (PsychicEntropyRecoveryRate +0.15)
+NeverBond	freewielder	Royalty	BladeLink	special:
+NoPain	painless	Royalty	BladeLink	marketValueOffset 400, gives NoPain (painFactor 0)
+OnKill_PsyfocusGain	kill-focused	Royalty	BladeLink	marketValueOffset 500
+OnKill_ThoughtBad	kill sorrow	Royalty	BladeLink	marketValueOffset -500, on kill OnKill_BadThought -3
+OnKill_ThoughtGood	kill-happy	Royalty	BladeLink	marketValueOffset 500, on kill OnKill_GoodThought 6
+Ornamental	ornamental	Odyssey	Ranged	RangedWeapon_DamageMultiplier -0.15, Beauty +5, MarketValue +40
+OversizedRounds	heavy rounds	Odyssey	LowStoppingPower	RangedWeapon_DamageMultiplier +0.1, MarketValue +50, additionalStoppingPower 2
+ParalyticArrows	paralytic arrows	Odyssey	Bow	MarketValue +80, damageDefOverride Nerve
+PiercingArrows	piercing arrows	Odyssey	Bow	RangedWeapon_ArmorPenetrationMultiplier +0.3, MarketValue +40
+PiercingRounds	piercing rounds	Odyssey	BulletFiring	RangedWeapon_ArmorPenetrationMultiplier +0.2, MarketValue +40
+PrecisionScope	tracking scope	Odyssey	Scoped	RangedWeapon_WarmupMultiplier -0.25, MarketValue +60
+PsychicSensitivityDownMajor	psychic fog	Royalty	BladeLink	PsychicSensitivity -0.30
+PsychicSensitivityDownMinor	psychic quiet	Royalty	BladeLink	PsychicSensitivity -0.15
+PsychicSensitivityUpMajor	psychic hypersensitizer	Royalty	BladeLink	PsychicSensitivity +0.4
+PsychicSensitivityUpMinor	psychic sensitizer	Royalty	BladeLink	PsychicSensitivity +0.2
+PsyfocusMeditationBonus	psy-meditative	Royalty	BladeLink	MeditationFocusGain +0.1, marketValueOffset 500
+PulseCharger	pulse charger	Odyssey	Pistol	RangedWeapon_DamageMultiplier +0.6, RangedWeapon_ArmorPenetrationMultiplier +0.3, MarketValue +80, AccuracyTouch x0.8, AccuracyShort x0.8, AccuracyMedium x0.8, AccuracyLong x0.8
+QuickReload	quick reload	Odyssey	Gun	MarketValue +50, RangedWeapon_Cooldown x0.8
+RangefinderScope	rangefinder	Odyssey	Scoped	RangedWeapon_RangeMultiplier +0.1, MarketValue +20
+RapidFire	rapid fire	Odyssey	BurstFire	MarketValue +15, burstShotSpeedMultiplier 2
+ReinforcedLimbs	reinforced bow limbs	Odyssey	Bow	RangedWeapon_RangeMultiplier +0.15, MarketValue +30
+ShoddySights	shoddy sights	Odyssey	Sighted	MarketValue x0.85, AccuracyMedium x0.8, AccuracyLong x0.8
+ShortenedBarrel	shortened barrel	Odyssey	Shotgun	RangedWeapon_WarmupMultiplier -0.2, RangedWeapon_RangeMultiplier -0.2
+SmokeLauncher	smoke launcher	Odyssey	Attachable	MarketValue +50, ability LaunchSmokeShell
+SpeedBoost	fast mover	Royalty	BladeLink	marketValueOffset 600, gives SpeedBoost (Moving +0.15)
+StabilizerBrace	pistol brace	Odyssey	Pistol	MarketValue +35, AccuracyTouch x1.2, AccuracyShort x1.2, AccuracyMedium x1.2, AccuracyLong x1.2
+ThoughtCalm	calm thoughts	Royalty	BladeLink	marketValueOffset 300, mood BondedThoughtCalm 3
+ThoughtKind	kind thoughts	Royalty	BladeLink	marketValueOffset 500, mood BondedThoughtKind 6
+ThoughtMuttering	mad muttering	Royalty	BladeLink	marketValueOffset -500, mood BondedThoughtMuttering -3
+ThoughtWailing	mad wailing	Royalty	BladeLink	marketValueOffset -1000, mood BondedThoughtWailing -6
+ToxPellets	toxic pellets	Odyssey	PelletFiring	MarketValue +50, damageDefOverride Bullet_TraitTox
+ToxRounds	tox rounds	Odyssey	BulletFiring	MarketValue +50, damageDefOverride Bullet_TraitTox
+Ugly	ugly	Odyssey	Ranged	Beauty -4, MarketValue x0.8

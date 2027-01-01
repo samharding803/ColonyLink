@@ -1,0 +1,222 @@
+defName	label	dlc	bad	lethalAt	worsePerDay	immunityPerDay	tendedPerDay	tendEveryHours	lastsTicks	curedWhen	stages
+Abasia	paralytic abasia	Royalty							1800000~2400000		Moving max 0.1
+AgonyPulse	agony pulse	Anomaly									[acute from 0] painOffset 1 | [lingering from 0.95] painOffset 0.25
+AlcoholAddiction	alcohol addiction	Core			-0.0333						[withdrawal] Consciousness -0.20, Moving -0.30, Manipulation x0.5, socialFightChanceFactor 2.0
+AlcoholHigh	alcohol	Core	no		-0.75						[warm] Manipulation -0.02, painFactor 0.9, socialFightChanceFactor 1.5 | [tipsy from 0.25] Consciousness x0.9, Moving -0.05, painFactor 0.8, socialFightChanceFactor 2.5 | [drunk from 0.4] Consciousness x0.65, Moving -0.10, painFactor 0.5, vomitMtbDays 0.75, socialFightChanceFactor 4.0 | [hammered from 0.7] Consciousness x0.5, Moving -0.10, painFactor 0.3, painOffset 0.05, vomitMtbDays 0.2, socialFightChanceFactor 5.0 | [blackout from 0.9] Consciousness max 0.1, painFactor 0.1
+AlcoholTolerance	alcohol tolerance	Core	no		-0.016						
+Alzheimers	alzheimer's	Core			0.003						[minor] forgetMemoryThoughtMtbDays 7, partEfficiencyOffset -0.05 | [minor from 0.2] forgetMemoryThoughtMtbDays 4, partEfficiencyOffset -0.1 | [major from 0.5] forgetMemoryThoughtMtbDays 2, partEfficiencyOffset -0.15 | [major from 0.8] forgetMemoryThoughtMtbDays 1.0, partEfficiencyOffset -0.2
+AmbrosiaAddiction	ambrosia addiction	Core			-0.1						
+AmbrosiaHigh	ambrosia warmth	Core	no		-0.75						
+AmbrosiaTolerance	ambrosia tolerance	Core	no		-0.020						
+Anesthetic	anesthetic	Core	no		-0.8				45000~120000		[wearing off] Consciousness max 0.9, Manipulation -0.1, Moving -0.05, painFactor 0.95, vomitMtbDays 4 | [woozy from 0.6] Consciousness max 0.7, Moving -0.2, Manipulation -0.2, Talking -0.2, Metabolism -0.2, Sight -0.15, painFactor 0.8, forgetMemoryThoughtMtbDays 5, vomitMtbDays 0.25 | [sedated from 0.8] Consciousness max 0.01, painFactor 0
+Animal_Flu	flu	Core		1	0.2488	0.2614	-0.1105	48			[minor] Consciousness -0.05, Manipulation -0.05, Breathing -0.1 | [major from 0.666] Consciousness -0.1, Manipulation -0.1, Breathing -0.15, vomitMtbDays 1.5 | [extreme from 0.833] Consciousness -0.15, Manipulation -0.2, Breathing -0.2, painOffset 0.05, vomitMtbDays 0.75, lifeThreatening true
+Animal_Plague	plague	Core		1	0.666	0.6092	-0.4254	48			[minor] Consciousness -0.05, Manipulation -0.05, painOffset 0.2 | [major from 0.6] Consciousness -0.2, Manipulation -0.2, painOffset 0.35 | [extreme from 0.8] Consciousness -0.3, Manipulation -0.3, painOffset 0.6 | [extreme from 0.9] Consciousness -0.3, Manipulation -0.3, Breathing -0.15, painOffset 0.85, lifeThreatening true
+Asthma	asthma	Core			0.25		-0.8	168			[minor] partEfficiencyOffset -0.1 | [major from 0.3] partEfficiencyOffset -0.3 | [major from 0.45] partEfficiencyOffset -0.5
+AwokenCorpse	awoken unnatural corpse	Anomaly									[stage from 0] MoveSpeed x0.5, IncomingDamageFactor x0.2 | [stage from 0.166] MoveSpeed x1, IncomingDamageFactor x0.2 | [stage from 0.333] MoveSpeed x1.5, IncomingDamageFactor x0.2 | [stage from 0.5] MoveSpeed x2, IncomingDamageFactor x0.2 | [stage from 0.666] MoveSpeed x2.5, IncomingDamageFactor x0.2 | [stage from 0.833] MoveSpeed x3, IncomingDamageFactor x0.2
+AwokenHypnosis	awoken hypnosis	Anomaly									
+BadBack	bad back	Core									Moving -0.30, Manipulation -0.10
+BandNode	band node (tuned)	Biotech	no								
+BerserkTrance	berserk trance	Ideology	no								MeleeHitChance +8, MeleeDodgeChance +8, painFactor 0.1
+BioStarvation	bio-starvation	Biotech			-1						Consciousness -0.25, painOffset 0.15, hungerRateFactorOffset 0.5
+BioferriteExtracted	bioferrite extracted	Anomaly							480000		painOffset 0.1
+BiosculptingSickness	Biosculpting sickness	Ideology							8000~12000		Consciousness x0.8, Moving x0.9, Manipulation x0.9, vomitMtbDays 0.125
+Blindfold	blindfolded	Ideology	no								Sight max 0.2
+Blindness	blindness	Core									partEfficiencyOffset -1
+BlissLobotomy	bliss lobotomy	Anomaly									GlobalLearningFactor -0.5
+BloodLoss	blood loss	Core		1							[minor from 0.15] Consciousness -0.1 | [moderate from 0.30] Consciousness -0.2 | [severe from 0.45] Consciousness -0.4 | [extreme from 0.60] Consciousness -0.4, Consciousness max 0.1, lifeThreatening true
+BloodRage	blood rage	Anomaly									[mild from 0.05] MeleeDamageFactor x1.1 | [moderate from 0.4] MeleeDamageFactor x1.25 | [severe from 0.6] MeleeDamageFactor x1.375 | [extreme from 0.8] MeleeDamageFactor x1.5 | [extreme from 1] MeleeDamageFactor x1.5
+BloodRot	blood rot	Royalty		1	0.4		-1	24	1800000~2400000		[minor] BloodFiltration -0.05, BloodPumping -0.05 | [major from 0.6] BloodFiltration -0.1, BloodPumping -0.1, vomitMtbDays 1.5 | [extreme from 0.85] BloodFiltration -0.15, BloodPumping -0.15, painOffset 0.05, vomitMtbDays 0.75, lifeThreatening true
+BloodfeederMark	bloodfeeder mark	Biotech							15000		painOffset 0.0125
+BrainShock	brain shock	Core							2500~3500		Consciousness max 0.1
+BrainwipeComa	brainwipe coma	Anomaly									Consciousness max 0.1
+Carcinoma	carcinoma	Core					-0.0027	96			[minor] painOffset 0.1, partEfficiencyOffset -0.1 | [minor from 0.15] painOffset 0.2, partEfficiencyOffset -0.25 | [major from 0.4] painOffset 0.35, partEfficiencyOffset -0.5 | [major from 0.6] painOffset 0.5, partEfficiencyOffset -0.8 | [extreme from 0.8] painOffset 0.6, partEfficiencyOffset -0.9 | [extreme from 1] painOffset 0.7, destroyPart true, partEfficiencyOffset -1.0
+Cataract	cataract	Core									partEfficiencyOffset -0.5
+CatatonicBreakdown	catatonic breakdown	Core							100000~300000		Consciousness max 0.1
+ChemicalDamageModerate	chemical damage	Core									partEfficiencyOffset -0.5
+ChemicalDamageSevere	chemical damage	Core									partEfficiencyOffset -0.8
+Cirrhosis	cirrhosis	Core									Moving -0.10, painOffset 0.15, partEfficiencyOffset -0.60
+CombatCommand	combat command	Ideology	no								
+CombatCommandBuff	combat command	Ideology	no								ShootingAccuracyPawn +3, MeleeHitChance +3
+ControlSublinkImplant	control sublink	Biotech	no								[stage from 1] MechControlGroups +1, WorkSpeedGlobalOffsetMech +0.06 | [stage from 2] MechControlGroups +2, WorkSpeedGlobalOffsetMech +0.12 | [stage from 3] MechControlGroups +3, WorkSpeedGlobalOffsetMech +0.18 | [stage from 4] MechControlGroups +4, WorkSpeedGlobalOffsetMech +0.24 | [stage from 5] MechControlGroups +5, WorkSpeedGlobalOffsetMech +0.30 | [stage from 6] MechControlGroups +6, WorkSpeedGlobalOffsetMech +0.36
+CorpseTorment	corpse torment	Anomaly							60000		Consciousness max 0.1, painOffset 0.2
+CoveredInFirefoam	covered in firefoam	Core							900		Flammability x0
+CrumbledMind	crumbled mind	Anomaly									Consciousness x0.6
+CrumblingMind	crumbling mind	Anomaly			0.33						[mild] Consciousness x0.9 | [moderate from 0.4] Consciousness x0.75 | [extreme from 0.8] Consciousness x0.6
+CrumblingMindUndiagnosedCreepjoiner	crumbling mind	Anomaly									
+CrumblingMindUndiagnosedDuplication	crumbling mind	Anomaly									
+CryptosleepSickness	cryptosleep sickness	Core							8000~12000		Consciousness x0.8, Moving x0.9, Manipulation x0.9, vomitMtbDays 0.125
+CubeComa	cube coma	Anomaly									Consciousness x0.1
+CubeInterest	cube interest	Anomaly	no								[fascinated from 0.33] RestFallRateFactor x0.8, WorkSpeedGlobal x0.9 | [obsessed from 0.66] MentalBreakThreshold +0.04, RestFallRateFactor x0.6, WorkSpeedGlobal x0.8
+CubeRage	cube anger	Anomaly									
+CubeWithdrawal	cube withdrawal	Anomaly									[inital from 0.1] Consciousness -0.10 | [moderate from 0.35] Consciousness -0.15 | [extreme from 0.65] Consciousness -0.2
+DarkPsychicShock	dark psychic shock	Anomaly							60000~120000		Consciousness max 0.1
+DarknessExposure	darkness exposure	Anomaly									
+DeathRefusal	death refusal	Anomaly	no								
+DeathRefusalCreepJoiner	death refusal	Anomaly	no								
+DeathRefusalSickness	death refusal sickness	Anomaly							60000		Consciousness x0.95, painOffset 0.05
+Deathrest	deathresting	Biotech	no								Consciousness max 0.1
+DeathrestExhaustion	deathrest exhaustion	Biotech									PsychicSensitivity -1, Consciousness max 0.5
+Dementia	dementia	Core									Talking -0.25, Hearing -0.25, partEfficiencyOffset -0.15
+DisruptorFlash	disruptor flash	Anomaly							1800		
+DrugOverdose	drug overdose	Core		1	-1						[minor from 0.50] Consciousness max 0.5, vomitMtbDays 0.30 | [major from 0.75] Consciousness max 0.1, deathMtbDays 3.0
+DuplicateSickness	duplicate sickness	Anomaly			0.1						[initial from 0.2] MentalBreakThreshold +0.04, Consciousness -0.05 | [moderate from 0.5] MentalBreakThreshold +0.08, Consciousness -0.1 | [extreme from 0.8] MentalBreakThreshold +0.14, Consciousness -0.15 | [debilitating from 0.95] Consciousness max 0.1
+EntropyLink	entropy link	Royalty	no								PsychicEntropyGain x0.5
+FarmingCommand	farming command	Ideology	no								
+FarmingCommandBuff	farming command	Ideology	no								PlantWorkSpeed +0.4
+FibrousMechanites	fibrous mechanites	Core			0.25		-1.0	48	900000~1800000		[mild pain] RestFallRateFactor +0.7, Manipulation +0.5, Moving +0.5, BloodPumping +0.5, painOffset 0.2 | [intense pain from 0.5] RestFallRateFactor +1, Manipulation +0.5, Moving +0.5, BloodPumping +0.5, painOffset 0.6
+FlakeHigh	high on flake	Core	no		-3.0						RestFallRateFactor x0.33, painFactor 0.5
+Flu	flu	Core		1	0.2488	0.2388	-0.0773	12			[minor] Consciousness -0.05, Manipulation -0.05, Breathing -0.1 | [major from 0.666] Consciousness -0.1, Manipulation -0.1, Breathing -0.15, vomitMtbDays 1.5 | [extreme from 0.833] Consciousness -0.15, Manipulation -0.2, Breathing -0.2, painOffset 0.05, vomitMtbDays 0.75, lifeThreatening true
+FoodPoisoning	food poisoning	Core			-1						[recovering] Consciousness x0.6, Moving x0.8, Manipulation x0.9, BloodFiltration x0.95, Eating x0.5, painOffset 0.2, vomitMtbDays 0.4 | [major from 0.2] Consciousness x0.5, Moving x0.5, Manipulation x0.8, BloodFiltration x0.85, Talking x0.8, Eating x0.3, painOffset 0.4, vomitMtbDays 0.2 | [initial from 0.8] Consciousness x0.6, Moving x0.8, Manipulation x0.9, BloodFiltration x0.95, Eating x0.5, painOffset 0.2, vomitMtbDays 0.3
+Frail	frail	Core									Moving -0.30, Manipulation -0.30
+FrenzyField	frenzy field	Anomaly									[mild from 0.05] MoveSpeed +0.1, WorkSpeedGlobal +0.2 | [moderate from 0.35] MoveSpeed +0.2, WorkSpeedGlobal +0.3 | [extreme from 0.65] MoveSpeed +0.4, WorkSpeedGlobal +0.5
+GeneticDrugNeed	chemical dependency	Biotech		12	0.2						[deficiency from 1] Consciousness max 0.7, Moving max 0.8, Manipulation max 0.5 | [stage from 6] Consciousness max 0.1, lifeThreatening true
+Ghoul	ghoul	Anomaly									ComfyTemperatureMin -40, ComfyTemperatureMax +40, MinimumContainmentStrength +35, MaxNutrition x2, PsychicSensitivity x0, Talking x0, painFactor 0
+GhoulFrenzy	ghoul frenzy	Anomaly									MoveSpeed +4, MeleeCooldownFactor x0.7
+GlucosoidRush	glucosoid rush	Biotech	no								MoveSpeed x1.12
+GoJuiceAddiction	go-juice addiction	Core			-0.045						[withdrawal] RestFallRateFactor +0.3, Consciousness -0.20, Moving -0.50, Sight -0.20, BloodPumping -0.20, Manipulation -0.10, painFactor 3, hungerRateFactorOffset 0.5
+GoJuiceHigh	high on go-juice	Core	no		-0.75						Consciousness +0.20, Sight +0.35, Moving +0.50, painFactor 0.1
+GoJuiceTolerance	go-juice tolerance	Core	no		-0.015						
+GravNausea	grav nausea	Odyssey							5000~12000		Consciousness x0.9, Moving x0.9, vomitMtbDays 0.125
+GutWorms	gut worms	Core						48		total tend quality 3	painOffset 0.2, hungerRateFactorOffset 1, vomitMtbDays 1.0
+Hangover	hangover	Core			-1						[slight from 0] Consciousness -0.03 | [strong from 0.15] Consciousness -0.08 | [pounding from 0.40] Consciousness -0.18, vomitMtbDays 0.4
+HearingLoss	hearing loss	Core									partEfficiencyOffset -0.5
+HeartArteryBlockage	artery blockage	Core		1	0.0007						[minor] partEfficiencyOffset -0.05 | [minor from 0.2] partEfficiencyOffset -0.1 | [major from 0.4] partEfficiencyOffset -0.15 | [major from 0.6] partEfficiencyOffset -0.35 | [extreme from 0.9] lifeThreatening true, partEfficiencyOffset -0.6
+HeartAttack	heart attack	Core		1							[painful] Consciousness x0.5, painOffset 0.4, lifeThreatening true | [debilitating from 0.6] Consciousness max 0.1, painOffset 0.6, lifeThreatening true
+Heatstroke	heatstroke	Core		1							[initial from 0.04] Consciousness -0.05 | [minor from 0.2] Moving -0.1, Consciousness -0.10 | [serious from 0.35] Moving -0.3, Consciousness -0.20, painOffset 0.15 | [extreme from 0.62] Consciousness max 0.1, painOffset 0.30, lifeThreatening true
+HemogenAmplified	hemogen amplified	Biotech	no								HemogenGainFactor +0.25
+HemogenCraving	hemogen craving	Biotech									[minor] Consciousness max 0.9, painOffset 0.05 | [moderate from 0.35] Consciousness max 0.8, painOffset 0.1 | [major from 0.7] Consciousness max 0.5, painOffset 0.15
+HoraxianInvisibility	dark psychic invisibility	Anomaly	no								
+HungerMaker	psychic hunger	Royalty	no								hungerRateFactorOffset 0.5
+Hypothermia	hypothermia	Core		1							[shivering from 0.04] Manipulation -0.08, Consciousness -0.05 | [minor from 0.2] Moving -0.1, Manipulation -0.2, Consciousness -0.10 | [serious from 0.35] Moving -0.3, Manipulation -0.5, Consciousness -0.20, painOffset 0.15 | [extreme from 0.62] Consciousness max 0.1, painOffset 0.30, lifeThreatening true
+HypothermicSlowdown	hypothermic slowdown	Core									[minor from 0.04] Moving -0.08, Consciousness -0.05 | [moderate from 0.2] Moving -0.2, Manipulation -0.2, Consciousness -0.2, hungerRateFactorOffset -0.1 | [serious from 0.35] Moving -0.4, Manipulation -0.5, Consciousness -0.4, hungerRateFactorOffset -0.4 | [extreme from 0.62] Consciousness max 0.1, hungerRateFactorOffset -0.95
+ImmunityDrive	immunity drive	Ideology	no								ImmunityGainSpeed x2
+ImplantedIUD	implanted IUD	Biotech									Fertility x0
+InfantIllness	infant illness	Biotech		1.0		.1	-.35	18			[minor] RestFallRateFactor +1, painOffset 0.05, vomitMtbDays 2.5 | [major from 0.33] RestFallRateFactor +1, painOffset 0.08, vomitMtbDays 1.0 | [extreme from 0.78] RestFallRateFactor +1, Consciousness -0.05, painOffset 0.12, vomitMtbDays 0.75, lifeThreatening true | [extreme from 0.87] RestFallRateFactor +1, Consciousness max 0.1, Breathing -0.05, painOffset 0.85, vomitMtbDays 0.5, lifeThreatening true
+Inhumanized	inhumanization	Anomaly									ComfyTemperatureMin -16, painOffset -0.5
+InterruptedDeathrest	interrupted deathrest	Biotech							300000		Consciousness x0.8, Moving x0.9, Manipulation x0.9
+Joyfuzz	joyfuzz	Royalty	no								partEfficiencyOffset -0.20
+JuggernautSerum	juggernaut serum	Anomaly	no						600000		MoveSpeed +0.5, MeleeDamageFactor x1.5, InjuryHealingFactor x2
+Lactating	lactating	Biotech			-0.1						
+LightExposure	light exposure	Anomaly									[moderate from 0.1] MeleeCooldownFactor +1.25, MoveSpeed x0.9, painOffset 0.05 | [serious from 0.4] MeleeCooldownFactor +1.5, MoveSpeed x0.8, painOffset 0.1 | [extreme from 0.8] MeleeCooldownFactor +2, MoveSpeed x0.5, painOffset 0.15
+LuciferiumAddiction	luciferium need	Core									[unmet] Consciousness max 0.8, painOffset 0.4, deathMtbDays 10, lifeThreatening true
+LuciferiumHigh	luciferium	Core	no								Consciousness +0.10, Moving +0.05, Sight +0.15, BloodFiltration +0.70, BloodPumping +0.15, Metabolism +0.20, Breathing +0.10, painFactor 0.8
+LungRot	lung rot	Core		1	0.3		-1	48	240000~480000		[minor] Breathing -0.05, painOffset 0.05 | [major from 0.6] Breathing -0.1, painOffset 0.05 | [extreme from 0.85] Breathing -0.15, Consciousness -0.1, painOffset 0.1, lifeThreatening true
+LungRotExposure	rot stink exposure	Core									
+Malaria	malaria	Core		1	0.3702	0.3145	-0.232	12			[minor] BloodFiltration -0.1, Consciousness -0.05 | [major from 0.78] BloodFiltration -0.2, Consciousness -0.12, Manipulation -0.08, painOffset 0.3, vomitMtbDays 1.5 | [extreme from 0.91] BloodFiltration -0.22, Consciousness max 0.1, Manipulation -0.1, painOffset 0.3, vomitMtbDays 0.75, lifeThreatening true
+Malnutrition	malnutrition	Core		1							[trivial] Consciousness -0.05, hungerRateFactorOffset 0.5, socialFightChanceFactor 1.5 | [minor from 0.2] Consciousness -0.10, hungerRateFactorOffset 0.6, socialFightChanceFactor 2 | [moderate from 0.4] Consciousness -0.20, hungerRateFactorOffset 0.6, socialFightChanceFactor 2.5 | [severe from 0.6] Consciousness -0.30, hungerRateFactorOffset 0.6, socialFightChanceFactor 3 | [extreme from 0.8] Consciousness max 0.1, hungerRateFactorOffset 0.6, lifeThreatening true
+MarksmanCommand	marksman command	Ideology	no								
+MarksmanCommandBuff	marksman command	Ideology	no								ShootingAccuracyPawn +4, AimingDelayFactor -0.4
+MeatHunger	meat hunger	Anomaly									
+MechBoost	mechanoid boost	Biotech	no						30		MoveSpeed x1.15, WorkSpeedGlobal x1.50
+MechFormfeederImplant	mech gestation processor	Biotech	no								[stage from 1] MechFormingSpeed +0.33 | [stage from 2] MechFormingSpeed +0.66 | [stage from 3] MechFormingSpeed +1 | [stage from 4] MechFormingSpeed +1.33 | [stage from 5] MechFormingSpeed +1.66 | [stage from 6] MechFormingSpeed +2
+Metalblood	metalblood	Anomaly	no						300000		IncomingDamageFactor x0.5
+MetalhorrorImplant	metalhorror implantation	Anomaly									
+MetalhorrorSpeedBoost	machine speed	Anomaly							360~640		MoveSpeed x1.2
+MindNumbSerum	mind-numb serum	Anomaly	no						120000		Consciousness -0.05, blocksMentalBreaks true, blocksInspirations true, overrideMoodBase 0.9, pctAllThoughtNullification 1
+MiningCommand	mining command	Ideology	no								
+MiningCommandBuff	mining command	Ideology	no								MiningSpeed +0.4
+MorningSickness	morning sickness	Biotech							10000~20000		Consciousness x0.8, Moving x0.9, Manipulation x0.9, vomitMtbDays 0.075
+MuscleParasites	muscle parasites	Core						48		total tend quality 3	RestFallRateFactor +1, Manipulation -0.3, Moving -0.3, painOffset 0.2
+NeuralHeatRecoveryGain	assisted neural cooling	Royalty	no								PsychicEntropyRecoveryRate +0.15
+NeuralSupercharge	neural supercharge	Ideology	no						60000		GlobalLearningFactor +0.25, Consciousness +0.10, hungerRateFactorOffset 0.20
+NeurosisPulse	neurosis pulse	Anomaly									MentalBreakThreshold +0.08, WorkSpeedGlobal x1.5, JoyFallRateFactor x0.5
+NoPain	psychic painlessness	Royalty	no								painFactor 0
+OrganDecay	organ decay	Core		1							[minor from 0] painOffset 0.05, partEfficiencyOffset -0.1 | [moderate from 0.2] painOffset 0.1, partEfficiencyOffset -0.25 | [severe from 0.4] painOffset 0.15, partEfficiencyOffset -0.5 | [extreme from 0.6] painOffset 0.25, lifeThreatening true, partEfficiencyOffset -0.75
+OrganDecayCreepjoiner	organ decay	Anomaly		1							[minor from 0] painOffset 0.05, partEfficiencyOffset -0.1 | [moderate from 0.2] painOffset 0.1, partEfficiencyOffset -0.25 | [severe from 0.4] painOffset 0.15, partEfficiencyOffset -0.5 | [extreme from 0.6] painOffset 0.25, lifeThreatening true, partEfficiencyOffset -0.75
+OrganDecayUndiagnosedCreepjoiner	organ decay	Anomaly									
+OrganDecayUndiagnosedDuplicaton	organ decay	Anomaly									
+OvumExtracted	ovum extracted	Biotech							600000		
+PainField	pain field	Anomaly							50		
+PenoxycylineHigh	penoxycyline	Core	no		-0.18						immune to Malaria/SleepingSickness/Plague
+Plague	plague	Core		1	0.666	0.5224	-0.3628	12			[minor] Consciousness -0.05, Manipulation -0.05, painOffset 0.2 | [major from 0.6] Consciousness -0.2, Manipulation -0.2, painOffset 0.35 | [extreme from 0.8] Consciousness -0.3, Manipulation -0.3, painOffset 0.6 | [extreme from 0.9] Consciousness -0.3, Manipulation -0.3, Breathing -0.15, painOffset 0.85, lifeThreatening true
+PleasurePulse	pleasure pulse	Anomaly									WorkSpeedGlobal x0.8
+PollutionStimulus	pollution stimulus	Biotech	no								[minor] MoveSpeed x1.1, Consciousness +0.05 | [moderate from 0.20] MoveSpeed x1.15, Consciousness +0.05 | [maximum from 0.50] MoveSpeed x1.2, Consciousness +0.05
+PostpartumExhaustion	postpartum exhaustion	Biotech			0.66667				40000		[stage] Moving x0.1 | [stage from 0.25] Moving x0.3
+PreachHealth	preach health	Ideology	no								ImmunityGainSpeed +0.25, InjuryHealingFactor +0.25
+PregnancyLabor	labor (dilation)	Biotech							1700~25000		[mild from 0.01] Moving x0.4, painOffset 0.25 | [intense from 0.3] Moving x0.2, painOffset 0.5 | [debilitating from 0.6] Moving x0.0, painOffset 0.85
+PregnancyLaborPushing	labor (pushing)	Biotech							800~5000		Moving x0.0, painOffset 0.85
+PregnancyMood	pregnancy mood	Biotech							20000~40000		
+Pregnant	pregnant	Core	no								[early-stage] vomitMtbDays 2.5 | [middle-stage from 0.333] Moving -0.15 | [late-stage from 0.666] Moving -0.30, vomitMtbDays 2
+PregnantHuman	pregnant	Biotech	no								[first trimester] hungerRateFactorOffset 0.1 | [second trimester from 0.333] Moving -0.1, Manipulation -0.05, hungerRateFactorOffset 0.3 | [third trimester from 0.666] Moving -0.5, Manipulation -0.1, hungerRateFactorOffset 0.5
+ProductionCommand	production command	Ideology	no								
+ProductionCommandBuff	production command	Ideology	no								ConstructionSpeed +0.4, GeneralLaborSpeed +0.2
+PsilocapHigh	psilocap hallucinations	Odyssey	no		-1.92						[minor] Consciousness x0.9 | [moderate from 0.25] WorkSpeedGlobal -0.2, Consciousness x0.7 | [extreme from 0.85] WorkSpeedGlobal -0.5, Consciousness max 0.35
+PsilocapTolerance	psilocap tolerance	Odyssey	no		-0.020						
+PsychicAmplifier	psylink	Core	no								[stage from 1] PsychicEntropyMax x1.0, PsychicEntropyRecoveryRate x1 | [stage from 2] PsychicEntropyMax x1.3334, PsychicEntropyRecoveryRate x1.125 | [stage from 3] PsychicEntropyMax x1.6667, PsychicEntropyRecoveryRate x1.25 | [stage from 4] PsychicEntropyMax x2.0, PsychicEntropyRecoveryRate x1.375 | [stage from 5] PsychicEntropyMax x2.3334, PsychicEntropyRecoveryRate x1.5 | [stage from 6] PsychicEntropyMax x2.6667, PsychicEntropyRecoveryRate x1.625
+PsychicAnesthesia	psychic anesthesia	Royalty	no								painFactor 0.1
+PsychicBlindness	psychic blindness	Royalty									Sight x0.5
+PsychicBond	psychic bond	Biotech	no								[stage from 0] PsychicSensitivity +0.1, Consciousness +0.15, painFactor 0.5 | [stage from 1] PsychicSensitivity +0.05, Consciousness -0.25
+PsychicBondTorn	psychic bond torn	Biotech									
+PsychicBreakdown	psychic breakdown	Royalty			-1.0						[minor] Consciousness -0.25, mentalBreakMtbDays 5 | [major from 5.0] Consciousness -0.5, mentalBreakMtbDays 5 | [total from 10.0] Consciousness max 0.1
+PsychicBurden	psychic burden	Royalty									Moving max 0.4
+PsychicComa	psychic coma	Core							7500~7500		Consciousness max 0.1
+PsychicEntropy	neural heat	Royalty									
+PsychicFocus	psychic focus	Royalty	no								Sight x1.3, Hearing x1.3, Moving x1.3
+PsychicHangover	psychic hangover	Core			1.0						[buzzing from 0.0625] RestFallRateFactor x1.5, Consciousness x0.8, Manipulation x0.8, hungerRateFactor 1.5
+PsychicInvisibility	psychic invisibility	Core	no								
+PsychicLove	psychic love	Royalty	no								
+PsychicShock	psychic shock	Core							7500~7500		Consciousness max 0.1
+PsychicTrance	psychic trance	Anomaly	no								RestFallRateFactor -0.9, hungerRateFactor 0.1
+PsychicVertigo	psychic vertigo	Royalty									vomitMtbDays 0.00005787
+PsychicallyDead	psychically dead	Anomaly									PsychicSensitivity x0
+PsychiteAddiction	psychite addiction	Core			-0.0333						[withdrawal] RestFallRateFactor +0.3, Consciousness -0.20, Moving -0.20, Manipulation -0.20, socialFightChanceFactor 3.0
+PsychiteTeaHigh	high on psychite tea	Core	no		-3.0						RestFallRateFactor x0.8, painFactor 0.9
+PsychiteTolerance	psychite tolerance	Core	no		-0.015						
+PsychofluidRush	psychofluid rush	Biotech	no								PsychicSensitivity +0.25, MeditationFocusGain +0.05, PsychicEntropyRecoveryRate +0.05
+Psychophage	psychophage	Anomaly	no								PsychicSensitivity +0.5
+RageSpeed	rage speed	Anomaly	no						3600		MoveSpeed x1.75, StaggerDurationFactor x0, painFactor 0
+RapidRegeneration	rapid regeneration	Anomaly	no								PainShockThreshold +10, regeneration 30000
+Regeneration	regeneration	Anomaly	no								[unnatural from 0] regeneration 100 | [impossible from 0.5] regeneration 350
+RegenerationComa	regeneration coma	Biotech							420000		Consciousness max 0.1
+RemoteRepairerImplant	remote repairer	Biotech	no								[stage from 1] MechRemoteRepairDistance +7.9 | [stage from 2] MechRemoteRepairDistance +13.9 | [stage from 3] MechRemoteRepairDistance +19.9
+RemoteShielderImplant	remote shielder	Biotech	no								[stage from 1] MechRemoteShieldDistance +7.9, MechRemoteShieldEnergy +75 | [stage from 2] MechRemoteShieldDistance +13.9, MechRemoteShieldEnergy +150 | [stage from 3] MechRemoteShieldDistance +19.9, MechRemoteShieldEnergy +225
+RepairProbeImplant	repair probe	Biotech	no								[stage from 1] MechRepairSpeed +0.33 | [stage from 2] MechRepairSpeed +0.66 | [stage from 3] MechRepairSpeed +1 | [stage from 4] MechRepairSpeed +1.33 | [stage from 5] MechRepairSpeed +1.66 | [stage from 6] MechRepairSpeed +2
+ResearchCommand	research command	Ideology	no								
+ResearchCommandBuff	research command	Ideology	no								ResearchSpeed +0.3
+ResurrectionComa	resurrection coma	Anomaly							10000~15000		Consciousness max 0.1
+ResurrectionPsychosis	resurrection psychosis	Core		1.00	0.01						[early from 0.10] mentalBreakMtbDays 9 | [moderate from 0.25] Consciousness -0.10, mentalBreakMtbDays 6 | [advanced from 0.40] Consciousness -0.20, mentalBreakMtbDays 3 | [severe from 0.55] Consciousness -0.30, mentalBreakMtbDays 0.5 | [total from 0.7] Consciousness -0.40, mentalBreakMtbDays 0.25 | [catatonic from 0.85] Consciousness max 0.10
+ResurrectionSickness	resurrection sickness	Core							90000~150000		Moving x0.1, Manipulation x0.1, vomitMtbDays 0.5
+RevenantHypnosis	revenant hypnosis	Anomaly									Consciousness max 0.1
+Rising	rising	Anomaly									Moving x0, Manipulation x0, Talking x0, Consciousness max 0.1, painFactor 0
+ScanningSickness	Scanning sickness	Biotech			-1						Consciousness x0.75, Moving x0.75, Manipulation x0.75, vomitMtbDays 1.5
+Scaria	scaria	Core									
+ScariaInfection	scaria infection	Core		-1	0.84	0.6441	-0.53	12			[minor] MentalBreakThreshold +0.02, painOffset 0.05 | [major from 0.33] MentalBreakThreshold +0.04, painOffset 0.08 | [extreme from 0.78] MentalBreakThreshold +0.08, painOffset 0.12
+Scarification	scarification	Ideology									
+SensoryMechanites	sensory mechanites	Core			0.25		-1.0	48	900000~1800000		[mild pain] RestFallRateFactor +0.7, Sight +0.5, Hearing +0.5, Talking +0.5, Manipulation +0.3, painOffset 0.2 | [intense pain from 0.5] RestFallRateFactor +1, Sight +0.5, Hearing +0.5, Talking +0.5, Manipulation +0.3, painOffset 0.6
+SentienceCatalyst	sentience catalyst	Odyssey	no								Wildness -0.25, Consciousness +0.1
+Shambler	shambler	Anomaly							252000~288000		ComfyTemperatureMin -60, ComfyTemperatureMax +30, MinimumContainmentStrength +25, ToxicResistance +1, MeleeCooldownFactor x1.5, PsychicSensitivity x0, Talking x0, Consciousness x0.7, painFactor 0, naturalHealingFactor 0
+ShamblerCorpse	shambler corpse	Anomaly									
+ShardHolder	shard holder	Anomaly	no								
+SleepSuppression	sleep suppression	Anomaly	no								[mild from 0.1] RestFallRateFactor x0.5 | [moderate from 0.35] RestFallRateFactor x0.15 | [extreme from 0.65] RestFallRateFactor x0
+SleepingSickness	sleeping sickness	Core		1	0.12	0.10	-0.07	32			[minor] Consciousness -0.02, Manipulation -0.02, painOffset 0.02 | [minor from 0.4375] Consciousness -0.04, Manipulation -0.04, painOffset 0.03 | [major from 0.625] Consciousness -0.15, Manipulation -0.06, painOffset 0.05, vomitMtbDays 3.5 | [extreme from 0.875] Consciousness -0.2, Manipulation -0.2, painOffset 0.1, vomitMtbDays 1.75, lifeThreatening true | [extreme from 0.9375] Consciousness max 0.1, Manipulation -0.2, painOffset 0.15, vomitMtbDays 1, lifeThreatening true
+SmokeleafAddiction	smokeleaf dependence	Core			-0.0333						[withdrawal] Consciousness -0.20, Moving -0.15
+SmokeleafHigh	stoned on smokeleaf	Core	no		-1.0						Consciousness -0.3, Moving -0.1, painOffset -0.2, hungerRateFactorOffset 0.3
+SmokeleafTolerance	smokeleaf tolerance	Core	no		-0.015						
+SpeedBoost	psychic speed	Royalty	no								Moving +0.15
+Sterilized	sterilized	Core									Fertility x0
+Stillborn	stillborn	Biotech		0.0							
+ThrumboRoar	thrumbo roar	Odyssey									Consciousness x0.9, Manipulation x0.8, Moving x0.7, Hearing x0.25
+TortureCrown	torture crown	Ideology	no								painOffset 0.05
+ToxGasExposure	tox gas	Biotech									[mild from 1] Sight -0.1, Breathing -0.15, painOffset 0.1 | [moderate from 2] Sight -0.25, Breathing -0.30, painOffset 0.15 | [severe from 3] Sight -0.40, Breathing -0.60, painOffset 0.25
+ToxicBuildup	toxic buildup	Core		1	-0.08						[initial from 0.04] Consciousness -0.05 | [minor from 0.2] Consciousness -0.10 | [moderate from 0.40] Consciousness -0.15, vomitMtbDays 5 | [serious from 0.60] Consciousness -0.25, vomitMtbDays 1 | [extreme from 0.80] Consciousness max 0.10, Consciousness -0.25, vomitMtbDays 0.5
+TraumaSavant	trauma savant	Core									Talking max 0, Hearing max 0, Manipulation +0.5
+TubalLigation	tubal ligation	Biotech									Fertility x0
+VacuumExposure	vacuum exposure	Odyssey		1							[initial from 0.15] Consciousness -0.05, painOffset 0.05 | [mild from 0.3] Consciousness -0.10, painOffset 0.08 | [moderate from 0.5] Consciousness -0.20, painOffset 0.10 | [extreme from 0.85] Consciousness max 0.10, painOffset 0.20
+Vasectomy	vasectomy	Biotech									Fertility x0
+VatGrowing	vat growing	Biotech	no								
+VatLearning	vat learning	Biotech	no		0.33						
+VoidShock	void shock	Anomaly									Consciousness x0.1
+VoidTouched	void touched	Anomaly	no								StudyEfficiency x2, PsychicSensitivity x2, regeneration 100
+Voidsight	voidsight	Anomaly	no						900000		StudyEfficiency x1.25, PsychicSensitivity x1.25
+VolcanicAsh	volcanic ash	Odyssey							50		Breathing -0.1
+WakeUpAddiction	wake-up addiction	Core			-0.045						[withdrawal] RestFallRateFactor +0.3, Consciousness -0.30, Manipulation -0.25, Moving -0.20, socialFightChanceFactor 2.0
+WakeUpHigh	high on wake-up	Core	no		-1.5						WorkSpeedGlobal +0.5, MeditationFocusGain +0.2, RestFallRateFactor x0.8, Consciousness +0.1, Moving +0.1
+WakeUpTolerance	wake-up tolerance	Core	no		-0.015						
+WarTrumpet	war trumpet	Odyssey									Manipulation x0.85, Moving x0.75, Hearing x0.5
+WorkDrive	work drive	Ideology	no								WorkSpeedGlobal +0.5
+WorkFocus	work focus	Ideology	no						60000~60000		WorkSpeedGlobal +0.2
+WoundInfection	infection	Core		1	0.84	0.6441	-0.53	12			[minor] painOffset 0.05 | [major from 0.33] painOffset 0.08 | [extreme from 0.78] Consciousness -0.05, painOffset 0.12, lifeThreatening true | [extreme from 0.87] Consciousness max 0.1, Breathing -0.05, painOffset 0.85, lifeThreatening true
+XenogermLossShock	gene loss shock	Biotech							120000		Consciousness -0.05, BloodFiltration -0.15, painOffset 0.05
+XenogermReplicating	genes regrowing	Biotech							6000000~8400000		[stage from 2] Consciousness max 0, lifeThreatening true
+XenogerminationComa	xenogermination coma	Biotech							120000		Consciousness max 0.1
+YayoHigh	high on yayo	Core	no		-1.5						RestFallRateFactor x0.33, Moving +0.15, painFactor 0.5

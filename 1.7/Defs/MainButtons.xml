@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>ColonyLinkChat</defName>
+    <label>chat</label>
+    <description>Talk to your AI assistant without leaving the game.</description>
+    <workerClass>ColonyLink.ChatButton</workerClass>
+    <order>95</order>
+    <validWithoutMap>true</validWithoutMap>
+  </MainButtonDef>
+</Defs>

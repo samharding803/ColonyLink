@@ -1,0 +1,63 @@
+defName	label	dlc	damage	armorPen	burst	warmup	cooldown	range	rawDPS	accTouch	accShort	accMed	accLong	stopping	mass	cost	bench	skill	research	value
+Bow_Great	greatbow	Core	17	0.15	1	2.0	1.5	29.9	4.9	0.65	0.85	0.75	0.50	1.5	3.0	WoodLog 60	ElectricSmithy/FueledSmithy/CraftingSpot	Crafting 6	Greatbow	
+Bow_Great_Unique	unique greatbow	Odyssey	17	0.15	1	2.0	1.5	29.9	4.9	0.65	0.85	0.75	0.50	1.5	3.0	WoodLog 60				
+Bow_Recurve	recurve bow	Core	14		1	1.45	1.65	25.9	4.5	0.70	0.78	0.65	0.35	1	1.3	WoodLog 40	ElectricSmithy/FueledSmithy/CraftingSpot	Crafting 5	RecurveBow	
+Bow_Short	short bow	Core	11		1	1.35	1.65	22.9	3.7	0.75	0.65	0.45	0.25		0.8	WoodLog 30	ElectricSmithy/FueledSmithy/CraftingSpot	Crafting 2		
+Flamebow	flamebow	Biotech	6		1	1.35	1.65	22.9	2.0	0.75	0.65	0.45	0.25		0.8		ElectricSmithy/FueledSmithy			45
+Gun_AncientArmoredTurret	ancient defender turret gun	Odyssey	8		3	0.0	5.8	36.9	3.7	0.77	0.70	0.45	0.24		5					
+Gun_AssaultRifle	assault rifle	Core	11		3	1.0	1.7	30.9	10.9	0.60	0.70	0.65	0.55		3.5	Steel 60, ComponentIndustrial 7	TableMachining	Crafting 6	PrecisionRifling	
+Gun_AssaultRifle_Unique	unique assault rifle	Odyssey	11		3	1.0	1.7	30.9	10.9	0.60	0.70	0.65	0.55		3.5	Steel 60, ComponentIndustrial 7				
+Gun_AutocannonTurret	autocannon	Core	27		3	0.0	3.5	32.9	19.9	0.28	0.72	0.66	0.5		40					
+Gun_Autopistol	autopistol	Core	10		1	0.3	1.0	25.9	7.7	0.80	0.70	0.40	0.30		1.2	Steel 30, ComponentIndustrial 2	TableMachining	Crafting 4	BlowbackOperation	
+Gun_BeamRepeater	beam repeater	Odyssey	5	0.5	30	4.0	3.0	21.9	12.7	0.65	0.72	0.65	0.6		10	Plasteel 40, Steel 30, ComponentSpacer 3	FabricationBench	Crafting 8	BeamWeapons	
+Gun_BeamRepeater_Unique	unique beam repeater	Odyssey	5	0.5	30	4.0	3.0	21.9	12.7	0.65	0.72	0.65	0.6		10	Plasteel 40, Steel 30, ComponentSpacer 3				
+Gun_BoltActionRifle	bolt-action rifle	Core	18		1	1.7	1.5	36.9	5.6	0.65	0.80	0.90	0.80	1.5	3.5	Steel 60, ComponentIndustrial 3	TableMachining	Crafting 5	Gunsmithing	
+Gun_BoltActionRifle_Unique	unique bolt-action rifle	Odyssey	18		1	1.7	1.5	36.9	5.6	0.65	0.80	0.90	0.80	1.5	3.5	Steel 60, ComponentIndustrial 3				
+Gun_ChainShotgun	chain shotgun	Core	18	0.14	3	1.2	1.35	12.9	18.7	0.57	0.64	0.55	0.45	3	4.5	Steel 70, ComponentIndustrial 5	TableMachining	Crafting 6	GasOperation	
+Gun_ChainShotgun_Unique	unique chain shotgun	Odyssey	18	0.14	3	1.2	1.35	12.9	18.7	0.57	0.64	0.55	0.45	3	4.5	Steel 70, ComponentIndustrial 5				
+Gun_ChargeBlasterHeavy	heavy charge blaster	Core	15		24	1.25	7.4	26.9	34.1	0.18	0.26	0.26	0.18		22					1400
+Gun_ChargeBlasterTurret	charge blaster turret	Biotech	15		1	0.0	0.0	44.9		0.60	0.80	0.90	0.85		2.6					
+Gun_ChargeLance	charge lance	Core	30		1	1.7	2.7	32.9	6.8	0.65	0.85	0.85	0.75	1.5	8	Plasteel 60, ComponentSpacer 3	FabricationBench	Crafting 9	ChargedShot	
+Gun_ChargeLance_Unique	unique charge lance	Odyssey	30		1	1.7	2.7	32.9	6.8	0.65	0.85	0.85	0.75	1.5	8	Plasteel 60, ComponentSpacer 3				
+Gun_ChargeRifle	charge rifle	Core	16	0.35	3	1.0	2.0	27.9	14.1	0.55	0.64	0.55	0.45		4.6	Plasteel 50, ComponentSpacer 2	FabricationBench	Crafting 7	ChargedShot	
+Gun_ChargeRifle_Unique	unique charge rifle	Odyssey	16	0.35	3	1.0	2.0	27.9	14.1	0.55	0.64	0.55	0.45		4.6	Plasteel 50, ComponentSpacer 2				
+Gun_DoomsdayRocket	doomsday rocket launcher	Core			1	4.5	4.5	35.9							8					1000
+Gun_EmpLauncher	EMP launcher	Core			1	3.5	3.5	23.9							3.4	Steel 75, ComponentIndustrial 8	TableMachining	Crafting 4	MicroelectronicsBasics	
+Gun_HeavySMG	heavy SMG	Core	12		3	0.9	1.65	22.9	12.3	0.85	0.65	0.35	0.20		3.5	Steel 75, ComponentIndustrial 4	TableMachining	Crafting 5	GasOperation	
+Gun_HeavySMG_Unique	unique heavy SMG	Odyssey	12		3	0.9	1.65	22.9	12.3	0.85	0.65	0.35	0.20		3.5	Steel 75, ComponentIndustrial 4				
+Gun_HellcatRifle	hellcat rifle	Anomaly	10		3	1.1	1.7	26.9	9.6	0.60	0.70	0.65	0.55		3.5	Steel 60, Bioferrite 20, ComponentIndustrial 7	BioferriteShaper	Crafting 6	BioferriteIgnition	
+Gun_HellcatRifle_Unique	unique hellcat rifle	Odyssey	10		3	1.1	1.7	26.9	9.6	0.60	0.70	0.65	0.55		3.5	Steel 60, Bioferrite 20, ComponentIndustrial 7				
+Gun_HellsphereCannon	hellsphere cannon	Biotech			1	7.5	6.0	18.9		1	1	1	1		20					1400
+Gun_IncendiaryLauncher	incendiary launcher	Core			1	3.5	3.5	23.9							3.4	Steel 75, ComponentIndustrial 4	TableMachining	Crafting 4	Gunsmithing	
+Gun_InfernoCannon	inferno cannon	Core			1	1.25	8.4	26.9							18					1400
+Gun_LMG	LMG	Core	12		6	1.8	1.6	25.9	18.1	0.40	0.48	0.35	0.26	1	8.5	Steel 75, ComponentIndustrial 5	TableMachining	Crafting 6	GasOperation	
+Gun_LMG_Unique	unique LMG	Odyssey	12		6	1.8	1.6	25.9	18.1	0.40	0.48	0.35	0.26	1	8.5	Steel 75, ComponentIndustrial 5				
+Gun_MachinePistol	machine pistol	Core	6		3	0.5	0.9	19.9	11.0	0.90	0.65	0.35	0.15		2.5	Steel 45, ComponentIndustrial 3	TableMachining	Crafting 4	BlowbackOperation	
+Gun_MiniShotgun	mini-shotgun	Biotech	10	0.12	1	1.2	1.7	12.9	3.4	0.80	0.87	0.7	0.55	2.5	1.5					1000
+Gun_MiniTurret	mini-turret gun	Core	12		2	0.0	4.8	28.9	4.9	0.77	0.70	0.45	0.24		5					
+Gun_Minigun	minigun	Core	10		25	2.5	1.5	30.9	41.7	0.2	0.25	0.25	0.18		10	Steel 160, ComponentIndustrial 20	TableMachining	Crafting 7	MultibarrelWeapons	
+Gun_Minigun_Unique	unique minigun	Odyssey	10		25	2.5	1.5	30.9	41.7	0.2	0.25	0.25	0.18		10	Steel 160, ComponentIndustrial 20				
+Gun_Needle	needle gun	Core	15	0.35	1	2.5	2.1	44.9	3.3	0.60	0.80	0.90	0.85	1.5	2.6					1400
+Gun_NeedleLauncher	needle launcher	Biotech	15	0.35	1	2.5	2.1	24.9	3.3	0.60	0.80	0.90	0.85	1.5	2.6					1400
+Gun_PumpShotgun	pump shotgun	Core	18	0.14	1	0.9	1.25	15.9	8.4	0.80	0.87	0.77	0.64	3	3.4	Steel 60, ComponentIndustrial 3	TableMachining	Crafting 5	Gunsmithing	
+Gun_Revolver	revolver	Core	12		1	0.3	1.6	25.9	6.3	0.80	0.75	0.55	0.40	1	1.4	Steel 30, ComponentIndustrial 2	TableMachining	Crafting 3	Gunsmithing	
+Gun_Revolver_Unique	unique revolver	Odyssey	12		1	0.3	1.6	25.9	6.3	0.80	0.75	0.55	0.40	1	1.4	Steel 30, ComponentIndustrial 2				
+Gun_RocketswarmLauncher	rocketswarm tube	Core	24		12	0.0	3.5	29.9	54.0	0.28	0.72	0.66	0.5		40					
+Gun_Scattergun	scattergun	Odyssey	13	0.15	1	0.55	2.0	19.9	5.1	0.80	0.87	0.72	0.6	2.5	1.5					1000
+Gun_Slugthrower	slugthrower	Biotech	12		1	0.3	4.0	19.9	2.8	0.20	0.30	0.40	0.95		1.5					1000
+Gun_SmokeLauncher	smoke launcher	Core			1	3.5	4.5	23.9							3.4	Steel 75, ComponentIndustrial 4	TableMachining	Crafting 4	Gunsmithing	
+Gun_SniperRifle	sniper rifle	Core	25		1	3.5	1.5	44.9	5.0	0.50	0.70	0.88	0.90	1.5	4	Steel 60, ComponentIndustrial 8	TableMachining	Crafting 7	PrecisionRifling	
+Gun_SniperRifle_Unique	unique sniper rifle	Odyssey	25		1	3.5	1.5	44.9	5.0	0.50	0.70	0.88	0.90	1.5	4	Steel 60, ComponentIndustrial 8				
+Gun_Spiner	spiner	Biotech	12		1	0.3	1.8	6.9	5.7	0.20	0.30	0.40	0.95		1					500
+Gun_TacticalTurret	tactical turret gun	Anomaly	12		2	0.0	4.8	19.9	4.9	0.77	0.70	0.45	0.24		5					
+Gun_ToxbombLauncher	toxbomb launcher	Biotech			1	3.5	4.5	23.9							3.4	Steel 75, ComponentIndustrial 4	TableMachining	Crafting 4	ToxGas	
+Gun_ToxicNeedle	toxic needle gun	Biotech	25	0.35	1	2.35	2.1	44.9	5.6	0.60	0.80	0.90	0.92	1.5	2.6					1400
+Gun_TripleRocket	triple rocket launcher	Core			3	4.5	4.5	35.9							7					1000
+Gun_TurretFoam	foam sprayer	Core	9999	0.8	41	0.0	0.1	19.9	286017.9	1	1	1	1	1	5					
+Gun_TurretSniper	uranium slug cannon	Core	55		1	0.0	3.2	45.9	17.2	0.22	0.33	0.44	0.95		40					
+NerveSpiker	nerve spiker	Anomaly	11		1	1.45	1.65	29.9	3.5	0.70	0.78	0.65	0.35		1.3	Bioferrite 40	CraftingSpot/BioferriteShaper	Crafting 3	BioferriteExtraction	
+Pila	pila	Core	25	0.10	1	4.0	2.5	18.9	3.8	0.80	0.71	0.50	0.32	2.5	4	WoodLog 70	ElectricSmithy/FueledSmithy	Crafting 3		
+Weapon_GrenadeEMP	EMP grenades	Core			1	1.5	2.66	12.9							1	Steel 20, ComponentIndustrial 6	TableMachining		MicroelectronicsBasics	
+Weapon_GrenadeFrag	frag grenades	Core			1	1.5	2.66	12.9							1	Steel 20, Chemfuel 80	TableMachining		Machining	
+Weapon_GrenadeMolotov	molotov cocktails	Core			1	1.5	2.66	12.9							1	Cloth 25, Chemfuel 80	TableMachining		Machining	
+Weapon_GrenadeTox	tox grenades	Biotech			1	1.5	2.66	12.9							1	Steel 20, ComponentIndustrial 6	TableMachining		ToxGas	

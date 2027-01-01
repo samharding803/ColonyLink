@@ -1,0 +1,191 @@
+defName	label	dlc	ingredients	products	work	skill	bench	research
+AdministerMechSerumHealer	administer healer mech serum	Core	1 of MechSerumHealer		600			
+Agrihand	gestate agrihand	Biotech	50 of Steel; 1 of SubcoreBasic	Mech_Agrihand 1	1800			BasicMechtech
+Anesthetize	anesthetize	Core	1 of Medicine		0			
+BlissLobotomy	bliss lobotomy	Anomaly	2 of Medicine; 30 of Bioferrite		1200	Medicine 4		BlissLobotomy
+BloodTransfusion	blood transfusion	Biotech	of HemogenPack		800			
+BurnApparel	burn apparel	Core	1 of Apparel		60			
+BurnDrugs	burn drugs	Core	1 of Drugs		60			
+BurnWeapon	burn weapon	Core	1 of Weapons		60			
+ButcherCorpseFlesh	butcher creature	Core	1 of Corpses		450			
+ButcherCorpseMechanoid	shred mechanoid	Core	1 of Corpses		300			
+CentipedeBlaster	gestate centipede blaster	Biotech	255 of Steel; 355 of Plasteel; 8 of ComponentIndustrial; 1 of SubcoreHigh	Mech_CentipedeBlaster 1	1800			UltraMechtech
+CentipedeBurner	gestate centipede burner	Biotech	255 of Steel; 255 of Plasteel; 8 of ComponentIndustrial; 1 of SubcoreHigh	Mech_CentipedeBurner 1	1800			HighMechtech
+CentipedeGunner	gestate centipede gunner	Biotech	255 of Steel; 255 of Plasteel; 8 of ComponentIndustrial; 1 of SubcoreHigh	Mech_CentipedeGunner 1	1800			HighMechtech
+Centurion	gestate centurion	Biotech	300 of Steel; 200 of Plasteel; 2 of ComponentSpacer; 1 of PowerfocusChip; 1 of SubcoreHigh	Mech_Centurion 1	1800			UltraMechtech
+Cleansweeper	gestate cleansweeper	Biotech	50 of Steel; 1 of SubcoreBasic	Mech_Cleansweeper 1	1800			BasicMechtech
+Constructoid	gestate constructoid	Biotech	50 of Steel; 1 of SubcoreBasic	Mech_Constructoid 1	1800			BasicMechtech
+CookMealFine	cook fine meal	Core	0.25 of MeatRaw/AnimalProductRaw; 0.25 of PlantFoodRaw	MealFine 1		Cooking 6		
+CookMealFineBulk	cook fine meal x4	Core	1.0 of MeatRaw/AnimalProductRaw; 1.0 of PlantFoodRaw	MealFine 4	1800	Cooking 6		
+CookMealFineBulk_Meat	cook carnivore fine meal x4	Core	3.0 of MeatRaw	MealFine_Meat 4	1800	Cooking 6		
+CookMealFineBulk_Veg	cook vegetarian fine meal x4	Core	3.0 of PlantFoodRaw/AnimalProductRaw	MealFine_Veg 4	1800	Cooking 6		
+CookMealFine_Meat	cook carnivore fine meal	Core	0.75 of MeatRaw	MealFine_Meat 1		Cooking 6		
+CookMealFine_Veg	cook vegetarian fine meal	Core	0.75 of PlantFoodRaw/AnimalProductRaw	MealFine_Veg 1		Cooking 6		
+CookMealLavish	cook lavish meal	Core	0.5 of MeatRaw/AnimalProductRaw; 0.5 of PlantFoodRaw	MealLavish 1		Cooking 8		
+CookMealLavishBulk	cook lavish meal x4	Core	2.0 of MeatRaw/AnimalProductRaw; 2.0 of PlantFoodRaw	MealLavish 4	3200	Cooking 8		
+CookMealLavishBulk_Meat	cook carnivore lavish meal x4	Core	5.0 of MeatRaw	MealLavish_Meat 4	3200	Cooking 8		
+CookMealLavishBulk_Veg	cook vegetarian lavish meal x4	Core	5.0 of PlantFoodRaw/AnimalProductRaw	MealLavish_Veg 4	3200	Cooking 8		
+CookMealLavish_Meat	cook carnivore lavish meal	Core	1.25 of MeatRaw	MealLavish_Meat 1		Cooking 8		
+CookMealLavish_Veg	cook vegetarian lavish meal	Core	1.25 of PlantFoodRaw/AnimalProductRaw	MealLavish_Veg 1		Cooking 8		
+CookMealSimple	cook simple meal	Core	0.5 of FoodRaw	MealSimple 1				
+CookMealSimpleBulk	cook simple meal x4	Core	2.0 of FoodRaw	MealSimple 4	1200			
+CookMealSurvival	cook packaged survival meal	Core	0.30 of MeatRaw/AnimalProductRaw; 0.30 of PlantFoodRaw	MealSurvivalPack 1		Cooking 8		PackagedSurvivalMeal
+CookMealSurvivalBulk	cook packaged survival meal x4	Core	1.20 of MeatRaw/AnimalProductRaw; 1.20 of PlantFoodRaw	MealSurvivalPack 4	1440	Cooking 8		PackagedSurvivalMeal
+CremateCorpse	cremate corpse	Core	1 of Corpses		180			
+CureAbasia	anti-abasia mechanite infusion	Royalty	10 of MedicineUltratech		2000	Medicine 5		
+CureBloodRot	cure blood rot	Royalty	10 of MedicineUltratech		2000	Medicine 5		
+CureScaria	cure scaria	Core	3 of Medicine		4500	Medicine 8		
+Cyclops	gestate cyclops	Odyssey	120 of Steel; 40 of Plasteel; 5 of ComponentIndustrial; 1 of SubcoreRegular	Mech_Cyclops 1	1800		LargeMechGestator	StandardMechtech
+DestroyApparel	destroy apparel	Core	1 of Apparel		400			
+DestroyWeapon	destroy weapon	Core	1 of Weapons		400			
+Diabolus	gestate diabolus	Biotech	300 of Steel; 300 of Plasteel; 2 of SignalChip; 1 of SubcoreHigh	Mech_Diabolus 1	1800			HighMechtech
+Euthanize	euthanize by cut	Core	1 of Medicine		500			
+ExciseCarcinoma	excise carcinoma	Core	4 of Medicine		4500	Medicine 10		
+ExtractBioferrite	incubate bioferrite	Anomaly	1 of Corpses	Bioferrite 15	500			
+ExtractHemogenPack	extract hemogen pack	Biotech			500			
+ExtractMetalFromSlag	smelt metal from slag	Core	1 of ChunkSlagSteel/ChunkMechanoidSlag	Steel 15	400			
+ExtractOvum	extract ovum for IVF	Biotech	1 of Medicine		500			FertilityProcedures
+Fabricor	gestate fabricor	Biotech	100 of Steel; 1 of SubcoreHigh	Mech_Fabricor 1	1800			HighMechtech
+GhoulInfusion	ghoul infusion	Anomaly	1 of Shard; 30 of Bioferrite		2000	Medicine 4		GhoulInfusion
+ImplantEmbryo	implant embryo	Biotech	1 of Medicine		500			FertilityProcedures
+ImplantIUD	implant IUD	Biotech	1 of Medicine		500			FertilityProcedures
+ImplantXenogerm	implant xenogerm	Biotech	4 of Medicine		2000			
+InstallAdrenalHeart	install adrenal heart	Anomaly	1 of AdrenalHeart		2500	Medicine 4	Human/CreepJoiner	
+InstallAestheticNose	install aesthetic nose	Royalty	2 of Medicine; 1 of AestheticNose		2500	Medicine 5	Human/CreepJoiner	
+InstallAestheticShaper	install aesthetic shaper	Royalty	2 of Medicine; 1 of AestheticShaper		2500	Medicine 5	Human/CreepJoiner	
+InstallArchotechArm	install archotech arm	Core	2 of Medicine; 1 of ArchotechArm		2500	Medicine 5	Human/CreepJoiner	
+InstallArchotechEye	install archotech eye	Core	2 of Medicine; 1 of ArchotechEye		2500	Medicine 5	Human/CreepJoiner	
+InstallArchotechLeg	install archotech leg	Core	2 of Medicine; 1 of ArchotechLeg		2500	Medicine 5	Human/CreepJoiner	
+InstallArmorskinGland	install armorskin gland	Royalty	2 of Medicine; 1 of ArmorskinGland		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicArm	install bionic arm	Core	2 of Medicine; 1 of BionicArm		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicEar	install bionic ear	Core	2 of Medicine; 1 of BionicEar		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicEye	install bionic eye	Core	2 of Medicine; 1 of BionicEye		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicHeart	install bionic heart	Core	2 of Medicine; 1 of BionicHeart		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicJaw	Install bionic jaw	Core	2 of Medicine; 1 of BionicJaw		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicLeg	install bionic leg	Core	2 of Medicine; 1 of BionicLeg		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicSpine	install bionic spine	Core	2 of Medicine; 1 of BionicSpine		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicStomach	install bionic stomach	Core	2 of Medicine; 1 of BionicStomach		2500	Medicine 5	Human/CreepJoiner	
+InstallBionicTongue	install bionic tongue	Core	2 of Medicine; 1 of BionicTongue		2500	Medicine 5	Human/CreepJoiner	
+InstallBloodWarmer	install blood warmer	Odyssey	1 of BloodWarmer		2500		Human/CreepJoiner	
+InstallCircadianAssistant	install circadian assistant	Royalty	2 of Medicine; 1 of CircadianAssistant		2500	Medicine 5	Human/CreepJoiner	
+InstallCircadianHalfCycler	install circadian half-cycler	Royalty	2 of Medicine; 1 of CircadianHalfCycler		2500	Medicine 5	Human/CreepJoiner	
+InstallCoagulator	install coagulator	Royalty	2 of Medicine; 1 of Coagulator		2500	Medicine 5	Human/CreepJoiner	
+InstallCochlearImplant	install cochlear implant	Core	2 of Medicine; 1 of CochlearImplant		2500	Medicine 4	Human/CreepJoiner	
+InstallCorrosiveHeart	install corrosive heart	Anomaly	1 of CorrosiveHeart		2500	Medicine 4	Human/CreepJoiner	
+InstallDeathAcidifier	install death acidifier	Core	2 of Medicine; 1 of DeathAcidifier		2500	Medicine 5	Human/CreepJoiner	
+InstallDenture	install denture	Core	2 of Medicine		1500	Medicine 3	Human/CreepJoiner	
+InstallDetoxifierKidney	install detoxifier kidney	Biotech	2 of Medicine; 1 of DetoxifierKidney		2500	Medicine 5	Human/CreepJoiner	
+InstallDetoxifierLung	install detoxifier lung	Biotech	2 of Medicine; 1 of DetoxifierLung		2500	Medicine 5	Human/CreepJoiner	
+InstallDetoxifierStomach	install sterilizing stomach	Royalty	2 of Medicine; 1 of DetoxifierStomach		2500	Medicine 5	Human/CreepJoiner	
+InstallDrillArm	install drill arm	Royalty	2 of Medicine; 1 of DrillArm		2500	Medicine 4	Human/CreepJoiner	
+InstallElbowBlade	install elbow blade	Royalty	2 of Medicine; 1 of ElbowBlade		2500	Medicine 5	Human/CreepJoiner	
+InstallFieldHand	install field hand	Royalty	2 of Medicine; 1 of FieldHand		2500	Medicine 4	Human/CreepJoiner	
+InstallGastroAnalyzer	install gastro-analyzer	Royalty	2 of Medicine; 1 of GastroAnalyzer		2500	Medicine 5	Human/CreepJoiner	
+InstallGhoulBarbs	install ghoul barbs	Anomaly	1 of GhoulBarbs		2500		Human/CreepJoiner	
+InstallGhoulPlating	install ghoul plating	Anomaly	1 of GhoulPlating		2500		Human/CreepJoiner	
+InstallHandTalon	install hand talon	Royalty	2 of Medicine; 1 of HandTalon		2500	Medicine 5	Human/CreepJoiner	
+InstallHealingEnhancer	install healing enhancer	Royalty	2 of Medicine; 1 of HealingEnhancer		2500	Medicine 5	Human/CreepJoiner	
+InstallImmunoenhancer	install immunoenhancer	Royalty	2 of Medicine; 1 of Immunoenhancer		2500	Medicine 5	Human/CreepJoiner	
+InstallJoywire	install joywire	Core	2 of Medicine; 1 of Joywire		2500	Medicine 5	Human/CreepJoiner	
+InstallKneeSpike	install knee spike	Royalty	2 of Medicine; 1 of KneeSpike		2500	Medicine 5	Human/CreepJoiner	
+InstallLearningAssistant	install learning assistant	Royalty	2 of Medicine; 1 of LearningAssistant		2500	Medicine 5	Human/CreepJoiner	
+InstallLoveEnhancer	install love enhancer	Royalty	2 of Medicine; 1 of LoveEnhancer		2500	Medicine 5	Human/CreepJoiner	
+InstallMetalbloodHeart	install metalblood heart	Anomaly	1 of MetalbloodHeart		2500	Medicine 4	Human/CreepJoiner	
+InstallMindscrew	install mindscrew	Royalty	2 of Medicine; 1 of Mindscrew		2500	Medicine 5	Human/CreepJoiner	
+InstallNaturalHeart	install heart	Core	2 of Medicine; 1 of Heart		2500	Medicine 8	Human/CreepJoiner	
+InstallNaturalKidney	install kidney	Core	2 of Medicine; 1 of Kidney		2500	Medicine 5	Human/CreepJoiner	
+InstallNaturalLiver	install liver	Core	2 of Medicine; 1 of Liver		2500	Medicine 5	Human/CreepJoiner	
+InstallNaturalLung	install lung	Core	2 of Medicine; 1 of Lung		2500	Medicine 5	Human/CreepJoiner	
+InstallNeurocalculator	install neurocalculator	Royalty	2 of Medicine; 1 of Neurocalculator		2500	Medicine 5	Human/CreepJoiner	
+InstallNuclearStomach	install nuclear stomach	Royalty	2 of Medicine; 1 of NuclearStomach		2500	Medicine 5	Human/CreepJoiner	
+InstallPainstopper	install painstopper	Core	2 of Medicine; 1 of Painstopper		2500	Medicine 5	Human/CreepJoiner	
+InstallPegLeg	install peg leg	Core	2 of Medicine; 1 of WoodLog		1500	Medicine 3	Human/CreepJoiner	
+InstallPilotAssistant	install pilot assistant	Odyssey	2 of Medicine; 1 of PilotAssistant		2500	Medicine 5	Human/CreepJoiner	
+InstallPowerClaw	install power claw	Core	2 of Medicine; 1 of PowerClaw		2500	Medicine 4	Human/CreepJoiner	
+InstallPsychicHarmonizer	install psychic harmonizer	Royalty	2 of Medicine; 1 of PsychicHarmonizer		2500	Medicine 5	Human/CreepJoiner	
+InstallPsychicReader	install psychic reader	Royalty	2 of Medicine; 1 of PsychicReader		2500	Medicine 5	Human/CreepJoiner	
+InstallPsychicSensitizer	install psychic sensitizer	Royalty	2 of Medicine; 1 of PsychicSensitizer		2500	Medicine 5	Human/CreepJoiner	
+InstallReprocessorStomach	install reprocessor stomach	Royalty	2 of Medicine; 1 of ReprocessorStomach		2500	Medicine 5	Human/CreepJoiner	
+InstallRevenantVertebrae	install revenant vertebrae	Anomaly	2 of Medicine; 1 of RevenantVertebrae		2500	Medicine 5	Human/CreepJoiner	
+InstallSimpleProstheticArm	install prosthetic arm	Core	2 of Medicine; 1 of SimpleProstheticArm		2500	Medicine 4	Human/CreepJoiner	
+InstallSimpleProstheticHeart	install prosthetic heart	Core	2 of Medicine; 1 of SimpleProstheticHeart		2500	Medicine 4	Human/CreepJoiner	
+InstallSimpleProstheticLeg	install prosthetic leg	Core	2 of Medicine; 1 of SimpleProstheticLeg		2500	Medicine 4	Human/CreepJoiner	
+InstallStoneskinGland	install stoneskin gland	Royalty	2 of Medicine; 1 of StoneskinGland		2500	Medicine 5	Human/CreepJoiner	
+InstallToughskinGland	install toughskin gland	Royalty	2 of Medicine; 1 of ToughskinGland		2500	Medicine 5	Human/CreepJoiner	
+InstallVacskinGland	install vacskin gland	Odyssey	2 of Medicine; 1 of VacskinGland		2500	Medicine 5	Human/CreepJoiner	
+InstallVenomFangs	install venom fangs	Royalty	2 of Medicine; 1 of VenomFangs		2500	Medicine 5	Human/CreepJoiner	
+InstallVenomTalon	install venom talon	Royalty	2 of Medicine; 1 of VenomTalon		2500	Medicine 5	Human/CreepJoiner	
+InstallWoodenFoot	install wooden foot	Core	2 of Medicine; 1 of WoodLog		1000	Medicine 3	Human/CreepJoiner	
+InstallWoodenHand	install wooden hand	Core	2 of Medicine; 1 of WoodLog		1500	Medicine 3	Human/CreepJoiner	
+Lancer	gestate lancer	Biotech	75 of Steel; 75 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	Mech_Lancer 1	1800			HighMechtech
+Legionary	gestate legionary	Biotech	100 of Plasteel; 6 of ComponentIndustrial; 1 of SubcoreHigh	Mech_Legionary 1	1800			UltraMechtech
+Lifter	gestate lifter	Biotech	50 of Steel; 1 of SubcoreBasic	Mech_Lifter 1	1800			BasicMechtech
+Make_BabyFood	make baby food	Biotech	0.25 of PlantFoodRaw/AnimalProductRaw	BabyFood 10	450			
+Make_BabyFoodBulk	make baby food x4	Biotech	1.00 of PlantFoodRaw/AnimalProductRaw	BabyFood 40	1800			
+Make_BeamGraser	make beam graser	Odyssey	30 of Plasteel; 30 of Steel; 4 of ComponentSpacer	Gun_BeamGraser 1		Crafting 8	FabricationBench	BeamWeapons
+Make_ChemfuelFromOrganics	make chemfuel from organics	Core	3.5 of Foods/PlantMatter	Chemfuel 35	2500			
+Make_ChemfuelFromWood	make chemfuel from wood	Core	70 of WoodLog	Chemfuel 35	2000			
+Make_ComponentIndustrial	make component	Core	12 of Steel	ComponentIndustrial 1	5000	Crafting 8		
+Make_ComponentSpacer	make advanced component	Core	1 of ComponentIndustrial; 20 of Steel; 10 of Plasteel; 0.3 of Gold	ComponentSpacer 1	10000	Crafting 8		AdvancedFabrication
+Make_Kibble	make kibble	Core	1 of MeatRaw/AnimalProductRaw; 1 of Hay/PlantFoodRaw	Kibble 50	450			
+Make_Patchleather	make patchleather	Core	50 of Leathers	Leather_Patch 50	900		ElectricTailoringBench/HandTailoringBench	
+Make_Pemmican	make pemmican	Core	0.25 of MeatRaw; 0.25 of PlantFoodRaw	Pemmican 16	700			Pemmican
+Make_PemmicanBulk	make pemmican x4	Core	1.0 of MeatRaw; 1.0 of PlantFoodRaw	Pemmican 64	2800			Pemmican
+Make_StoneBlocksAny	make any stone blocks	Core	1 of StoneChunks		1600		TableStonecutter	
+Make_StoneBlocksGranite	make granite blocks	Core	1 of ChunkGranite	BlocksGranite 20	1600		TableStonecutter	
+Make_StoneBlocksLimestone	make limestone blocks	Core	1 of ChunkLimestone	BlocksLimestone 20	1600		TableStonecutter	
+Make_StoneBlocksMarble	make marble blocks	Core	1 of ChunkMarble	BlocksMarble 20	1600		TableStonecutter	
+Make_StoneBlocksSandstone	make sandstone blocks	Core	1 of ChunkSandstone	BlocksSandstone 20	1600		TableStonecutter	
+Make_StoneBlocksSlate	make slate blocks	Core	1 of ChunkSlate	BlocksSlate 20	1600		TableStonecutter	
+Make_StoneBlocksVacstone	make vacstone blocks	Odyssey	1 of ChunkVacstone	BlocksVacstone 20	1600		TableStonecutter	
+Make_Wort	make wort	Core	25 of RawHops	Wort 5	1000			
+Militor	gestate militor	Biotech	50 of Steel; 1 of SubcoreBasic	Mech_Militor 1	1800			BasicMechtech
+Paramedic	gestate paramedic	Biotech	100 of Steel; 1 of SubcoreHigh	Mech_Paramedic 1	1800			HighMechtech
+Pikeman	gestate pikeman	Biotech	100 of Steel; 40 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	Mech_Pikeman 1	1800			StandardMechtech
+RemoveAestheticNose	remove aesthetic nose	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveAestheticShaper	remove aesthetic shaper	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveArmorskinGland	remove armorskin gland	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveBodyPart	remove part	Core	1 of Medicine		2000			
+RemoveCircadianAssistant	remove circadian assistant	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveCircadianHalfCycler	remove circadian half-cycler	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveCoagulator	remove coagulator	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveElbowBlade	remove elbow blade	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveGastroAnalyzer	remove gastro-analyzer	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveHandTalon	remove hand talon	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveHealingEnhancer	remove healing enhancer	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveIUD	remove IUD	Biotech	1 of MedicineIndustrial		500			FertilityProcedures
+RemoveImmunoenhancer	remove immunoenhancer	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveKneeSpike	remove knee spike	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveLearningAssistant	remove learning assistant	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveLoveEnhancer	remove love enhancer	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveNeurocalculator	remove neurocalculator	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemovePainstopper	remove painstopper	Core	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemovePilotAssistant	remove pilot assistant	Odyssey	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemovePorcupineQuill	remove porcupine quills	Odyssey			600			
+RemovePsychicHarmonizer	remove psychic harmonizer	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemovePsychicReader	remove psychic reader	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemovePsychicSensitizer	remove psychic sensitizer	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveStoneskinGland	remove stoneskin gland	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveToughskinGland	remove toughskin gland	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveVacskinGland	remove vacskin gland	Odyssey	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveVenomFangs	remove venom fangs	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+RemoveVenomTalon	remove venom talon	Royalty	1 of Medicine		2500	Medicine 5	Human/CreepJoiner	
+ResurrectHeavyMech	resurrect heavy mechanoid	Biotech	1 of Corpses; 100 of Steel		1800			
+ResurrectLightMech	resurrect light mechanoid	Biotech	1 of Corpses; 25 of Steel		1800			
+ResurrectMediumMech	resurrect medium mechanoid	Biotech	1 of Corpses; 50 of Steel		1800			
+ResurrectUltraheavyMech	resurrect ultraheavy mechanoid	Biotech	1 of Corpses; 150 of Steel		1800			
+ReverseVasectomy	reverse vasectomy	Biotech	1 of MedicineIndustrial		500			FertilityProcedures
+Scorcher	gestate scorcher	Biotech	80 of Steel; 32 of Plasteel; 3 of ComponentIndustrial; 1 of SubcoreRegular	Mech_Scorcher 1	1800			StandardMechtech
+Scyther	gestate scyther	Biotech	75 of Steel; 75 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	Mech_Scyther 1	1800			StandardMechtech
+SmashCorpseMechanoid	smash mechanoid	Core	1 of Corpses		450			
+SmeltApparel	smelt apparel	Core	1 of Apparel		1600			
+SmeltOrDestroyThing	smelt or destroy thing	Core	1 of Weapons/Apparel		400			
+SmeltWeapon	smelt weapon	Core	1 of Weapons		1600			
+Sterilize	sterilize	Core			500	Medicine 3		
+SurgicalInspection	surgical inspection	Anomaly	2 of Medicine		2000	Medicine 3		
+TerminatePregnancy	terminate pregnancy	Biotech	2 of Medicine		1500			
+Tesseron	gestate tesseron	Biotech	110 of Plasteel; 7 of ComponentIndustrial; 1 of SubcoreHigh	Mech_Tesseron 1	1800			UltraMechtech
+TubalLigation	perform tubal ligation	Biotech	1 of Medicine		500			FertilityProcedures
+Tunneler	gestate tunneler	Biotech	150 of Steel; 75 of Plasteel; 4 of ComponentIndustrial; 1 of SubcoreRegular	Mech_Tunneler 1	1800			StandardMechtech
+Vasectomy	perform vasectomy	Biotech	1 of Medicine		500			FertilityProcedures
+Warqueen	gestate war queen	Biotech	600 of Steel; 300 of Plasteel; 3 of ComponentSpacer; 1 of NanostructuringChip; 1 of SubcoreHigh	Mech_Warqueen 1	1800			UltraMechtech
