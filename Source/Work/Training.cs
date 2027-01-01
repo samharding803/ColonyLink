@@ -16,6 +16,16 @@ namespace ColonyLink
     {
         const float XpPerTick = 0.25f, WorkPerTick = 1.7f, LeastTeardown = 20f, MostTeardown = 3000f;
 
+        internal static float Needed(SkillRecord s, int goal)
+        {
+            if (s.Level >= goal) return 0f;
+            int level = s.Level - s.Aptitude;
+            float need = s.XpRequiredForLevelUp - s.xpSinceLastLevel;
+            for (int next = level + 1; next < goal - s.Aptitude; next++)
+                need += SkillRecord.XpRequiredToLevelUpFrom(next);
+            return Mathf.Max(0, need);
+        }
+
         sealed class Choice
         {
             public BuildableDef What;
@@ -63,12 +73,15 @@ namespace ColonyLink
         {
             Map m = CurrentMap();
             SkillDef skill = SkillDefOf.Construction;
-            Pawn p = Has(a, "id") ? Kit.Pawn(a) : m.mapPawns.FreeColonistsSpawned.Where(x => !x.skills.GetSkill(skill).TotallyDisabled).OrderByDescending(x => x.skills.GetSkill(skill).Level).FirstOrDefault();
+            Pawn p = Has(a, "id") ? Kit.Pawn(a) : m.mapPawns.FreeColonistsSpawned.Where(x => Kit.Mine(x) && x.skills != null && !x.skills.GetSkill(skill).TotallyDisabled).OrderByDescending(x => x.skills.GetSkill(skill).Level).FirstOrDefault();
             if (p?.skills == null || p.skills.GetSkill(skill).TotallyDisabled)
                 throw new ArgumentException((p == null ? "nobody here can" : p.LabelShort + " cannot") + " learn construction");
             SkillRecord s = p.skills.GetSkill(skill);
-            int now = s.Level - s.Aptitude, goal = Mathf.Clamp(Int(a, "level", s.Level + 1) - s.Aptitude, now, 20);
-            float need = goal <= now ? 0f : SkillRecord.XpRequiredToLevelUpFrom(now) - s.xpSinceLastLevel + Enumerable.Range(now + 1, goal - now - 1).Sum(l => SkillRecord.XpRequiredToLevelUpFrom(l));
+            if (!Kit.Mine(p) || !m.mapPawns.FreeColonistsSpawned.Contains(p))
+                throw new ArgumentException("choose a colonist on this map");
+            int goal = Int(a, "level", Math.Min(s.Level + 1, 20));
+            if (goal < 0 || goal > 20) throw new ArgumentException("level must be 0 to 20");
+            float need = Needed(s, goal);
             float perTick = XpPerTick * s.LearnRateFactor();
             if (perTick <= 0f)
                 throw new ArgumentException("this person cannot gain construction XP right now");
@@ -92,8 +105,8 @@ namespace ColonyLink
                 ["basis"] = "material counts gross units before refunds; silver estimates net value lost. Least and fastest count whole cycles to goal at current learning rate.",
                 ["level"] = s.Level,
                 ["passion"] = s.passion.ToString(),
-                ["goal"] = goal + s.Aptitude,
-                ["xpNeeded"] = Mathf.RoundToInt(need),
+                ["goal"] = goal,
+                ["xpNeeded"] = Mathf.CeilToInt(need),
                 ["xpAnHour"] = Mathf.RoundToInt(perTick * GenDate.TicksPerHour),
                 ["workHours"] = Math.Round(need / (perTick * GenDate.TicksPerHour), 1),
                 ["xpToday"] = Mathf.RoundToInt(s.xpSinceMidnight) + (s.LearningSaturatedToday ? " (over 4000: learns at a fifth until midnight)" : " of 4000 at full speed"),

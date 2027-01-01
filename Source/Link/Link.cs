@@ -20,7 +20,8 @@ namespace ColonyLink
             public List<(string cmd, IDictionary<string, object> args)> Cmds;
             public bool Batch, StopOnError, NoNews, LookOnly;
             public readonly ManualResetEventSlim Done = new ManualResetEventSlim();
-            public string Reply;
+            public string Reply, Scope;
+            internal Receipts.Ticket Receipt;
             public volatile bool Gone;
             public int Index;
             public List<object> Results = new List<object>();
@@ -130,6 +131,7 @@ namespace ColonyLink
         public static void Pump(int budgetMs)
         {
             Watchers.EveryFrame();
+            Receipts.Poll();
             for (int i = parked.Count - 1; i >= 0; i--)
             {
                 Request p = parked[i];
@@ -141,7 +143,7 @@ namespace ColonyLink
                 else if (Step(p))
                 {
                     parked.RemoveAt(i);
-                    if (p.Index >= p.Cmds.Count)
+                    if (p.Index >= p.Cmds.Count || (p.Failed && p.StopOnError))
                         Finish(p);
                     else
                         queue.Enqueue(p);
@@ -196,6 +198,7 @@ namespace ColonyLink
             }
 
             r.Wait = null;
+            r.Receipt?.Finish("unverified", "wait ended; check live state before repeating");
         }
 
         // Runs one command of the request, or continues one that needed more frames. False: come back next frame.
@@ -228,7 +231,9 @@ namespace ColonyLink
                         throw new InvalidOperationException("the game is still loading");
                     }
 
-                    result = Run(cmd, args, r.LookOnly);
+                    if (r.Scope != null)
+                        RequestShape.CheckScope(r.Scope, Snapshot.Scope);
+                    result = Run(cmd, args, r.LookOnly, r);
                     if (result is Later l)
                     {
                         r.Wait = l;
@@ -252,6 +257,11 @@ namespace ColonyLink
             };
             if (r.Batch)
                 row["cmd"] = cmd;
+            if (Watchers.Playing && Verse.Find.TickManager != null)
+            {
+                row["tick"] = Verse.Find.TickManager.TicksGame;
+                row["mapId"] = Verse.Find.CurrentMap?.uniqueID ?? -1;
+            }
             if (error == null)
             {
                 row["result"] = result;
@@ -261,6 +271,12 @@ namespace ColonyLink
             }
             else
                 row["error"] = error;
+            if (r.Receipt != null)
+            {
+                r.Receipt.Observe(result, error);
+                row["receipt"] = r.Receipt.Report();
+                r.Receipt = null;
+            }
             r.Results.Add(row);
             r.Index++;
             r.Clock.Restart();
@@ -313,7 +329,7 @@ namespace ColonyLink
             return o is List<object> l ? l.Select(x => Named(x, zones)).ToList() : o;
         }
 
-        internal static object Run(string cmd, IDictionary<string, object> args, bool lookOnly)
+        internal static object Run(string cmd, IDictionary<string, object> args, bool lookOnly, Request request = null)
         {
             Registry.Entry e = Registry.Find(cmd);
             if (lookOnly && e.Info.Act)
@@ -323,6 +339,14 @@ namespace ColonyLink
             if (e.Info.Act && !e.Info.Always && LinkMod.Settings.readOnly)
                 throw new InvalidOperationException("the player set Colony Link to look only");
 
+            if (e.Info.Act && Arguments.Bool(args, "preview") == true &&
+                !(cmd is "build" or "build-area" or "copy-area" or "floor" or "install" or "harvest-nearest"
+                or "designate" or "undo" or "slaughter-set" or "mod-set"))
+                throw new ArgumentException(cmd + " has no safe preview");
+            if (request != null && e.Info.Act && !e.Info.Always && !e.Info.Menu && Watchers.Playing)
+                request.Receipt = Receipts.Begin(cmd, args);
+            else if (args != null && args.ContainsKey("requestId"))
+                throw new ArgumentException("requestId is for in-game orders");
             if (e.Info.Act && Coop.On)
             {
                 Later sent = Coop.Route(e.Info, cmd, args);

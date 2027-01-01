@@ -51,12 +51,20 @@ function ask(command, args, question, cwd, minutes = 10) {
   });
 }
 
+function connectorEnv(state, onlyLook) {
+  const env = {};
+  if (onlyLook) env.COLONYLINK_ONLY_LOOK = '1';
+  if (state.scope) env.COLONYLINK_SCOPE = state.scope;
+  if (state.metrics) env.COLONYLINK_METRICS = state.metrics;
+  return env;
+}
+
 const claude = {
   name: 'Claude', command: 'claude',
   // onlyLook: a turn the player did not ask for, where the connector refuses every order.
   async ask(question, state, folder, rules, onlyLook) {
     const config = path.join(folder, 'mcp.json');
-    fs.writeFileSync(config, JSON.stringify({ mcpServers: { colony: { command: node, args: [connector], env: onlyLook ? { COLONYLINK_ONLY_LOOK: '1' } : {} } } }));
+    fs.writeFileSync(config, JSON.stringify({ mcpServers: { colony: { command: node, args: [connector], env: connectorEnv(state, onlyLook) } } }));
     const rulesFile = path.join(folder, 'rules.txt');
     fs.writeFileSync(rulesFile, rules);
     // --tools "" takes away every built-in tool, so it cannot touch files or run programs.
@@ -99,7 +107,21 @@ const codexLog = {
   /** What was used since the log had that size, or null when the log is not there or looks different. */
   read(session, from) {
     try {
-      const text = fs.readFileSync(this.find(session)).subarray(from).toString('utf8');
+      const file = this.find(session);
+      const end = fs.statSync(file).size;
+      if (end <= from) return null;
+      const fd = fs.openSync(file, 'r');
+      let text;
+      try {
+        const bytes = Buffer.alloc(end - from);
+        let read = 0;
+        while (read < bytes.length) {
+          const n = fs.readSync(fd, bytes, read, bytes.length - read, from + read);
+          if (!n) break;
+          read += n;
+        }
+        text = bytes.toString('utf8', 0, read);
+      } finally { fs.closeSync(fd); }
       const used = { calls: 0, fresh: 0, reread: 0, out: 0 };
       let size = 0, total = -1;
       for (const line of text.split('\n')) {
@@ -131,7 +153,7 @@ const codex = {
     // There is nobody to click an approval here, so the game's own tools are approved in advance; running programs is switched off.
     const common = ['exec', '--sandbox', 'read-only', '--ignore-user-config', '--disable', 'shell_tool', '--json', '--skip-git-repo-check',
       '-c', 'approval_policy="never"', '-c', `mcp_servers.colony.command=${quoted(node)}`, '-c', `mcp_servers.colony.args=[${quoted(connector)}]`,
-      '-c', `mcp_servers.colony.env={${onlyLook ? 'COLONYLINK_ONLY_LOOK="1"' : ''}}`,
+      '-c', `mcp_servers.colony.env={${Object.entries(connectorEnv(state, onlyLook)).map(([k,v]) => k + '=' + quoted(v)).join(',')}}`,
       '-c', 'mcp_servers.colony.default_tools_approval_mode="approve"',
       // chat.js starts long chats fresh between answers; this keeps one very long answer in check as well.
       '-c', 'model_auto_compact_token_limit=100000'];

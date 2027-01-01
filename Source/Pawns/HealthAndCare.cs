@@ -36,13 +36,17 @@ namespace ColonyLink
                 r["surgeries"] = p.health.surgeryBills.Bills.Select(b => (object)b.LabelCap).ToList();
         }
 
-        [Command("care", "everyone of yours who is hurt or sick: urgency, sickness against immunity, medicine rule, bed, and medicine in stock", "Read")]
+        [Command("care", "urgent or immunizable conditions, medicine and doctors. With {condition?: name or part}, also find treated patients and show visible tend progress for matching conditions", "Read")]
         public static object Care(Args a)
         {
             Map m = CurrentMap();
-            var list = Group("all", m).Where(p => Kit.Mine(p) && !p.Dead && p.health.hediffSet.hediffs.Any(h => h.Visible && h.def.isBad && (h.TendableNow() || h.TryGetComp<HediffComp_Immunizable>() != null || p.Downed)));
+            string condition = Text(a, "condition");
+            var list = Group("all", m).Where(p => Kit.Mine(p) && !p.Dead && p.health.hediffSet.hediffs.Any(h =>
+                LocalReports.VisibleCondition(h, condition) && (condition != null || h.TendableNow() ||
+                h.TryGetComp<HediffComp_Immunizable>() != null || p.Downed)));
             return new Row
             {
+                ["condition"] = condition,
                 ["patients"] = list.OrderBy(HealthUtility.TicksUntilDeathDueToBloodLoss).Select(p =>
                 {
                     var r = new Row
@@ -52,12 +56,13 @@ namespace ColonyLink
                         ["state"] = State(p)
                     };
                     Health(p, r);
+                    if (condition != null) r["treatments"] = LocalReports.Treatments(p, condition);
                     r["medicine"] = p.playerSettings?.medCare.ToString();
                     r["bed"] = p.CurrentBed()?.ThingID;
                     return (object)r;
                 }).ToList(),
                 ["medicine"] = DefDatabase<ThingDef>.AllDefsListForReading.Where(d => d.IsMedicine && Kit.Known(d)).Select(d => (d, n: m.resourceCounter.GetCount(d))).Where(x => x.n > 0).ToDictionary(x => x.d.defName, x => (object)x.n),
-                ["doctors"] = m.mapPawns.FreeColonistsSpawned.Where(p => !p.Downed && p.workSettings?.WorkIsActive(WorkTypeDefOf.Doctor) == true).Select(p => (object)(p.LabelShort + " medical " + p.skills.GetSkill(SkillDefOf.Medicine).Level)).ToList()
+                ["doctors"] = m.mapPawns.FreeColonistsSpawned.Where(p => Kit.Mine(p) && !p.Downed && p.workSettings?.WorkIsActive(WorkTypeDefOf.Doctor) == true).Select(p => (object)(p.LabelShort + " medical " + p.skills.GetSkill(SkillDefOf.Medicine).Level)).ToList()
             };
         }
     }

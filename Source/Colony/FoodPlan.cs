@@ -17,10 +17,8 @@ namespace ColonyLink
         const float RestingPart = 0.55f; // plants rest at night, so they grow this part of a day
         const float ColdestForCrops = 6f;
 
-        static float Eats(Pawn p) => p.needs?.food == null ? 0f : p.needs.food.FoodFallPerTickAssumingCategory(HungerCategory.Fed, true) * GenDate.TicksPerDay;
-
         /// <summary>Days until the average temperature outdoors gets too low for crops, or null when that does not happen within a year.</summary>
-        static int? WarmDays(Map m)
+        internal static int? WarmDays(Map m)
         {
             int month = (int)GenLocalDate.Twelfth(m);
             for (int i = 0; i < GenDate.TwelfthsPerYear; i++)
@@ -29,61 +27,76 @@ namespace ColonyLink
             return null;
         }
 
-        static object Crop(Map m, ThingDef crop, List<IntVec3> cells)
+        static Row Crop(Map m, ThingDef crop, List<IntVec3> cells, out float harvest, out float perDay)
         {
-            var plants = cells.Select(c => c.GetPlant(m)).Where(p => p != null && p.def == crop).ToList();
+            var plants = cells.Select(c => c.GetPlant(m)).Where(p => p != null && p.def == crop && !p.Blighted).ToList();
             float grown = plants.Count == 0 ? 0f : plants.Average(p => p.Growth);
             float days = GrowDays(m, crop, cells);
-            return new Row { ["cells"] = cells.Count, ["planted"] = plants.Count, ["grown%"] = Kit.Pct(grown), ["daysToHarvest"] = plants.Count == 0 ? null : (object)Math.Round((1f - grown) * days, 1), ["nutritionThen"] = Mathf.RoundToInt(plants.Count * Nutrition(crop)), ["nutritionADay"] = Math.Round(ADay(m, crop, cells), 1) };
+            float nutrition = Nutrition(crop);
+            harvest = plants.Count * nutrition;
+            perDay = cells.Count * nutrition / days;
+            return new Row { ["cells"] = cells.Count, ["planted"] = plants.Count, ["grown%"] = Kit.Pct(grown), ["daysToHarvest"] = plants.Count == 0 ? null : (object)Math.Round((1f - grown) * days, 1), ["nutritionThen"] = Mathf.RoundToInt(harvest), ["nutritionADay"] = Math.Round(perDay, 1) };
         }
 
         static float GrowDays(Map m, ThingDef crop, List<IntVec3> cells) => crop.plant.growDays / RestingPart / (cells.Count == 0 ? 1f : Mathf.Max(0.1f, cells.Average(c => crop.plant.fertilitySensitivity * (m.fertilityGrid.FertilityAt(c) - 1f) + 1f)));
-        static float ADay(Map m, ThingDef crop, List<IntVec3> cells) => cells.Count * Nutrition(crop) / GrowDays(m, crop, cells);
 
         static float Nutrition(ThingDef crop) => crop.plant.harvestYield * crop.plant.harvestedThingDef.GetStatValueAbstract(StatDefOf.Nutrition) * (crop.plant.harvestYieldAffectedByDifficulty ? Find.Storyteller.difficulty.cropYieldFactor : 1f);
 
         static bool Feeds(ThingDef crop) => crop?.plant?.harvestedThingDef?.IsNutritionGivingIngestible == true && crop.plant.harvestedThingDef.ingestible.HumanEdible;
 
-        [Command("food", "food security: stock by kind and days it lasts, what people and animals eat a day, each crop with days to harvest, ripe wild food, what spoils soon, days until it is too cold to grow, and whether the fields are enough", "Read")]
+        [Command("food", "food security {summary?: true for quick supply and demand only}: stock by kind and days it lasts, what people and animals eat a day, each crop with days to harvest, ripe wild food, what spoils soon, days until it is too cold to grow, and whether the fields are enough", "Read")]
         public static object Food(Args a)
         {
             Map m = CurrentMap();
-            var eaters = m.mapPawns.FreeColonistsAndPrisonersSpawned.Concat(m.mapPawns.SlavesOfColonySpawned).Distinct().ToList();
-            float people = eaters.Sum(Eats), animals = m.mapPawns.ColonyAnimals.Where(p => p.Spawned).Sum(Eats);
-            var stock = new Dictionary<string, float>();
-            float spoils = 0f;
-            foreach (Thing t in m.listerThings.ThingsInGroup(ThingRequestGroup.FoodSourceNotPlantOrTree))
+            NutritionSnapshot snapshot = NutritionSnapshot.Read(m);
+            NutritionBudget budget = snapshot.Budget;
+            float people = budget.People;
+            float days = budget.Days ?? 0f;
+            int? warm = WarmDays(m);
+            var row = new Row
             {
-                if (t.def.category != ThingCategory.Item || !t.def.IsNutritionGivingIngestible || t.IsForbidden(Faction.OfPlayer) || t.Position.Fogged(m))
-                    continue;
-                float n = t.GetStatValue(StatDefOf.Nutrition) * t.stackCount;
-                string kind = t is Corpse ? "corpses" : !t.def.ingestible.HumanEdible ? "animal feed" : t.def.ingestible.IsMeal ? "meals" : FoodUtility.IsHumanlikeCorpseOrHumanlikeMeat(t, t.def) ? "human meat" : t.def.ingestible.preferability == FoodPreferability.RawBad ? "raw, to be cooked" : "ready to eat";
-                stock[kind] = (stock.TryGetValue(kind, out float had) ? had : 0f) + n;
-                if (t.def.ingestible.HumanEdible && t.TryGetComp<CompRottable>() is CompRottable c && c.Active && c.Stage == RotStage.Fresh && c.TicksUntilRotAtCurrentTemp < 2 * GenDate.TicksPerDay)
-                    spoils += n;
-            }
+                ["verdict"] = people <= 0f ? "nobody here eats" : days < 3f ? "urgent: under 3 days" :
+                    snapshot.NoMatch.Count > 0 ? "check diets and feeding" : days < 10f ? "thin: under 10 days" :
+                    warm is int w && w < 15 && days < 20f ? "not enough for the cold yet" : "fine for now",
+                ["days"] = Days(budget.Days),
+                ["storedDays"] = Days(budget.StoredDays),
+                ["sharedDays"] = Days(budget.SharedDays),
+                ["eatenADay"] = new Row { ["people"] = Math.Round(people, 2), ["animals"] = Math.Round(budget.Animals, 2) },
+                ["spoilsInTwoDays"] = Math.Round(budget.Spoiling, 1),
+                ["daysIfSpoilageLost"] = Days(budget.AfterSpoilageDays),
+                ["unmatchedDiets"] = snapshot.NoMatch.Count == 0 ? null : snapshot.NoMatch.Take(6).Cast<object>().ToList(),
+                ["basis"] = "Reachable food allowed for at least one resident, pooled before cooking. Excludes future crops and milk from nursing. Shared days assumes all animals eat this pool.",
+                ["access"] = new Row { ["usableNutrition"] = Math.Round(budget.Edible, 2), ["storedNutrition"] = Math.Round(budget.Stored, 2),
+                    ["unreachableStacks"] = snapshot.UnreachableStacks, ["dietExcludedStacks"] = snapshot.DietExcludedStacks },
+                ["tooColdToGrowIn"] = warm is int d ? (object)(d + " days") : "not within a year"
+            };
+            if (Bool(a, "summary") == true) return row;
 
-            float edible = stock.Where(s => s.Key != "corpses" && s.Key != "animal feed" && s.Key != "human meat").Sum(s => s.Value);
             var fields = m.zoneManager.AllZones.OfType<Zone_Growing>().Select(z => (crop: z.GetPlantDefToGrow(), cells: z.Cells.ToList()))
                 .Concat(m.listerBuildings.AllBuildingsColonistOfClass<Building_PlantGrower>().Select(b => (crop: b.GetPlantDefToGrow(), cells: b.OccupiedRect().Cells.ToList())))
                 .Where(f => Feeds(f.crop)).GroupBy(f => f.crop).ToDictionary(g => g.Key, g => g.SelectMany(f => f.cells).ToList());
-            float grows = fields.Sum(f => ADay(m, f.Key, f.Value));
-            var wild = m.listerThings.ThingsInGroup(ThingRequestGroup.Plant).OfType<Plant>().Where(p => p.HarvestableNow && Feeds(p.def) && p.def.plant.harvestTag == "Standard" && Kit.Seen(p) && !(m.zoneManager.ZoneAt(p.Position) is Zone_Growing)).ToList();
-            int? warm = WarmDays(m);
-            float days = people <= 0f ? 99f : edible / people;
-            return new Row
+            float grows = 0f, growing = 0f;
+            var crops = new Row();
+            foreach (var f in fields)
             {
-                ["verdict"] = people <= 0f ? "nobody here eats" : days < 3f ? "urgent: under 3 days" : days < 10f ? "thin: under 10 days" : warm is int w && w < 15 && days < 20f ? "not enough for the cold yet" : "fine for now",
-                ["days"] = Math.Round(days, 1),
-                ["nutrition"] = stock.ToDictionary(s => s.Key, s => (object)Mathf.RoundToInt(s.Value)),
-                ["eatenADay"] = new Row { ["people"] = Math.Round(people, 1), ["animals"] = Math.Round(animals, 1) },
-                ["spoilsInTwoDays"] = spoils > 0f ? Mathf.RoundToInt(spoils) : (object)null,
-                ["crops"] = fields.Count == 0 ? "none" : (object)fields.ToDictionary(f => f.Key.label, f => Crop(m, f.Key, f.Value)),
-                ["cropsCover%"] = people <= 0f ? null : (object)Kit.Pct(grows / people),
-                ["wildRipe"] = wild.Count == 0 ? null : (object)(wild.Count + " plants, about " + Mathf.RoundToInt(wild.Sum(p => Nutrition(p.def))) + " nutrition; harvest-nearest orders them"),
-                ["tooColdToGrowIn"] = warm is int d ? (object)(d + " days") : "not within a year",
-                ["note"] = "days counts raw food as it is; simple meals make about 1.8 times as much out of it, and nutrient paste 3 times. Crop days assume warmth and light. cropsCover is the average over a growing season."
-            };
+                var data = Crop(m, f.Key, f.Value, out float harvest, out float perDay);
+                growing += harvest;
+                grows += perDay;
+                data["label"] = f.Key.label;
+                crops[f.Key.defName] = data;
+            }
+            int wild = m.listerThings.ThingsInGroup(ThingRequestGroup.Plant).OfType<Plant>().Count(p => p.HarvestableNow && !p.Blighted && Feeds(p.def) && p.def.plant.harvestTag == "Standard" && Kit.Seen(p) && !(m.zoneManager.ZoneAt(p.Position) is Zone_Growing));
+            row["nutrition"] = snapshot.Stock.ToDictionary(s => s.Key, s => (object)Math.Round(s.Value, 1));
+            row["crops"] = crops.Count == 0 ? "none" : (object)crops;
+            row["cropsCover%"] = people <= 0f ? null : (object)Kit.Pct(grows / people);
+            row["wildRipe"] = wild == 0 ? null : (object)(wild + " ripe plants outside growing zones");
+            row["projection"] = new Row { ["fullHarvestNutrition"] = Math.Round(growing, 1), ["extraDaysAtFullYield"] = people > 0f ? (object)Math.Round(growing / people, 1) : null };
+            row["usableMealBenches"] = m.listerBuildings.allBuildingsColonist.Count(b => b is IBillGiver g &&
+                g.CurrentlyUsableForBills() && b.def.AllRecipes?.Any(r => r.AvailableNow && r.products?.Any(x => x.thingDef.ingestible?.IsMeal == true) == true) == true);
+            row["note"] = "Stock by kind includes excluded stacks. A reachable stack still needs hauling or feeding as appropriate. Kitchen availability does not guarantee ingredients, a cook or bills. Harvest projection assumes planted crops reach full yield, sufficient warmth and light. Coverage uses all growing cells.";
+            return row;
         }
+
+        static object Days(float? days) => days.HasValue ? (object)Math.Round(days.Value, 1) : null;
     }
 }

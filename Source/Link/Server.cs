@@ -191,8 +191,10 @@ namespace ColonyLink
         public static Link.Request Parse(string text)
         {
             var o = Json.Read(text) as Dictionary<string, object> ?? throw new ArgumentException("not an object");
+            RequestShape.Check(o);
             var q = new Link.Request
             {
+                Scope = o.TryGetValue("scope", out object scope) ? (string)scope : null,
                 Cmds = new List<(string, IDictionary<string, object>)>(),
                 NoNews = o.TryGetValue("noNews", out object nn) && nn is true,
                 LookOnly = o.TryGetValue("lookOnly", out object lo) && lo is true
@@ -201,8 +203,16 @@ namespace ColonyLink
             {
                 q.Batch = true;
                 q.StopOnError = !(o.TryGetValue("stopOnError", out object so) && so is false);
+                var requestIds = new HashSet<string>();
                 foreach (object x in many as List<object> ?? throw new ArgumentException("cmds must be a list"))
-                    q.Cmds.Add(One(x as Dictionary<string, object> ?? throw new ArgumentException("each cmd must be an object")));
+                {
+                    var entry = x as Dictionary<string, object> ?? throw new ArgumentException("each cmd must be an object");
+                    RequestShape.Check(entry, true);
+                    var item = One(entry);
+                    if (item.Item2.TryGetValue("requestId", out object key) && !requestIds.Add((string)key))
+                        throw new ArgumentException("duplicate requestId in batch");
+                    q.Cmds.Add(item);
+                }
                 if (q.Cmds.Count == 0 || q.Cmds.Count > 100)
                     throw new ArgumentException("give 1-100 cmds");
             }

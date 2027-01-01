@@ -22,7 +22,7 @@ namespace ColonyLink
             ("bleeding", "Bleeding", "Someone bleeding out, or down with nobody helping"),
             ("sickness", "Sickness", "Sickness that is winning, heatstroke, frostbite and starving"),
             ("mental", "Mental breaks", "Someone close to a major or extreme break, or in a violent one"),
-            ("food", "Food", "Less than about three days of food in storage"),
+            ("food", "Food", "Low accessible food or a diet without matching stock"),
             ("medicine", "Medicine", "Hardly any medicine left"),
             ("power", "Power", "Batteries about to run empty, or machines without power"),
             ("fire", "Fire", "Fire in the home area"),
@@ -239,12 +239,7 @@ namespace ColonyLink
 
         public static string Hours(int ticks) => ticks < 2500 ? Mathf.Max(1, Mathf.RoundToInt(ticks / 2500f * 60f)) + " minutes" : (ticks / 2500f).ToString("0.#") + " hours";
 
-        // Days of food for everyone who eats from the storage, or null when nobody does.
-        public static float? FoodDays(Map m)
-        {
-            int n = m.mapPawns.FreeColonistsAndPrisonersSpawned.Concat(m.mapPawns.SlavesOfColonySpawned).Distinct().Count();
-            return n == 0 ? (float?)null : m.resourceCounter.TotalHumanEdibleNutrition / (n * 1.6f);
-        }
+        public static float? FoodDays(Map m) => NutritionSnapshot.Read(m).Budget.Days;
 
         static List<ThingDef> medicines;
         public static int Medicine(Map m) => (medicines ??= DefDatabase<ThingDef>.AllDefsListForReading.Where(d => d.IsMedicine).ToList()).Sum(d => m.resourceCounter.GetCount(d));
@@ -260,9 +255,13 @@ namespace ColonyLink
                 Now("fire " + m.uniqueID, 7, burning >= 8, burning + " fires are burning in the home area, one at " + Kit.At(m.listerThings.ThingsOfDef(ThingDefOf.Fire).First(f => m.areaManager.Home[f.Position])) + ".", tick);
             if (!m.IsPlayerHome || tick < 150000)
                 return;
-            float? days = FoodDays(m);
+            var food = On(4) ? NutritionSnapshot.Read(m) : null;
+            float? days = food?.Budget.Days;
+            if (food != null && food.NoMatch.Count > 0 && days >= 3f)
+                Now("diet " + m.uniqueID, 4, false, "No accessible matching food found for " +
+                    string.Join(", ", food.NoMatch.Take(5)) + ". Check diet and feeding arrangements, including nursing.", tick);
             if (days < 3f)
-                Now((days < 1f ? "food! " : "food ") + m.uniqueID, 4, days < 1f, "Only about " + days.Value.ToString("0.#") + " days of food are left in storage.", tick);
+                Now((days < 1f ? "food! " : "food ") + m.uniqueID, 4, days < 1f, "Only about " + days.Value.ToString("0.#") + " days of accessible food remain at current consumption.", tick);
             int med = Medicine(m), people = m.mapPawns.FreeColonistsSpawnedCount;
             if (med < Mathf.Max(3, people))
                 Now("medicine " + m.uniqueID, 5, false, "Only " + med + " medicine is left in storage for " + people + " people.", tick);

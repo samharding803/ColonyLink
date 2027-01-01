@@ -23,6 +23,7 @@ function readLink() {
 /** Sends one request to the game and returns its answer as text. */
 function send(body, timeoutMs = 118000) {
   const link = readLink();
+  if (process.env.COLONYLINK_SCOPE) body = { ...body, scope: process.env.COLONYLINK_SCOPE };
   const data = Buffer.from(JSON.stringify(body), 'utf8');
   return new Promise((resolve, reject) => {
     const req = http.request({

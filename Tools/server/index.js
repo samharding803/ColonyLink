@@ -3,6 +3,7 @@
 'use strict';
 const readline = require('readline');
 const { tools, run } = require('./tools');
+const { record } = require('./metrics');
 
 const VERSION = '1.10.0';
 const KNOWN = ['2025-06-18', '2025-03-26', '2024-11-05'];
@@ -14,11 +15,13 @@ async function callTool(id, params) {
   if (!tool) return fail(id, -32602, 'No such tool.');
   try {
     const text = await tool(params.arguments || {});
+    record(process.env.COLONYLINK_METRICS, params.name, params.arguments, text);
     if (text && text.image) return reply(id, { content: [{ type: 'image', ...text.image }] });
     let bad = false;
     try { bad = JSON.parse(text).ok === false; } catch { /* plain text */ }
     reply(id, { content: [{ type: 'text', text }], isError: bad });
   } catch (e) {
+    record(process.env.COLONYLINK_METRICS, params.name, params.arguments, null, e);
     reply(id, { content: [{ type: 'text', text: e.message }], isError: true });
   }
 }

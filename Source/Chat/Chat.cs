@@ -18,7 +18,7 @@ namespace ColonyLink
         {
             public int N;
             public bool Mine;
-            public string Text, With, Shown;
+            public string Text, With, Shown, Scope;
             public float Width, Height;
         }
 
@@ -43,6 +43,7 @@ namespace ColonyLink
             {
                 N = Lines.Count == 0 ? 1 : Lines[Lines.Count - 1].N + 1,
                 Mine = mine,
+                Scope = mine ? Snapshot.Scope : null,
                 Text = text,
                 With = with
             };
@@ -90,10 +91,14 @@ namespace ColonyLink
 
         static Row About(Row r)
         {
+            Snapshot.Stamp(r);
             r["colony"] = Memory.Colony;
             r["memory"] = Memory.AsText();
             r["now"] = Kit.Try(Snapshot.Now);
             r["people"] = Kit.Try(Snapshot.People);
+            // The compact JSON writer omits empty strings. Preserve a deletion as a change.
+            if (r["people"] is string people && people.Length == 0) r["emptyPeople"] = true;
+            if (r["memory"] is string notes && notes.Length == 0) r["emptyMemory"] = true;
             return r;
         }
 
@@ -101,6 +106,14 @@ namespace ColonyLink
         static object Take(bool helper)
         {
             var fresh = Lines.Where(l => l.Mine && l.N > read).ToList();
+            if (fresh.Count > 0 && fresh[0].Scope != Snapshot.Scope)
+            {
+                // Leave alerts pending. Never move an unsent order to a different map or game.
+                string current = Snapshot.Scope;
+                read = fresh.TakeWhile(l => l.Scope != current).Last().N;
+                Tell("A queued message was skipped because the map or save changed. Ask again here.");
+                return null;
+            }
             var trouble = helper ? Lookout.Take(fresh.Count > 0) : null;
             if (fresh.Count == 0)
             {
@@ -110,16 +123,22 @@ namespace ColonyLink
                     if (chapter == null)
                         return null;
                     waiting = true;
-                    return new Row { ["to"] = With, ["messages"] = new List<object>(), ["trouble"] = null, ["colony"] = Memory.Colony, ["story"] = chapter };
+                    var story = new Row { ["to"] = With, ["messages"] = new List<object>(), ["trouble"] = null, ["colony"] = Memory.Colony, ["story"] = chapter };
+                    Snapshot.Stamp(story);
+                    return story;
                 }
 
                 waiting = true;
                 return About(new Row { ["to"] = With, ["messages"] = new List<object>(), ["trouble"] = trouble });
             }
 
+            string scope = fresh[0].Scope;
+
             // One assistant at a time: stop where the player switched.
             string with = fresh[0].With;
-            fresh = fresh.TakeWhile(l => l.With == with).ToList();
+            // Send slash shortcuts separately. Do not turn two local reports into a paid question.
+            fresh = fresh[0].Text.StartsWith("/") ? fresh.Take(1).ToList()
+                : fresh.TakeWhile(l => l.With == with && l.Scope == scope && !l.Text.StartsWith("/")).ToList();
             read = fresh[fresh.Count - 1].N;
             waiting = true;
             var r = new Row

@@ -9,7 +9,15 @@ const MOST = 2000, SHOWN = 20, DAY = 86400000;
 
 let list = (() => { try { const l = JSON.parse(fs.readFileSync(file, 'utf8')); return Array.isArray(l) ? l : []; } catch { return []; } })();
 
-/** x: who, kind (question, warning or story), text, seconds, calls, fresh, reread, out; guess when the tokens are not known. */
+/** x: who, kind (question, warning or story), seconds, calls, fresh, reread, out; guess when the tokens are not known. */
+function rate(scope, correct) {
+  const last = list.findLast(x => x.scope === scope && x.kind === 'question' && x.category !== 'usage');
+  if (!last) return false;
+  last.correct = correct;
+  fs.writeFileSync(file, JSON.stringify(list));
+  return true;
+}
+
 function add(x) {
   list = [...list, { at: Date.now(), ...x }].slice(-MOST);
   fs.writeFileSync(file, JSON.stringify(list));
@@ -32,7 +40,15 @@ function report() {
     lines.push('Average: ' + (sum(today, 'calls') / today.length).toFixed(1) + ' calls and ' + Math.round(sum(today, 'seconds') / today.length) + ' s an answer');
   }
   lines.push('7 days: ' + many(week.length, 'answer') + '; ' + tokens(week));
-  return { lines, answers: list.slice(-SHOWN).reverse().map(({ at, ...x }) => ({ at: new Date(at).toLocaleString('en-US'), ...x })) };
+  if (today.length) {
+    const rated = today.filter(x => typeof x.correct === 'boolean');
+    lines.push('Local: ' + today.filter(x => x.route === 'local').length + ', assisted: ' + today.filter(x => x.route === 'assisted').length +
+      ', failed reads/tools: ' + sum(today, 'failures') + ', repeated reads: ' + sum(today, 'repeats'));
+    lines.push('Last: ' + (last.category || last.kind) + ', ' + (last.ms ?? last.seconds * 1000) + ' ms, local reads ' +
+      (last.localReads ?? '?') + ', tools ' + (last.tools ?? '?'));
+    if (rated.length) lines.push('Player feedback: ' + rated.filter(x => x.correct).length + ' of ' + rated.length + ' rated correct');
+  }
+  return { lines, answers: list.slice(-SHOWN).reverse().map(({ at, scope, text, ...x }) => ({ at: new Date(at).toLocaleString('en-US'), ...x })) };
 }
 
-module.exports = { add, report };
+module.exports = { add, rate, report };

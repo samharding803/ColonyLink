@@ -39,13 +39,17 @@ namespace ColonyLink
                 armed.Count < fighters.Count ? "arm " + Names(fighters.Except(armed)) : null, armor < 0.5f ? "better armor first: flak vests and helmets, then recon or marine" : null, turrets.Any(t => !t.Active) ? "get the turrets that are off running" : null, "sell what is not used: stored goods raise raids twice as much as buildings", "check the way in with raid-routes and the shooting spots with cover");
 
             // Food
-            float days = Lookout.FoodDays(m) ?? 99f;
+            var food = NutritionSnapshot.Read(m);
+            float days = food.Budget.Days ?? 99f;
             var potato = ThingDefOf.Plant_Potato;
             bool grows = PlantUtility.GrowthSeasonNow(m, potato);
             int cells = m.zoneManager.AllZones.OfType<Zone_Growing>().Where(z => z.GetPlantDefToGrow()?.plant?.harvestedThingDef?.IsNutritionGivingIngestible == true).Sum(z => z.Cells.Count) + m.listerBuildings.AllBuildingsColonistOfClass<Building_PlantGrower>().Where(b => b.GetPlantDefToGrow()?.plant?.harvestedThingDef?.IsNutritionGivingIngestible == true).Sum(b => b.OccupiedRect().Area);
-            int warm = m.listerThings.ThingsInGroup(ThingRequestGroup.FoodSourceNotPlantOrTree).Count(t => t.def.category == ThingCategory.Item && !t.IsForbidden(Faction.OfPlayer) && t.TryGetComp<CompRottable>() is CompRottable c && c.Active && c.Stage == RotStage.Fresh && c.TicksUntilRotAtCurrentTemp < 90000);
-            Add("food", (days >= 15f ? 0f : (15f - days) * 6f) + (grows || days > 30f ? 0f : 15f),
-                "about " + days.ToString("0.#") + " days in storage; " + cells + " cells growing food; " + (grows ? "crops grow outdoors now" : "nothing grows outdoors now") + (warm > 0 ? "; " + warm + " stacks spoil within a day and a half" : ""),
+            int warm = food.SpoilingStacks;
+            float foodRisk = (days >= 15f ? 0f : (15f - days) * 6f) + (grows || days > 30f ? 0f : 15f);
+            Add("food", food.Budget.People <= 0 ? 0f : Math.Max(foodRisk, food.NoMatch.Count > 0 ? 60f : 0f),
+                (food.Budget.People <= 0f ? "no current demand" : "about " + days.ToString("0.#") + " days accessible") +
+                (food.NoMatch.Count > 0 ? "; check feeding for " + string.Join(", ", food.NoMatch.Take(5)) : "") +
+                "; " + cells + " cells designated for food; " + (grows ? "potatoes grow outdoors now" : "poor conditions for outdoor potatoes now") + (warm > 0 ? "; " + warm + " stacks spoil within two days" : ""),
                 "hunt or buy food now if it is under 5 days", cells < people.Count * 25 ? "plant more: about 25 to 30 cells a person" : null, warm > 3 ? "get food into a freezer below 0 C" : null, "keep 20 or more days before winter, or grow indoors");
 
             // Medicine and doctors

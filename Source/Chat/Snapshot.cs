@@ -9,6 +9,29 @@ namespace ColonyLink
     // What the chat helper passes along with each question, so the assistant does not have to ask for it first.
     public static class Snapshot
     {
+        // Local UI metadata only. Never serialized into a multiplayer command.
+        static readonly string Boot = Guid.NewGuid().ToString("N");
+        static long revision;
+        public static string Scope
+        {
+            get
+            {
+                string colony = Memory.Colony;
+                return Boot + ":" + (colony ?? "menu") + ":" + Memory.Session + ":" +
+                    (colony == null ? -1 : Find.CurrentMap?.uniqueID ?? -1);
+            }
+        }
+
+        internal static void Stamp(Dictionary<string, object> r)
+        {
+            r["scope"] = Scope;
+            r["revision"] = ++revision;
+            r["mapId"] = Memory.Colony == null ? -1 : Find.CurrentMap?.uniqueID ?? -1;
+            r["tick"] = Memory.Colony == null ? -1 : Find.TickManager.TicksGame;
+            r["version"] = LinkMod.Version;
+            r["readOnly"] = LinkMod.Settings.readOnly;
+        }
+
         const int BestSkills = 5, LeastSkill = 4;
 
         /// <summary>The moment and what the assistant may do right now. The mod still checks every order by itself.</summary>

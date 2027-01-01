@@ -15,27 +15,47 @@ It is a home-made mod that has had little testing. Try it on a throwaway colony 
 
 ## Local reports (source build only)
 
-The 1.10.0 download below predates these changes. Build the current source and use its matching Tools folder to try them.
+The 1.10.0 download below predates these changes. Use a build of the current source with its matching Tools folder. The shortcuts run in the local helper without calling the model or issuing game orders. Missing data is reported in chat.
 
-Send one shortcut at a time in the in-game chat. These shortcuts use the local helper and no AI calls. If data is missing they say so. Up to three local replies go with your next question to the same assistant in that colony so it can understand follow-ups.
-
-| Shortcut | Report |
+| Shortcut | What you get |
 | --- | --- |
-| `/food` | Estimated days of food for people before cooking or future harvests |
-| `/power` | Current surplus or deficit and battery storage for each grid |
-| `/brief` | Food, power and up to three leading risks from one batch |
+| `/brief` | Food, power and up to three leading risks in one batch |
+| `/food` | Pooled food days for people, dietary gaps, animal sharing and spoilage scenarios |
+| `/power` | Separate grids, deficits, unpowered loads and battery hours at current draw |
+| `/winter` | Food for the next 15 days, clothing, beds and heaters |
+| `/medical` | Patients on the urgent care and immunity list |
+| `/risks` | Visible enemies, home fires, available defenders and urgent patients |
+| `/temperature` | Room temperatures and roof gaps, sorted by distance from 21 °C |
+| `/production` | Sample of bills with bench, worker and ingredient checks |
+| `/storage` | Stockpile space and rejected items |
+| `/orders` | Recent tracked orders on this map and their status |
+| `/usage` | Calls, token counts, timings and local versus assisted answers |
+| `/correct` and `/wrong` | Rate the last question in this loaded map, skipping usage reports |
 
-Simple questions like “Would potatoes block a wind turbine?” can use a local answer based on [vanilla turbine clearance](https://rimworldwiki.com/wiki/Wind_turbine). For modded rules, mention the mod. Complex questions and orders use the normal assistant path. The shortcuts never issue game orders.
+### How the helper answers
 
-“How is my colony doing?” collects a fresh summary for the model in one read-only batch. “Can we build a cooler?” and “What gives the best construction XP per wood?” also collect relevant data before calling the assistant. Full commands remain available when a summary is insufficient.
+- Short questions such as “Would potatoes block a wind turbine?” can use the loaded game definitions. These include definition patches. Mods that change behavior at runtime can still affect the result. The separate vanilla reference remains available for general rules.
+- For “How is our colony doing?” the helper collects three reports in one local request. More complex questions can go to the assistant with a compact report already attached. The full tools remain available. Lists can be sampled, and omitted counts or report totals show the limits.
+- Reports use new reads. For consecutive reports in the same assistant session the helper can send just the changes twice before sending a full report again. It resets the comparison after a map or save change, a rewind, a new chat or a long gap. Up to three recent local replies can accompany a follow-up. Pending warnings stay visible.
+- Food days use current consumption and reachable food allowed for at least one resident. They exclude future harvests, nursing and cooking gains. A pooled estimate cannot guarantee enough food for every diet. The food report, checkup, winter plan and food warnings share the same calculation within a game frame and tick.
 
 ### Command details for tool authors
 
-- `training` accepts `material` (for example `WoodLog`) and `by`. Use `material` for XP per gross unit, `silver` for XP per expected net silver lost, `hour` for XP per work hour, or `least` and `fastest` for whole cycles to the requested level. Time and yield are estimates at current rates. Walking, failures and future changes in learning speed are excluded.
-- `ready` accepts a planned connection cell `x,z` for the whole request. Check separate sites individually. The estimate uses the grid RimWorld selects today, with a second margin excluding current solar and wind output. It cannot guarantee future generation or placement. Planned generators do not count as existing supply.
-- `harvest-nearest` accepts a colonist `id` or an `x,z` pair. This chooses the center of the search. It does not assign a worker.
+- `mechanics` reads costs, construction requirements and wind obstruction. `resource-report` separates stored, reserved, forbidden and loose units. It excludes whole reserved stacks from the available count.
+- `diagnose-pawn` checks health, treatment, work restrictions and age milestones. Specify an ID for ambiguous names. `care` with a `condition` filter also finds treated illnesses. `diagnose-production`, `diagnose-power`, `temperature-report`, `emergency-report`, `prepare-for-winter` and `optimize-storage` are read-only.
+- `train-skill` accepts a skill, pawn ID and target level. Use `progressOnly: true` to skip ranking construction jobs. `training` accepts `material` such as `WoodLog` and a ranking method in `by`. Choose `material` for XP per gross unit, `silver` for XP per expected net silver lost, `hour` for XP per work hour, or `least` and `fastest` for whole cycles to the requested level. Estimates omit walking, failures and future changes in learning speed.
+- `construction-plan` combines `ready` with training suggestions when skill is missing. Pass a planned connection cell `x,z` for the whole request. Check separate sites individually. Grid margins include a scenario excluding current solar and wind output. They cannot guarantee placement or future generation.
+- `harvest-nearest` accepts a colonist `id` or an `x,z` pair as the search center. It does not assign a worker.
+- `haul-to-storage` inspects loose stacks. Give a specific worker `id` and destination `to` such as `zone#7` to request a single-use plan. Use `frozen: true` for cells at or below 0 °C. Only send `haul-confirm` with that plan after the player agrees. The game checks the plan again, including its 1,800-tick lifetime. This queues at most one whole stack in single-player with orders enabled.
+- Tracked in-game orders accept an optional `args.requestId` of 1–64 ASCII letters, digits, dashes or underscores. Reuse is rejected within the last 128 tracked orders of the loaded game. Check `order-status` with `receipt` before retrying. Submitted and accepted orders can still fail. Exact single moves, drafting and identifiable deliveries have completion checks. Other outcomes can remain unverified. A batch can have partial effects.
 
-Run `node --test Tests/*.test.js` with Node 24 and `./Tests/planning.ps1` with PowerShell from the repository root for offline checks. The tests use simulated data and do not launch RimWorld or an AI client.
+### Usage and offline tests
+
+The helper keeps up to 2,000 usage records in `chat/usage.json` under the Colony Link data folder. New usage entries omit question text. The assistant session and chat history are separate. The usage report combines activity across maps and omits chat text and scope IDs. Ratings are manual. Call counts can be estimates when the assistant log is unavailable. Repeated reads count matching tool requests within one turn.
+
+Run `pwsh -NoProfile -File Tests/run.ps1` from the repository root with Node 24 and PowerShell 7. The offline suite checks JavaScript, routing, summaries, request parsing, calculations and simulated order outcomes. It launches neither RimWorld nor an AI client.
+
+Run `node Tests/replay.js` for the bundled questions, or pass a local JSON file with an array of cases. Each case has a `question`, optional `reads` keyed by command name, and optional expected `route` (`local`, `assisted` or `model`) and `contains` text. Replay measures simulated routing and payload sizes. Live response time, multiplayer synchronization and game behavior still need in-game testing.
 
 ## Install (Windows)
 
