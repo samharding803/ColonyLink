@@ -133,6 +133,7 @@ namespace ColonyLink
                 throw new InvalidOperationException("Colony Link only looks here: " + broken);
             if (Instead.TryGetValue(cmd, out string hint))
                 throw new InvalidOperationException(cmd + " does not work in multiplayer; " + hint);
+            SharedOrder.Validate(cmd, Bool(args, "preview") == true);
             if (info.Always || Private.Contains(cmd))
                 return null;
             if (Clicks.Contains(cmd))
@@ -146,8 +147,8 @@ namespace ColonyLink
             Map map = CurrentMap();
             if (!Anywhere.Contains(cmd))
                 Check(map);
-            // A preview changes nothing, so it can run here alone. The one for slaughter tries the numbers out on the real setting.
-            return Bool(args, "preview") == true && cmd != "slaughter-set" ? null : Send(map, cmd, args);
+            // Schedule previews on the same map clock as orders, even when factions run at different speeds.
+            return Send(map, cmd, args);
         }
 
         static Later Send(Map map, string cmd, Args args)
@@ -185,7 +186,14 @@ namespace ColonyLink
             {
                 var o = (Args)Json.Read(order);
                 n = Convert.ToInt64(o["n"]);
-                result = Link.Carry((string)o["cmd"], (Args)o["args"], mine);
+                string cmd = (string)o["cmd"];
+                var args = (Args)o["args"];
+                if (!Shared.Contains(cmd) || map == null || map != CurrentMap())
+                    throw new InvalidOperationException("invalid shared order or map context");
+                SharedOrder.Validate(cmd, Bool(args, "preview") == true);
+                if (!Anywhere.Contains(cmd))
+                    Check(map);
+                result = Link.Carry(cmd, args, mine);
             }
             catch (Exception e)
             {
