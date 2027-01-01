@@ -1,36 +1,203 @@
-COLONY LINK - SETUP
+COLONY LINK 1.10.2  |  RimWorld 1.7  |  Windows and Steam
+==========================================================
 
-1. The mod
-   In RimWorld, open Mods and turn on Harmony and Colony Link. Restart the game.
-   Try it on a throwaway colony first.
+Back up saves you care about and try the mod on a spare colony first.
+For local reports, follow steps 1, 2 and 4. For AI answers, do step 3 too.
 
-2a. Use it from the Claude desktop app
-   Open colony-link.mcpb and install it.
+1. Put the mod in the right folder
+----------------------------------
+Close RimWorld. Subscribe to Harmony on Steam and wait for it to download.
+https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077
 
-2b. Use it from the ChatGPT desktop app
-   Settings > MCP servers > add a server, type STDIO.
-   Command:   node
-   Argument:  the full path of Tools\server\index.js in this folder
-   The ChatGPT website alone cannot do this.
+If you already extracted ColonyLink-1.10.2.zip, you have the right files.
+Otherwise, download the ready-to-play ZIP below. GitHub's green Code button
+gives you source files without the compiled mod.
+https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.2.zip
 
-3. The chat window inside the game
-   Needs Node.js, plus one or both of these, each signed in once:
-     Claude Code  (open a command window, type: claude)
-     Codex        (open a command window, type: codex)
-   In the game, press Chat at the bottom and write something. The mod starts the helper by itself and closes it with the game.
-   To start it by hand instead, turn that off in the mod settings and double-click "Start chat helper.bat".
-   The switch at the top picks Claude or ChatGPT.
-   Long chats start fresh by themselves and keep the colony's notes and the last things said. Type /new to do it at once.
-   You can put notes about your colony in Tools\colony notes.md.
-   Alerts at the top of the chat has a switch for each kind of trouble it warns you about. The mod watches by itself and uses
-   nothing of your plan. Press Ask advice when you want the assistant to look at it. "Advice without asking" under Alerts
-   makes it do that by itself, which uses your plan. Nothing is sent before you write in the chat for the first time.
-   The assistant's notes about each colony are in %LOCALAPPDATA%\ColonyLink\colonies on this computer.
+Right-click the ZIP in Downloads and choose Extract All. Open the extracted
+folder. The separate colony-link.mcpb file is only for Claude Desktop.
+You can leave it where it is for in-game chat.
 
-What the chat uses
-   Press Usage in the chat window for the last answer, today and the last 7 days: model calls, tokens and seconds. A model call is one step
-   of an answer. "Reread" is text the assistant saw before and counts for much less than new text. It is kept in
-   %LOCALAPPDATA%\ColonyLink\chat\usage.json on this computer.
+In your Steam Library, right-click RimWorld and choose Manage > Browse local
+files. Open Mods. Copy the entire ColonyLink folder into Mods.
+
+Updating? Move the old ColonyLink folder outside Mods before copying the new
+one. If you made a Tools\colony notes.md file, copy it into the new Tools
+folder afterwards.
+
+Open Mods\ColonyLink. You should see About, 1.7 and Tools together.
+If you see another ColonyLink folder, move the inner folder up one level.
+
+    RimWorld
+      Mods
+        ColonyLink
+          About\About.xml
+          1.7\Assemblies\ColonyLink.dll
+          Tools\helper\chat.js
+
+2. Install Node.js to run the chat helper
+-----------------------------------------
+Go to https://nodejs.org/en/download and choose the LTS version and the
+Windows Installer (.msi). Run the installer with its default settings.
+
+Open the Windows Start menu, type Command Prompt and open it. Type the
+following command and press Enter.
+
+    node --version
+
+A version number means Windows can find Node.js. If you only want local
+reports, skip to step 4. You do not need an AI account for those reports.
+
+3. Choose one assistant and sign in
+------------------------------------
+Signing in on a website alone won't set up the game. Choose ONE option below.
+Run each command in Command Prompt by typing it and pressing Enter.
+
+CHATGPT
+    Install Codex by running
+
+    npm install -g @openai/codex
+
+    Close and reopen Command Prompt. Run the following command, then choose
+    "Sign in with ChatGPT" and finish signing in.
+
+    codex
+
+    More help at https://developers.openai.com/codex/cli/
+
+CLAUDE
+    Install Claude Code by running
+
+    winget install Anthropic.ClaudeCode
+
+    Close and reopen Command Prompt. Run the following command and follow
+    the sign-in prompts.
+
+    claude
+
+    More help at https://code.claude.com/docs/en/setup
+
+Use the account you want the game to use. Once the program is ready for
+a question, you can close it. The game will start the helper for you.
+
+4. Enable the mod and test it
+------------------------------
+Start RimWorld and open Mods. Enable Harmony and Colony Link. Put Harmony
+above Colony Link in the active list. Apply the changes and restart the game.
+
+Under Options > Mod settings > Colony Link, leave "Allow the assistant to
+connect" on. Turn on "Look only" for advice without game orders. Leave
+"Testing tools" off.
+
+Load a test colony. Click Chat on the bottom bar. The switch at the top
+starts on Claude. If you signed in with Codex, switch it to ChatGPT.
+
+First, send this in the game's chat window.
+
+    /food
+
+A reply marked "Local" means the helper is connected to the game. This uses
+no model calls. "Are you there?" also checks only the local connection.
+
+If you set up an AI assistant, try asking the following question.
+
+    What should I prioritize in this colony today, and why?
+
+Open Usage in chat to see how many model calls and tokens the answer used.
+
+Troubleshooting
+---------------
+Mod missing? Check the three file paths in step 1, especially ColonyLink.dll.
+If the DLL is missing, use the ready-to-play ZIP from step 1.
+
+No Chat button? Restart after enabling both mods. Under Options > Mod
+settings > Colony Link, turn on "Show the chat window button".
+
+Helper won't start? Check node --version in a new Command Prompt and restart
+RimWorld. If you turned off automatic startup, double-click
+Tools\Start chat helper.bat and leave its window open while playing.
+
+Local reports work but AI answers fail? Check the switch at the top of Chat.
+Run codex or claude in Command Prompt to check your sign-in.
+
+Orders blocked? Only the player can change "Look only" in the mod settings.
+Multiplayer also limits some orders. Everyone needs the same mod version.
+
+Local reports
+-------------
+Send one shortcut at a time in Chat. These use no model calls and give
+no game orders. Reports can show a sample of a long list.
+
+    /brief        Food, power and up to three leading risks
+    /food         Estimated food days, diet gaps and spoilage risks
+    /power        Separate power grids, deficits and battery estimates
+    /winter       Food for 15 days, clothing, beds and heaters
+    /medical      Urgent care and immunity checks
+    /risks        Visible enemies, home fires, defenders and urgent patients
+    /temperature  Room temperatures and roof gaps
+    /production   Checks on workbench bills, workers and ingredients
+    /storage      Stockpile space and rejected items
+    /orders       Recent tracked orders and their status on this map
+    /usage        Calls, tokens and response times
+
+Use /correct or /wrong to rate the last question on this map. Usage reports
+are skipped. An accepted order can still fail. Check /orders before retrying.
+Food days pool reachable food before cooking and future harvests. A resident
+with a restricted diet may run out sooner. Battery estimates assume current
+generation and demand stay the same.
+
+What gets sent and when
+-----------------------
+Basic warnings and local reports run on your PC. When you ask the assistant
+a question, it can receive up to three recent local replies along with your
+message, colony notes, pawn details, warnings and relevant game data.
+The assistant sends requests to its provider using your account. Workshop
+searches use Steam.
+
+Under Alerts you can choose which warnings to see. Press Ask advice for help
+with a single warning. "Advice without asking" and "Write the colony's story"
+start off. Enabling them can use your plan automatically after you use chat.
+
+Usage shows calls, tokens and seconds for the last answer, today and the
+last seven days. One answer can take several model calls. "Reread" means
+cached input. Call counts can be estimates. Usage combines activity across
+maps. New usage records omit question text. Chat history is stored separately.
+
+Long conversations restart automatically with recent context. Type /new to
+start fresh and keep the colony's saved notes. Add your own instructions in
+Tools\colony notes.md if you wish.
+
+Paste these default paths into the File Explorer address bar to find data.
+
+    %LOCALAPPDATA%\ColonyLink\colonies
+    %LOCALAPPDATA%\ColonyLink\chat\usage.json
+
+Multiplayer
+-----------
+Everyone needs the same version of Colony Link. Supported orders such as
+building, work priorities and drafting are shared with the other players.
+Give orders only to your own faction. Players handle game speed, trading,
+caravans and dialogs.
+
+Standing orders, automatic work distribution, battle stations, automatic
+weapon selection, building designs and confirmed single-stack hauling are
+single-player features. Multiplayer still needs live two-player testing.
+
+Optional desktop connections
+----------------------------
+Skip this section for in-game chat.
+
+Claude Desktop
+    Open colony-link.mcpb next to the extracted ColonyLink folder to install
+    the desktop extension.
+
+Other desktop clients
+    If your client supports local MCP servers over STDIO, use node as the
+    command and the full path to ColonyLink\Tools\server\index.js as its
+    argument. The in-game chat configures its own connection automatically.
+
+More things to try in single-player
+====================================
 
 Standing orders
    Ask for one in the chat, such as "keep 4 meals for each person" or "keep 300 wood". The mod then does it by itself and uses
@@ -77,15 +244,3 @@ Mods
    The helper can search the Steam Workshop, look after mod lists for each colony and find out which mod causes an error.
    It cannot download, switch or remove a mod by itself: a window asks you each time. Mod lists are in %LOCALAPPDATA%\ColonyLink.
    The chat also works at the main menu, with the Chat button at the top right.
-
-Playing together (the Multiplayer mod)
-   The chat can give orders there too: building, zones, bills, work, drafting and so on. They go to everyone's game at the same moment.
-   Everyone in the game needs the same version of Colony Link.
-   It only works with your own colony. The people, buildings and home map of another player are off limits.
-   Left to you: game speed, trading, caravans and answering windows. Standing orders, the work spread, battle stations,
-   Best weapons and building designs rest until you play alone again.
-
-What it can do
-   Only what you could do by hand. The helper can use the RimWorld tools and nothing else in Claude.
-   Codex can also read files on this computer, but not change them.
-   To let it look but not touch: Options > Mod settings > Colony Link.
