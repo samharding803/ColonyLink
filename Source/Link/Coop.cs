@@ -122,6 +122,21 @@ namespace ColonyLink
         }
 
         /// <summary>In words, what orders can be given on this map in multiplayer.</summary>
+        internal static string Access()
+        {
+            string count = Registry.All.Count + " registered commands. ";
+            if (broken != null) return count + "Multiplayer read-only: " + broken;
+            if (LinkMod.Settings.readOnly) return count + "Look only is on.";
+            if (!Watchers.Playing) return count + "Main menu. Colony orders need a loaded game.";
+            if (!On) return count + "Single-player orders enabled, subject to game checks.";
+            if (Find.CurrentMap == null) return count + "World view. Select your own map to issue orders.";
+            var shared = Foreign(Find.CurrentMap) ? Anywhere : Shared;
+            return count + "Multiplayer synchronized orders on this map: " + string.Join(", ",shared.OrderBy(s=>s)) +
+                ". Orders still require valid targets and faction ownership. " +
+                (Foreign(Find.CurrentMap) ? "Other faction's map." : "Game-synced controls: " + string.Join(", ", Clicks.OrderBy(s=>s))) +
+                " Other actions may require manual input.";
+        }
+
         internal static string Limits(Map m) => broken != null ? "only look: " + broken : Foreign(m)
             ? "this is the map of another player (" + m.ParentFaction.Name + "): here only " + string.Join(", ", Anywhere) + " for the player's own people; use map-switch for their own map"
             : "look, and give orders for the player's own faction, which go to all players. In multiplayer these do not work: " + string.Join(", ", Instead.Keys) + ", and the trade, caravan, design, stage, station and window commands";

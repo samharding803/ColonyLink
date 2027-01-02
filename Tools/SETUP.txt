@@ -1,4 +1,4 @@
-COLONY LINK 1.10.2  |  RimWorld 1.7  |  Windows and Steam
+COLONY LINK 1.10.3  |  RimWorld 1.7  |  Windows and Steam
 ==========================================================
 
 Back up saves you care about and try the mod on a spare colony first.
@@ -9,10 +9,8 @@ For local reports, follow steps 1, 2 and 4. For AI answers, do step 3 too.
 Close RimWorld. Subscribe to Harmony on Steam and wait for it to download.
 https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077
 
-If you already extracted ColonyLink-1.10.2.zip, you have the right files.
-Otherwise, download the ready-to-play ZIP below. GitHub's green Code button
-gives you source files without the compiled mod.
-https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.2.zip
+If you already extracted ColonyLink-1.10.3.zip, you have the right files.
+Use the same 1.10.3 ZIP on every computer.
 
 Right-click the ZIP in Downloads and choose Extract All. Open the extracted
 folder. The separate colony-link.mcpb file is only for Claude Desktop.
@@ -244,3 +242,14 @@ Mods
    The helper can search the Steam Workshop, look after mod lists for each colony and find out which mod causes an error.
    It cannot download, switch or remove a mod by itself: a window asks you each time. Mod lists are in %LOCALAPPDATA%\ColonyLink.
    The chat also works at the main menu, with the Chat button at the top right.
+
+Local diagnostics in chat, no model calls
+/doctor checks the connection and command directory without issuing orders.
+/health lists active mods, versions when available, access and log categories.
+/mods shows the load order and permissions. /bugs shows log counts.
+/watch off or /watch on controls local notices. The helper checks while idle,
+normally every 30 seconds. Notices are grouped and limited to one per two
+minutes. They cover the current game process, even if a different save was
+loaded. A Steam timeout and client lag are separate events. A warning alone
+does not prove a particular mod caused it. Diagnostic summaries omit raw
+log lines and player names. The AI can request the report via colony_health.

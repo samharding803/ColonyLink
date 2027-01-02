@@ -2,7 +2,7 @@
 
 Ask ChatGPT or Claude about your RimWorld colony from the **Chat** button in the game. Check food supplies, troubleshoot a workbench, plan a room or ask the assistant to give orders.
 
-**[Download Colony Link 1.10.2 for RimWorld 1.7](https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.2.zip)** · [Local reports](#local-reports) · [Troubleshooting](#troubleshooting) · [Multiplayer](#multiplayer)
+**[Download Colony Link 1.10.3 for RimWorld 1.7](https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.3.zip)** · [Local reports](#local-reports) · [Troubleshooting](#troubleshooting) · [Multiplayer](#multiplayer)
 
 This mod has had limited testing. Back up saves you care about and try it on a spare colony first.
 
@@ -11,7 +11,7 @@ This mod has had limited testing. Back up saves you care about and try it on a s
 ### 1. Put the mod in the right folder
 
 1. Close RimWorld. Subscribe to [Harmony on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) and let Steam finish downloading it.
-2. Download **ColonyLink-1.10.2.zip** using the link above. GitHub's green **Code → Download ZIP** button gives you source files without the compiled mod.
+2. Download **ColonyLink-1.10.3.zip** using the link above. GitHub's green **Code → Download ZIP** button gives you source files without the compiled mod.
 3. In Downloads, right-click the ZIP and choose **Extract All**. Open the extracted folder until you see a folder named `ColonyLink`.
 4. In your Steam Library, right-click **RimWorld** and choose **Manage → Browse local files**. Open the `Mods` folder.
 5. Copy the entire `ColonyLink` folder into `Mods`. If you're updating, move the old copy outside `Mods` first. Keep your `Tools\colony notes.md` file if you created one.
@@ -81,9 +81,13 @@ Standing orders, automatic work distribution, battle stations, automatic weapon 
 
 See [Tools/SETUP.txt](Tools/SETUP.txt) for standing orders, battle stations, practice saves and base designs.
 
+## Mod monitoring
+
+Use `/health` for mod versions, permissions and grouped log entries, `/mods` for load order, `/bugs` for the current session log and `/doctor` for a read-only command directory check. These reports use no AI calls. While the helper is running, `/watch off` and `/watch on` control local notices. A log warning alone does not establish which mod caused it.
+
 ## Local reports
 
-Version 1.10.2 includes the local reports, shorter chat history and multiplayer preview checks. The shortcuts run in the local helper without calling the model or issuing game orders. Missing data is reported in chat.
+Version 1.10.3 includes the local reports, shorter chat history and multiplayer preview checks. The shortcuts run in the local helper without calling the model or issuing game orders. Missing data is reported in chat.
 
 | Shortcut | What you get |
 | --- | --- |
@@ -137,3 +141,4 @@ dotnet build -c Release -o ../1.7/Assemblies -p:RimWorldDir="C:\Program Files (x
 ## License
 
 The code is under the [MIT license](LICENSE). RimWorld, its names and its game data belong to Ludeon Studios, and the license does not cover them. This is a fan project and is not connected to Ludeon Studios, Anthropic or OpenAI.
+

@@ -42,7 +42,7 @@ namespace ColonyLink
                 ModLister.RebuildModList();
         }
 
-        [Command("mods", "active mods in load order with problems {find?, installed?: true also those that are off}", "Read", Menu = true)]
+        [Command("mods", "active mods in load order with problems {find?, details?: versions and order access, installed?: true also those that are off}", "Read", Menu = true)]
         public static object List(Args a)
         {
             string f = Text(a, "find");
@@ -56,6 +56,12 @@ namespace ColonyLink
                 ["running"] = run.Where(m => Kit.Match(f, m.Name, m.PackageId)).Select(m => (object)(m.Name + " (" + m.PackageIdPlayerFacing + ")")).ToList(),
                 ["problems"] = Problems(metas) is List<string> p && p.Count > 0 ? p.Cast<object>().ToList() : null
             };
+            if (Bool(a,"details")==true)
+            {
+                r["versions"]=run.Where(m=>Kit.Match(f,m.Name,m.PackageId)).Select(m=>(object)(m.Name +
+                    (string.IsNullOrWhiteSpace(m.ModMetaData?.ModVersion) ? "" : " " + m.ModMetaData.ModVersion))).ToList();
+                r["access"]=Coop.Access();
+            }
             if (all)
                 r["off"] = ModLister.AllInstalledMods.Where(m => !run.Any(x => x.PackageId == m.PackageId) && Kit.Match(f, m.Name, m.PackageId)).OrderBy(m => m.Name).Select(m => (object)(m.Name + " (" + m.PackageIdPlayerFacing + ")" + (m.VersionCompatible ? "" : " not for " + Shop.Version))).ToList();
             return r;

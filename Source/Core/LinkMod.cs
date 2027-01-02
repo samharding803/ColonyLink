@@ -5,7 +5,7 @@ namespace ColonyLink
 {
     public sealed class LinkMod : Mod
     {
-        public const string Version = "1.10.2";
+        public const string Version = "1.10.3";
         public static LinkSettings Settings = new LinkSettings();
         public static string Folder;
         public LinkMod(ModContentPack content) : base(content)
