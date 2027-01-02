@@ -29,6 +29,8 @@ namespace ColonyLink
             r["mapId"] = Memory.Colony == null ? -1 : Find.CurrentMap?.uniqueID ?? -1;
             r["tick"] = Memory.Colony == null ? -1 : Find.TickManager.TicksGame;
             r["version"] = LinkMod.Version;
+            r["multiplayer"] = Coop.On;
+            r["nearBaseHarvest"] = true;
             r["readOnly"] = LinkMod.Settings.readOnly;
         }
 

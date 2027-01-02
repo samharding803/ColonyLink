@@ -5,7 +5,7 @@ const readline = require('readline');
 const { tools, run } = require('./tools');
 const { record } = require('./metrics');
 
-const VERSION = '1.10.4';
+const VERSION = '1.10.5';
 const KNOWN = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const reply = (id, result) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', id, result }) + '\n');
 const fail = (id, code, message) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', id, error: { code, message } }) + '\n');

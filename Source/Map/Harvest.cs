@@ -20,7 +20,7 @@ namespace ColonyLink
             return p.def.plant.harvestYieldAffectedByDifficulty ? full * Find.Storyteller.difficulty.cropYieldFactor : full;
         }
 
-        [Command("harvest-nearest", "find and order the nearest ripe plants in one step {find?: plant or product such as berries, healroot or wood (trees need find), count?: plants, default 20, want?: stop when this much product is ordered, id?: center on this colonist (not a worker assignment), or x,z?: near here, default group center, radius?, preview?: true}; skips what is unseen, out of reach, in growing zones or ordered already, and says who will do it", "Act")]
+        [Command("harvest-nearest", "find and order the nearest ripe plants in one step {find?: plant or product such as berries, healroot or wood (trees need find), count?: plants, default 20, want?: stop when this much product is ordered, id?: center on this colonist (not a worker assignment), or x,z?: near here, default group center, nearBase?: true for berries or healroot near beds, radius?, preview?: true}; skips what is unseen, out of reach, in growing zones or ordered already, and says who will do it", "Act")]
         public static object Nearest(Args a) => SelectPlants(a, null, out _);
 
         // A plan compares exact identities, not just a count or an expected yield.
@@ -42,7 +42,10 @@ namespace ColonyLink
             Pawn center = Has(a, "id") ? Kit.Pawn(a) : null;
             if (center != null && !people.Contains(center))
                 throw new ArgumentException("choose a mobile colonist on this map");
-            var origin = center != null ? center.Position : at ? Kit.Cell(a, m) : new IntVec3((int)people.Average(p => p.Position.x), 0, (int)people.Average(p => p.Position.z));
+            bool home = Bool(a, "nearBase") == true;
+            if (home && (at || center != null || find is not ("berries" or "healroot") || radius > 50))
+                throw new ArgumentException("nearBase needs berries or healroot and radius up to 50 without coordinates or pawn");
+            var origin = home ? FoodPlan.Home(m) : center != null ? center.Position : at ? Kit.Cell(a, m) : new IntVec3((int)people.Average(p => p.Position.x), 0, (int)people.Average(p => p.Position.z));
             near = origin;
             var tools = new Designator[] { new Designator_PlantsHarvest(), new Designator_PlantsHarvestWood() };
 
@@ -51,7 +54,8 @@ namespace ColonyLink
             var chosen = new List<Plant>();
             var products = new Dictionary<string, float>();
             var ripe = m.listerThings.ThingsInGroup(ThingRequestGroup.Plant).OfType<Plant>()
-                .Where(p => p.HarvestableNow && !p.Blighted && p.def.plant.harvestedThingDef != null && (find == null ? p.def.plant.harvestTag == "Standard" : Kit.Match(find, p.def.defName, p.def.label, p.def.plant.harvestedThingDef.defName, p.def.plant.harvestedThingDef.label)))
+                .Where(p => p.HarvestableNow && !p.Blighted && p.def.plant.harvestedThingDef != null && (home || (find == null ? p.def.plant.harvestTag == "Standard" : Kit.Match(find, p.def.defName, p.def.label, p.def.plant.harvestedThingDef.defName, p.def.plant.harvestedThingDef.label))))
+                .Where(p => !home || p.def.plant.harvestedThingDef.defName == (find == "berries" ? "RawBerries" : "MedicineHerbal"))
                 .Where(p => Kit.Seen(p) && p.Position.DistanceTo(origin) <= radius && !(m.zoneManager.ZoneAt(p.Position) is Zone_Growing))
                 .OrderBy(p => p.Position.DistanceToSquared(origin)).ThenBy(p => p.thingIDNumber);
             foreach (Plant p in ripe)

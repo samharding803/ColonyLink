@@ -14,6 +14,13 @@ Assert-PlanValue ([ColonyLink.PlannerMath]::Unordered(16, 16, 0)) 0
 Assert-PlanValue ([ColonyLink.PlannerMath]::Enclosed($true, 0)) $false
 Assert-PlanValue ([ColonyLink.PlannerMath]::Enclosed($false, 1)) $false
 Assert-PlanValue ([ColonyLink.PlannerMath]::Enclosed($false, 0)) $true
+Assert-PlanValue ([ColonyLink.PlannerMath]::CropCells(1.6, 8, 0.55)) 24
+Assert-PlanValue ([ColonyLink.PlannerMath]::CropCells(2, 5, 0.5)) 20
+$points = [System.ValueTuple[int,int][]]@([ValueTuple]::Create(5,4),[ValueTuple]::Create(1,4),[ValueTuple]::Create(2,4),[ValueTuple]::Create(2,5))
+$runs = @([ColonyLink.PlannerMath]::Runs($points))
+Assert-PlanValue ($runs.Count) 3
+Assert-PlanValue ($runs[0] -join ',') '1,4,2,4'
+Assert-PlanValue ($runs[1] -join ',') '5,4,5,4'
 Assert-PlanValue ([ColonyLink.PlannerMath]::RequiresGenerator(2, $null, 200)) $false
 Assert-PlanValue ([ColonyLink.PlannerMath]::RequiresGenerator(0, $null, 200)) $true
 Assert-PlanValue ([ColonyLink.PlannerMath]::RequiresGenerator(0, $null, 0)) $false

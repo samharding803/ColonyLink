@@ -53,13 +53,16 @@ namespace ColonyLink
             };
         }
 
-        [Command("zone-create", "make a zone {type: grow|stockpile|dump|fish, x,z,x2,z2 or cells/rects, name?, plant?: for grow}; cells the game refuses are skipped", "Act")]
+        [Command("zone-create", "make a zone {type: grow|stockpile|dump|fish, x,z,x2,z2 or cells/rects, name?, plant?, sow?, cut?: grow only}; cells the game refuses are skipped", "Act")]
         public static object Create(Args a)
         {
             Map m = CurrentMap();
             var cells = Kit.Cells(a, m);
             ThingDef plant = Has(a, "plant") ? Kit.Plant(Text(a, "plant")) : null;
             string t = Text(a, "type");
+            bool? sow = Bool(a, "sow"), cut = Bool(a, "cut");
+            if (t != "grow" && (sow.HasValue || cut.HasValue))
+                throw new ArgumentException("sow and cut require a growing zone");
             Designator_ZoneAdd d = t switch
             {
                 "grow" => new Designator_ZoneAdd_Growing(),
@@ -79,15 +82,19 @@ namespace ColonyLink
             Find.Selector.ClearSelection();
             if (Has(a, "name"))
                 z.label = Text(a, "name");
-            if (plant != null)
-                ((Zone_Growing)z).SetPlantDefToGrow(plant);
+            var growing = z as Zone_Growing;
+            if (plant != null) growing.SetPlantDefToGrow(plant);
+            if (sow.HasValue) growing.allowSow = sow.Value;
+            if (cut.HasValue) growing.allowCut = cut.Value;
             return new Row
             {
                 ["id"] = "zone#" + z.ID,
                 ["at"] = Kit.At(z.Cells[0]),
                 ["name"] = z.label,
                 ["cells"] = z.CellCount,
-                ["skipped"] = cells.Count - fit.Count
+                ["plant"] = growing?.GetPlantDefToGrow()?.defName,
+                ["sow"] = growing?.allowSow, ["cut"] = growing?.allowCut,
+                ["skipped"] = cells.Count - z.CellCount
             };
         }
 

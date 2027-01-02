@@ -1,4 +1,4 @@
-COLONY LINK 1.10.4  |  RimWorld 1.7  |  Windows and Steam
+COLONY LINK 1.10.5  |  RimWorld 1.7  |  Windows and Steam
 ==========================================================
 
 Back up saves you care about and try the mod on a spare colony first.
@@ -9,8 +9,8 @@ For local reports, follow steps 1, 2 and 4. For AI answers, do step 3 too.
 Close RimWorld. Subscribe to Harmony on Steam and wait for it to download.
 https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077
 
-If you already extracted ColonyLink-1.10.4.zip, you have the right files.
-Use the same 1.10.4 ZIP on every computer.
+If you already extracted ColonyLink-1.10.5.zip, you have the right files.
+Use the same 1.10.5 ZIP on every computer.
 
 Right-click the ZIP in Downloads and choose Extract All. Open the extracted
 folder. The separate colony-link.mcpb file is only for Claude Desktop.
@@ -120,6 +120,22 @@ Run codex or claude in Command Prompt to check your sign-in.
 
 Orders blocked? Only the player can change "Look only" in the mod settings.
 Multiplayer also limits some orders. Everyone needs the same mod version.
+
+Building layouts and harvesting
+-------------------------------
+Send /layout pair 5x6 to preview a bedroom and storeroom sharing a wall.
+Use /layout quad 5x6 wind for four rooms, a hall, cooler and two turbines.
+Add x and z at the end to choose the southwest corner. Each interior side
+can be 4 to 9 cells. Check the drawing, materials and warnings first.
+
+To place the blueprints, send /build-layout as the next message to the
+same assistant. Use /cancel to discard the preview. A bare Yes cannot
+confirm a layout. Check /orders before retrying any uncertain placement.
+
+"Can you mark some berries around my base for harvesting?" and "Also mark
+the healroot near my base for harvest please" send real harvest orders
+directly to the game. The search covers up to 50 tiles around player beds.
+Ask about planting potatoes on rich soil for a field size estimate.
 
 Planning and approvals
 ----------------------

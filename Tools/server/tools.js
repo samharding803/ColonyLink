@@ -4,7 +4,19 @@ const { spawn } = require('child_process');
 const { send, tailLog, readPicture } = require('./link');
 const reference = require('./reference');
 const { validate } = require('./validate');
-const dispatch = require('./batch').batcher(send);
+// Each helper connector has a single immutable map scope. Once rejected, it cannot recover in this turn.
+let stale=false;
+async function scopedSend(body) {
+  if (stale) throw Error('Map changed. Stop and request a fresh player turn.');
+  const text=await send(body);
+  if (process.env.COLONYLINK_SCOPE && text.includes('colony or map changed')) {
+    const response=JSON.parse(text);
+    stale=[response,...(response.results || [])].some(r=>r.error?.includes('colony or map changed'));
+    if (stale) throw Error('Map changed. Stop, check for partial effects before retrying, and request a fresh player turn.');
+  }
+  return text;
+}
+const dispatch = require('./batch').batcher(scopedSend);
 
 const call = {
   type: 'object',
@@ -67,7 +79,13 @@ async function game(a, lookOnly) {
 const run = {
   colony_look: (a) => game(a, true),
   colony_order: (a) => game(a, false),
-  colony_help: (a) => send({ cmd: 'help', args: a, noNews: true }),
+  colony_help: (a) => {
+    const name=k=>k==='people'||k==='colonists'?'pawns':k;
+    const args={...a};
+    if (args.name) args.name=name(args.name);
+    if (Array.isArray(args.names)) args.names=[...new Set(args.names.map(name))];
+    return scopedSend({cmd:'help',args,noNews:true});
+  },
   async colony_reference(a) { return reference.find(a); },
   async colony_chat(a) {
     need(!onlyLook, 'Just answer; your answer is shown in the game.');

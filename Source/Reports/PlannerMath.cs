@@ -7,6 +7,32 @@ namespace ColonyLink
     // Keep advice conservative when a build order or a projected yield is all we have.
     public static class PlannerMath
     {
+        public static int CropCells(double demand, double days, double nutrition)
+        {
+            if (!(demand > 0 && days > 0 && nutrition > 0))
+                throw new ArgumentException("positive demand, cycle and yield required");
+            return checked((int)Math.Ceiling(demand * days / nutrition));
+        }
+
+        // Exact runs only. A bounding rectangle could include excluded terrain or a different zone.
+        public static IEnumerable<int[]> Runs(IEnumerable<(int x, int z)> cells)
+        {
+            foreach (var row in cells.GroupBy(c => c.z).OrderBy(r => r.Key))
+            {
+                int start = row.Min(c => c.x), end = start;
+                foreach (var x in row.Select(c => c.x).OrderBy(x => x))
+                {
+                    if (x > end + 1)
+                    {
+                        yield return new[] { start, row.Key, end, row.Key };
+                        start = x;
+                    }
+                    end = x;
+                }
+                yield return new[] { start, row.Key, end, row.Key };
+            }
+        }
+
         public static bool Enclosed(bool outdoors, int gaps) => !outdoors && gaps == 0;
 
         public static int Unordered(int total, int complete, int queued) =>

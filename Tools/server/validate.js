@@ -2,6 +2,8 @@
 
 const object = x => x !== null && typeof x === 'object' && !Array.isArray(x);
 const schema = {
+  'layout-plan': 'kind w h wind x z',
+  'crop-plan': 'plant x z',
   'starter-base-plan': 'progressOnly',
   'stage-plan': 'stage name',
   'freezer-plan': 'stage x z progressOnly',
@@ -13,7 +15,7 @@ const schema = {
   order: 'id ids on x z choose queue requestId',
   care: 'condition',
   things: 'group find x z x2 z2 forbidden count near limit',
-  'harvest-nearest': 'find count want id x z radius preview requestId',
+  'harvest-nearest': 'find count want id x z radius nearBase preview requestId',
   training: 'id level material by what limit',
   'train-skill': 'id skill level material by what limit progressOnly',
   'resource-report': 'what need',
@@ -33,6 +35,7 @@ const schema = {
   'prepare-for-winter': 'days',
 };
 const required = {
+  'crop-plan': 'plant', def: 'def',
   'stage-open': 'name', 'stage-add': 'stage', remember: 'text', designate: 'order', 'area-edit': 'area',
   mechanics: 'what', 'train-skill': 'skill', 'resource-report': 'what',
   'haul-to-storage': 'find', 'haul-confirm': 'plan', order: 'choose',
@@ -90,6 +93,15 @@ function one(x, reading) {
     if (args.who !== undefined && args.who !== 'colonists') throw Error('Conflicting colonist filter');
     args = { ...args, who:'colonists' };
   }
+  if (reading && cmd==='def' && args.thing!==undefined && args.def===undefined) {
+    const {thing,...rest}=args;
+    args={...rest,def:thing};
+  }
+  if (cmd==='zone-create') {
+    for (const flag of ['sow','cut']) if (args[flag]!==undefined && (args.type!=='grow' || typeof args[flag]!=='boolean'))
+      throw Error('sow and cut require booleans on a growing zone');
+    if (args.preview) throw Error('Use crop-plan for site checks. zone-create places a zone directly.');
+  }
   if (args.preview !== undefined && typeof args.preview !== 'boolean') throw Error('preview must be boolean');
   if (args.preview && !supportsPreview.has(cmd)) throw Error(cmd + ' does not support preview');
   if (cmd === 'propose-plan') {
@@ -101,12 +113,19 @@ function one(x, reading) {
           'preview' in step.args || 'requestId' in step.args) throw Error('Invalid plan step. Use {cmd,args} without preview or requestId.');
     }
   }
+  if (cmd==='layout-plan') {
+    if (!['pair','quad'].includes(args.kind) || ['w','h'].some(k=>args[k]!==undefined &&
+        (!Number.isInteger(args[k]) || args[k]<4 || args[k]>9)) ||
+        (args.wind!==undefined && typeof args.wind!=='boolean') || (args.wind && args.kind!=='quad') ||
+        (args.x===undefined)!==(args.z===undefined)) throw Error('Use pair or quad, w and h 4-9, optional x,z and wind for quad');
+  }
   if (cmd === 'build') {
+    if ('layout' in args) throw Error('Only the player can confirm a generated layout in chat.');
     const items = args.items === undefined ? [args] : args.items;
     if (!Array.isArray(items) || !items.length || items.some(i=>!object(i) || !nonempty(i.def) || !cell(i)))
       throw Error('Each building requires def, x and z');
   }
-  if (['resource-plan','freezer-plan','construction-plan','ready','temperature-report'].includes(cmd) &&
+  if (['crop-plan','resource-plan','freezer-plan','construction-plan','ready','temperature-report'].includes(cmd) &&
       (args.x === undefined) !== (args.z === undefined)) throw Error('Supply both x and z');
   if (args.requestId !== undefined && (!nonempty(args.requestId) || !/^[a-z0-9_-]{1,64}$/i.test(args.requestId)))
     throw Error('requestId needs 1 to 64 letters, digits, underscores or dashes');
@@ -115,7 +134,7 @@ function one(x, reading) {
     for (const [k, v] of Object.entries(args)) {
       if (!allowed.includes(k)) throw Error(cmd + ' accepts ' + allowed.join(', '));
       if (['x','z','x2','z2','level','limit','need','stage'].includes(k) && !Number.isInteger(v)) throw Error(k + ' must be an integer');
-      if (['preview','baby','forbidden','frozen','summary','progressOnly'].includes(k) && typeof v !== 'boolean') throw Error(k + ' must be boolean');
+      if (['preview','baby','forbidden','frozen','summary','progressOnly','nearBase'].includes(k) && typeof v !== 'boolean') throw Error(k + ' must be boolean');
       if (['what','material','stuff','by','skill','group','requestId','plan','receipt','condition'].includes(k) &&
           (typeof v !== 'string' || !v.trim())) throw Error(k + ' must be a nonempty string');
     }

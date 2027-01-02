@@ -2,7 +2,7 @@
 
 Ask ChatGPT or Claude about your RimWorld colony from the **Chat** button in the game. Check food supplies, troubleshoot a workbench, plan a room or ask the assistant to give orders.
 
-**[Download Colony Link 1.10.4 for RimWorld 1.7](https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.4.zip)** · [Local reports](#local-reports) · [Troubleshooting](#troubleshooting) · [Multiplayer](#multiplayer)
+**[Download Colony Link 1.10.5 for RimWorld 1.7](https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.5.zip)** · [Local reports](#local-reports) · [Troubleshooting](#troubleshooting) · [Multiplayer](#multiplayer)
 
 This mod has had limited testing. Back up saves you care about and try it on a spare colony first.
 
@@ -11,7 +11,7 @@ This mod has had limited testing. Back up saves you care about and try it on a s
 ### 1. Put the mod in the right folder
 
 1. Close RimWorld. Subscribe to [Harmony on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) and let Steam finish downloading it.
-2. Download **ColonyLink-1.10.4.zip** using the link above. GitHub's green **Code → Download ZIP** button gives you source files without the compiled mod.
+2. Download **ColonyLink-1.10.5.zip** using the link above. GitHub's green **Code → Download ZIP** button gives you source files without the compiled mod.
 3. In Downloads, right-click the ZIP and choose **Extract All**. Open the extracted folder until you see a folder named `ColonyLink`.
 4. In your Steam Library, right-click **RimWorld** and choose **Manage → Browse local files**. Open the `Mods` folder.
 5. Copy the entire `ColonyLink` folder into `Mods`. If you're updating, move the old copy outside `Mods` first. Keep your `Tools\colony notes.md` file if you created one.
@@ -87,7 +87,7 @@ Use `/health` for mod versions, permissions and grouped log entries, `/mods` for
 
 ## Local reports
 
-Version 1.10.4 includes the local reports, shorter chat history and multiplayer preview checks. The shortcuts run in the local helper without calling the model or issuing game orders. Missing data is reported in chat.
+Version 1.10.5 includes the local reports, shorter chat history and multiplayer preview checks. The report shortcuts below run in the local helper without calling the model or issuing game orders. Missing data is reported in chat.
 
 | Shortcut | What you get |
 | --- | --- |
@@ -113,7 +113,7 @@ Version 1.10.4 includes the local reports, shorter chat history and multiplayer 
 
 ### Planning and approvals
 
-The 1.10.4 ZIP includes the matching mod and chat helper. Update both together.
+The 1.10.5 ZIP includes the matching mod and chat helper. Update both together.
 
 Ask “I just landed, help me set up a base”, “What does stage 2 need?”, “Plan a freezer with power”, “Are we short on wood?” or “Train Lee in construction to level 6”. The helper can gather the relevant facts in one local read before the assistant answers. Site samples still need placement checks. Freezer estimates cover one new cooler and an optional generator. Budget separately for walls, wiring and fuel. Resource estimates separate reserved stacks, loose stock, construction deliveries and pending yields. A projected yield can fall short.
 
@@ -124,6 +124,29 @@ In single-player with orders enabled and god mode off, look for **Game preview o
 - After an approval with a trackable goal, the helper checks progress locally during idle periods, about every 30 seconds while game ticks advance. **/track** watches the last inspected goal, **/progress** refreshes it and **/untrack** stops alerts. One watch per loaded map lasts up to an hour after the last goal interaction. **/new** clears it. Checks never place orders or call a model. Other alerts and story settings are independent.
 
 The helper reads command names and permissions from the connected game, groups compatible simultaneous reads and sends relevant examples. Tool authors can use `starter-base-plan`, `stage-plan`, `freezer-plan`, `training-plan` and `resource-plan`. For the latter, `need` means extra units beyond unfinished construction. Use `colony_look` for `propose-plan` alone. Only the chat helper submits `execute-plan` after approval.
+
+### Building layouts
+
+Send one layout command at a time in game chat. These previews and their confirmations run locally without model calls.
+
+| Command | Preview |
+| --- | --- |
+| `/layout pair 5x6` | Bedroom on the left, storeroom on the right, shared wall, two south entrances, bed and shelf |
+| `/layout quad 5x6` | Research and bedroom to the north, spare and cooled store to the south, a one-cell hall with two exterior doors, bench, bed and shelf |
+| `/layout quad 5x6 wind` | Four rooms plus two opposing turbines east of the building and a conduit between them near the cooler |
+| `/layout quad 5x6 wind 119 111` | Same layout pinned to southwest corner x=119, z=111 |
+
+Each room's interior can be 4 to 9 tiles on either side. The generator uses wood for buildings that need a material. Without coordinates it samples sites near beds or a colonist. Try exact coordinates if the search finds no suitable spot. The text drawing faces north. The shell size excludes turbines and wind clearance.
+
+Review the position, costs and warnings. Send **/build-layout** as the very next message to the same assistant to place the previewed orders, or **/cancel** to discard it. A plain Yes cannot order a layout. The preview expires after 30,000 game ticks. The helper reuses the existing build command, including multiplayer synchronization and permission checks. The game rechecks the pinned site, cost and turbine paths before placing anything. If verification is incomplete, inspect the map and **/orders** before trying again.
+
+The generator places blueprints. Check construction, roof coverage, access, power connections and cooler temperature in game. It skips floors, roof orders, batteries and backup generators. Wind power varies.
+
+### Farming and harvest orders
+
+With the 1.10.5 helper and mod, “Can you mark some berries around my base for harvesting?” and “Also mark the healroot near my base for harvest please” go directly to the game. These are real orders. The shortcut looks within 50 tiles of the center of nearby player beds, with a limit of 10 plants for “some” and 100 otherwise. It stops if there is no clear bed cluster. Multiplayer still uses the game's synchronized order path.
+
+For potato, rice or corn requests about rich soil or feeding the colony, the helper can retrieve a crop plan before asking the model. It estimates a minimum field for one growth cycle using full yields and current human food demand. It assumes no cooking bonus, losses or contributions from existing fields. Check current food, access and growing conditions separately. Suggested cells are unverified until the game accepts the zone. Growing zones can be created with sowing and clearing disabled together.
 
 ## Command details for tool authors
 

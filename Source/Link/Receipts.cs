@@ -69,7 +69,7 @@ namespace ColonyLink
                 if (preview) { Finish("preview"); return; }
                 if (observe == null)
                 {
-                    if (Cmd == "execute-plan" && result is Row report && report.TryGetValue("state", out object outcome))
+                    if ((Cmd == "execute-plan" || Cmd == "build") && result is Row report && report.TryGetValue("state", out object outcome))
                         Finish((string)outcome, (string)report["summary"]);
                     else if (Cmd == "order" && result is Row row && row.TryGetValue("noNewJob", out object idle) && idle != null)
                         Finish("unverified", "some pawns did not take a new job");

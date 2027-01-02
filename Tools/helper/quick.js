@@ -146,6 +146,11 @@ async function quick(asked, send) {
       if (Number.isFinite(r.xpNeeded)) return { answer: r.person + ' needs ' + r.xpNeeded +
         ' XP to reach ' + xp[3] + ' ' + r.goal + ' from level ' + r.level + '.' };
     }
+    const crop=/\b(potatoes|potato|rice|corn)\b/.exec(q);
+    if (scope && crop && /\b(?:plant|grow|growing|sow|field)\b/.test(q) && /\b(?:fertile|rich soil|feed|regrow)\b/.test(q)) {
+      const plant={potatoes:'Plant_Potato',potato:'Plant_Potato',rice:'Plant_Rice',corn:'Plant_Corn'}[crop[1]];
+      return context({'crop-plan':await get('crop-plan',{plant})},4200);
+    }
     const planner = objective(q);
     const task = planner || prefetch(q);
     if (!task) return;

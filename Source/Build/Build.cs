@@ -30,6 +30,7 @@ namespace ColonyLink
         [Command("build", "order one or more buildings {def, stuff?, x,z, rot?: 0 north 1 east 2 south 3 west} or {items:[{def,stuff?,x,z,rot?}], preview?: true only checks, and shows places, cost and what is missing}; for walls and rows build-area is shorter", "Act")]
         public static object Build(Args a)
         {
+            if (Has(a, "layout")) return LayoutPlans.Place(a);
             Map m = CurrentMap();
             var items = Has(a, "items") ? Items(a["items"]).Select(o => o as Args ?? throw new ArgumentException("items are objects")).ToList() : new List<Args>
             {

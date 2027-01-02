@@ -12,7 +12,7 @@ namespace ColonyLink
     using Row = Dictionary<string, object>;
 
     // Food: what is there, what is eaten, what grows, and how long that lasts.
-    public static class FoodPlan
+    public static partial class FoodPlan
     {
         const float RestingPart = 0.55f; // plants rest at night, so they grow this part of a day
         const float ColdestForCrops = 6f;
