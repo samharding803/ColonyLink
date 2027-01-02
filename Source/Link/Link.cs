@@ -231,6 +231,8 @@ namespace ColonyLink
                         throw new InvalidOperationException("the game is still loading");
                     }
 
+                    if (r.Scope == null && (cmd == "propose-plan" || cmd == "execute-plan"))
+                        throw new InvalidOperationException("plans require a scoped game chat");
                     if (r.Scope != null)
                         RequestShape.CheckScope(r.Scope, Snapshot.Scope);
                     result = Run(cmd, args, r.LookOnly, r);

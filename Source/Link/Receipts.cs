@@ -69,7 +69,9 @@ namespace ColonyLink
                 if (preview) { Finish("preview"); return; }
                 if (observe == null)
                 {
-                    if (Cmd == "order" && result is Row row && row.TryGetValue("noNewJob", out object idle) && idle != null)
+                    if (Cmd == "execute-plan" && result is Row report && report.TryGetValue("state", out object outcome))
+                        Finish((string)outcome, (string)report["summary"]);
+                    else if (Cmd == "order" && result is Row row && row.TryGetValue("noNewJob", out object idle) && idle != null)
                         Finish("unverified", "some pawns did not take a new job");
                     else if (Coop.On && Cmd is "order" or "gizmo" or "target" or "menu-choose")
                         Finish("submitted", "waiting for game effects; inspect live state");

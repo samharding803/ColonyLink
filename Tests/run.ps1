@@ -10,7 +10,7 @@ try {
     if ($LASTEXITCODE) { throw "Node tests failed" }
     node Tests/replay.js
     if ($LASTEXITCODE) { throw "Replay failed" }
-    foreach ($suite in 'planning','reports','nutrition','orders','receipts') {
+    foreach ($suite in 'planning','reports','nutrition','orders','receipts','resources','planners','approval') {
         pwsh -NoProfile -File (Join-Path $PSScriptRoot "$suite.ps1")
         if ($LASTEXITCODE) { throw "$suite checks failed" }
     }

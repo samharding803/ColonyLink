@@ -111,6 +111,20 @@ Version 1.10.3 includes the local reports, shorter chat history and multiplayer 
 - Reports use new reads. For consecutive reports in the same assistant session the helper can send just the changes twice before sending a full report again. It resets the comparison after a map or save change, a rewind, a new chat or a long gap. Up to three recent local replies can accompany a follow-up. Pending warnings stay visible.
 - Food days use current consumption and reachable food allowed for at least one resident. They exclude future harvests, nursing and cooking gains. A pooled estimate cannot guarantee enough food for every diet. The food report, checkup, winter plan and food warnings share the same calculation within a game frame and tick.
 
+### Planning and approvals on main
+
+These changes need a matching build of the mod and helper from source. The 1.10.3 download is unchanged.
+
+Ask “I just landed, help me set up a base”, “What does stage 2 need?”, “Plan a freezer with power”, “Are we short on wood?” or “Train Lee in construction to level 6”. The helper can gather the relevant facts in one local read before the assistant answers. Site samples still need placement checks. Freezer estimates cover one new cooler and an optional generator. Budget separately for walls, wiring and fuel. Resource estimates separate reserved stacks, loose stock, construction deliveries and pending yields. A projected yield can fall short.
+
+In single-player with orders enabled and god mode off, look for **Game preview only** below the answer. Check the listed steps. Reply **Yes** or **Approved** as your very next message to the same assistant, or use **/cancel**. A bare approval without a current preview sends no orders. For other actions, describe what you want explicitly.
+
+- One preview supports up to six steps involving harvesting, mining, roof areas, building placement or ordering an open design. Designs with furniture transfers or blocked cells need separate handling.
+- The helper keeps the approval in memory. It expires after 30,000 game ticks. Switching maps, reloading, intervening messages or changed targets can invalidate it. Accepted orders can still take time to finish. Check **/orders** before retrying partial or uncertain results.
+- After an approval with a trackable goal, the helper checks progress locally during idle periods, about every 30 seconds while game ticks advance. **/track** watches the last inspected goal, **/progress** refreshes it and **/untrack** stops alerts. One watch per loaded map lasts up to an hour after the last goal interaction. **/new** clears it. Checks never place orders or call a model. Other alerts and story settings are independent.
+
+The helper reads command names and permissions from the connected game, groups compatible simultaneous reads and sends relevant examples. Tool authors can use `starter-base-plan`, `stage-plan`, `freezer-plan`, `training-plan` and `resource-plan`. For the latter, `need` means extra units beyond unfinished construction. Use `colony_look` for `propose-plan` alone. Only the chat helper submits `execute-plan` after approval.
+
 ## Command details for tool authors
 
 - `mechanics` reads costs, construction requirements and wind obstruction. `resource-report` separates stored, reserved, forbidden and loose units. It excludes whole reserved stacks from the available count.

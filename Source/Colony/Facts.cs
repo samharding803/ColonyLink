@@ -48,25 +48,8 @@ namespace ColonyLink
         public static object Resources(Args a)
         {
             Map m = CurrentMap();
-            var d = Kit.Def<ThingDef>(Text(a, "what"), "item");
-            if (!Kit.Known(d) || d.category != ThingCategory.Item) throw new ArgumentException("choose an item");
-            int stored = 0, held = 0, outside = 0, forbidden = 0;
-            foreach (var t in m.listerThings.ThingsOfDef(d))
-            {
-                if (!Kit.Seen(t) || (t.Faction != null && t.Faction != Faction.OfPlayer)) continue;
-                if (t.IsForbidden(Faction.OfPlayer)) forbidden += t.stackCount;
-                else if (!t.IsInAnyStorage()) outside += t.stackCount;
-                else
-                {
-                    stored += t.stackCount;
-                    if (m.reservationManager.IsReserved(t)) held += t.stackCount;
-                }
-            }
-            int need = Math.Max(0, Int(a, "need", 0));
-            return new Row { ["item"] = d.defName, ["stored"] = stored, ["reservedStacksUnits"] = held,
-                ["available"] = stored - held, ["outsideStorage"] = outside, ["forbidden"] = forbidden,
-                ["shortfall"] = Math.Max(0, need - (stored - held)), ["tick"] = Find.TickManager.TicksGame,
-                ["basis"] = "whole reserved stacks excluded; paths and future consumption not checked" };
+            var d = ResourcePlan.Item(Text(a, "what"));
+            return ResourcePlan.Inventory(m, d, Int(a, "need", 0));
         }
 
         [Command("construction-plan", "check site, stock, power and builder {what or list, count?, stuff?, x?, z?}; includes optional training if a builder lacks skill", "Read")]

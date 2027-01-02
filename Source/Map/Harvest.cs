@@ -14,14 +14,17 @@ namespace ColonyLink
     // Finds the nearest plants worth harvesting and orders them, so nobody has to search, sort and check by hand.
     public static class Harvest
     {
-        static float Yield(Plant p)
+        internal static float Yield(Plant p)
         {
             float full = p.def.plant.harvestYield * (0.5f + 0.5f * Mathf.InverseLerp(p.def.plant.harvestMinGrowth, 1f, p.Growth)) * Mathf.Lerp(0.5f, 1f, (float)p.HitPoints / p.MaxHitPoints);
             return p.def.plant.harvestYieldAffectedByDifficulty ? full * Find.Storyteller.difficulty.cropYieldFactor : full;
         }
 
         [Command("harvest-nearest", "find and order the nearest ripe plants in one step {find?: plant or product such as berries, healroot or wood (trees need find), count?: plants, default 20, want?: stop when this much product is ordered, id?: center on this colonist (not a worker assignment), or x,z?: near here, default group center, radius?, preview?: true}; skips what is unseen, out of reach, in growing zones or ordered already, and says who will do it", "Act")]
-        public static object Nearest(Args a)
+        public static object Nearest(Args a) => SelectPlants(a, null, out _);
+
+        // A plan compares exact identities, not just a count or an expected yield.
+        internal static Row SelectPlants(Args a, List<Plant> targets, out IntVec3 near, List<string> approved = null)
         {
             Map m = CurrentMap();
             string find = Text(a, "find");
@@ -39,7 +42,8 @@ namespace ColonyLink
             Pawn center = Has(a, "id") ? Kit.Pawn(a) : null;
             if (center != null && !people.Contains(center))
                 throw new ArgumentException("choose a mobile colonist on this map");
-            IntVec3 near = center != null ? center.Position : at ? Kit.Cell(a, m) : new IntVec3((int)people.Average(p => p.Position.x), 0, (int)people.Average(p => p.Position.z));
+            var origin = center != null ? center.Position : at ? Kit.Cell(a, m) : new IntVec3((int)people.Average(p => p.Position.x), 0, (int)people.Average(p => p.Position.z));
+            near = origin;
             var tools = new Designator[] { new Designator_PlantsHarvest(), new Designator_PlantsHarvestWood() };
 
             int already = 0, blocked = 0, outside = 0;
@@ -48,8 +52,8 @@ namespace ColonyLink
             var products = new Dictionary<string, float>();
             var ripe = m.listerThings.ThingsInGroup(ThingRequestGroup.Plant).OfType<Plant>()
                 .Where(p => p.HarvestableNow && !p.Blighted && p.def.plant.harvestedThingDef != null && (find == null ? p.def.plant.harvestTag == "Standard" : Kit.Match(find, p.def.defName, p.def.label, p.def.plant.harvestedThingDef.defName, p.def.plant.harvestedThingDef.label)))
-                .Where(p => Kit.Seen(p) && p.Position.DistanceTo(near) <= radius && !(m.zoneManager.ZoneAt(p.Position) is Zone_Growing))
-                .OrderBy(p => p.Position.DistanceToSquared(near)).ThenBy(p => p.thingIDNumber);
+                .Where(p => Kit.Seen(p) && p.Position.DistanceTo(origin) <= radius && !(m.zoneManager.ZoneAt(p.Position) is Zone_Growing))
+                .OrderBy(p => p.Position.DistanceToSquared(origin)).ThenBy(p => p.thingIDNumber);
             foreach (Plant p in ripe)
             {
                 if (chosen.Count >= most || total >= want)
@@ -82,6 +86,8 @@ namespace ColonyLink
 
                 if (!preview)
                 {
+                    if (approved != null && (chosen.Count >= approved.Count || approved[chosen.Count] != p.ThingID))
+                        throw new InvalidOperationException("harvest selection changed");
                     tool.DesignateThing(p);
                     if (m.designationManager.DesignationOn(p, DesignationDefOf.HarvestPlant) == null)
                     {
@@ -100,6 +106,7 @@ namespace ColonyLink
 
             if (chosen.Count == 0)
                 throw new ArgumentException("nothing new to harvest" + (find == null ? "" : " for " + find) + " near " + Kit.At(near) + (already > 0 ? "; " + already + " ordered already" : "") + (outside > 0 ? "; " + outside + " are outside everyone's allowed area" : "") + (blocked > 0 ? "; " + blocked + " cannot be reached or ordered" : ""));
+            targets?.AddRange(chosen);
             return new Row
             {
                 ["preview"] = preview ? true : (object)null,

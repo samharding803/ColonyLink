@@ -2,6 +2,12 @@
 
 const object = x => x !== null && typeof x === 'object' && !Array.isArray(x);
 const schema = {
+  'starter-base-plan': 'progressOnly',
+  'stage-plan': 'stage name',
+  'freezer-plan': 'stage x z progressOnly',
+  'training-plan': 'id skill level material by progressOnly',
+  'resource-plan': 'what need x z',
+  'propose-plan': 'steps',
   draft: 'id ids on fire requestId',
   move: 'id moves x z draft near queue requestId',
   order: 'id ids on x z choose queue requestId',
@@ -27,6 +33,7 @@ const schema = {
   'prepare-for-winter': 'days',
 };
 const required = {
+  'stage-open': 'name', 'stage-add': 'stage', remember: 'text', designate: 'order', 'area-edit': 'area',
   mechanics: 'what', 'train-skill': 'skill', 'resource-report': 'what',
   'haul-to-storage': 'find', 'haul-confirm': 'plan', order: 'choose',
 };
@@ -53,24 +60,61 @@ function checkAction(cmd, args) {
     if (args[key] !== undefined && typeof args[key] !== 'boolean') throw Error(key + ' must be boolean');
   }
 }
+// Generated from help on connection. The mod remains authoritative for permissions.
+function catalog(raw) {
+  const flags = new Map();
+  if (!raw) return flags;
+  for (const [i, group] of raw.split('|').entries())
+    for (const name of group.split(' ').filter(Boolean)) flags.set(name, i === 1);
+  return flags;
+}
+const registry = catalog(process.env.COLONYLINK_COMMANDS);
+const aliases = { people: 'pawns', colonists: 'pawns', 'growing-zones': 'zones' };
+const supportsPreview = new Set(['harvest-nearest','designate','build','build-area','copy-area','floor','install','undo','slaughter-set','mod-set']);
 function one(x, reading) {
   if (!object(x) || typeof x.cmd !== 'string' || !x.cmd.trim()) throw Error('Each command needs a cmd string.');
-  const { cmd } = x;
-  if (reading && actions.has(cmd)) throw Error(cmd + ' is an order, never a read');
+  const alias = reading && Object.hasOwn(aliases,x.cmd) && !registry.has(x.cmd);
+  const cmd = alias ? aliases[x.cmd] : x.cmd;
+  if (cmd === 'execute-plan') throw Error('Only the in-game player can confirm the displayed proposal.');
+  if (registry.size && !registry.has(cmd) && !cmd.startsWith('test-'))
+    throw Error(cmd === 'grow' ? 'Use zones to inspect growing zones. Use zone-create to create one.' : 'Unknown command. Use colony_help with find.');
+  if (reading && (actions.has(cmd) || registry.get(cmd))) throw Error(cmd + ' is an order. Use colony_order even for preview:true.');
   const extra = Object.keys(x).filter(k => !['cmd','args'].includes(k));
   const allowed = Object.hasOwn(schema, cmd) ? schema[cmd].split(' ') : null;
   // Only repair flat arguments for explicitly listed reads. Never rewrite a mutation.
   if (extra.length && (!reading || x.args !== undefined || !allowed || !extra.every(k => allowed.includes(k))))
     throw Error('Put command fields inside args, for example {"cmd":"things","args":{"group":"items"}}.');
-  const args = extra.length ? Object.fromEntries(extra.map(k => [k, x[k]])) : x.args === undefined ? {} : x.args;
+  let args = extra.length ? Object.fromEntries(extra.map(k => [k, x[k]])) : x.args === undefined ? {} : x.args;
   if (!object(args)) throw Error(cmd + ' needs an args object.');
+  if (alias && x.cmd === 'colonists') {
+    if (args.who !== undefined && args.who !== 'colonists') throw Error('Conflicting colonist filter');
+    args = { ...args, who:'colonists' };
+  }
+  if (args.preview !== undefined && typeof args.preview !== 'boolean') throw Error('preview must be boolean');
+  if (args.preview && !supportsPreview.has(cmd)) throw Error(cmd + ' does not support preview');
+  if (cmd === 'propose-plan') {
+    if (!reading || !Array.isArray(args.steps) || !args.steps.length || args.steps.length > 6)
+      throw Error('Use colony_look propose-plan with 1–6 steps');
+    for (const step of args.steps) {
+      if (!['harvest-nearest','designate','area-edit','build','design-build'].includes(step?.cmd) ||
+          !object(step.args) || Object.keys(step).some(k=>!['cmd','args'].includes(k)) ||
+          'preview' in step.args || 'requestId' in step.args) throw Error('Invalid plan step. Use {cmd,args} without preview or requestId.');
+    }
+  }
+  if (cmd === 'build') {
+    const items = args.items === undefined ? [args] : args.items;
+    if (!Array.isArray(items) || !items.length || items.some(i=>!object(i) || !nonempty(i.def) || !cell(i)))
+      throw Error('Each building requires def, x and z');
+  }
+  if (['resource-plan','freezer-plan','construction-plan','ready','temperature-report'].includes(cmd) &&
+      (args.x === undefined) !== (args.z === undefined)) throw Error('Supply both x and z');
   if (args.requestId !== undefined && (!nonempty(args.requestId) || !/^[a-z0-9_-]{1,64}$/i.test(args.requestId)))
     throw Error('requestId needs 1 to 64 letters, digits, underscores or dashes');
   if (actions.has(cmd)) checkAction(cmd, args);
   if (allowed) {
     for (const [k, v] of Object.entries(args)) {
       if (!allowed.includes(k)) throw Error(cmd + ' accepts ' + allowed.join(', '));
-      if (['x','z','x2','z2','level','limit','need'].includes(k) && !Number.isInteger(v)) throw Error(k + ' must be an integer');
+      if (['x','z','x2','z2','level','limit','need','stage'].includes(k) && !Number.isInteger(v)) throw Error(k + ' must be an integer');
       if (['preview','baby','forbidden','frozen','summary','progressOnly'].includes(k) && typeof v !== 'boolean') throw Error(k + ' must be boolean');
       if (['what','material','stuff','by','skill','group','requestId','plan','receipt','condition'].includes(k) &&
           (typeof v !== 'string' || !v.trim())) throw Error(k + ' must be a nonempty string');
@@ -97,4 +141,4 @@ function validate(input, reading) {
   if (new Set(ids).size !== ids.length) throw Error('duplicate requestId within batch');
   return { cmds, lookOnly: reading, stopOnError: !reading && stopOnError !== false };
 }
-module.exports = { validate };
+module.exports = { validate, catalog };

@@ -144,6 +144,8 @@ namespace ColonyLink
             var r = new Row
             {
                 ["to"] = with,
+                ["firstLine"] = fresh[0].N,
+                ["lastLine"] = Lines[Lines.Count - 1].N,
                 ["messages"] = fresh.Select(l => (object)l.Text).ToList(),
                 ["trouble"] = trouble
             };
@@ -174,7 +176,8 @@ namespace ColonyLink
 
             return new Row
             {
-                ["shown"] = true
+                ["shown"] = true,
+                ["line"] = Lines[Lines.Count - 1].N
             };
         }
 
@@ -197,12 +200,10 @@ namespace ColonyLink
                         ["messages"] = new List<object>(),
                         ["wokeFor"] = "threat"
                     };
-                return clock.Elapsed.TotalSeconds >= s ? new Row
-                {
-                    ["messages"] = new List<object>()
-                }
-
-                : null;
+                if (clock.Elapsed.TotalSeconds < s) return null;
+                var idle = new Row { ["messages"] = new List<object>() };
+                if (helper) Snapshot.Stamp(idle);
+                return idle;
             }, s + 5)
             {
                 Park = true

@@ -93,6 +93,9 @@ namespace ColonyLink {
             var preview = Receipts.Begin("build",new Row { ["preview"] = true });
             preview.Observe(null,null);
             Check(preview,"preview");
+            var partial = Receipts.Begin("execute-plan",new Row());
+            partial.Observe(new Row { ["state"] = "partial", ["summary"] = "1/2 orders accepted" },null);
+            Check(partial,"partial");
             var fail = Receipts.Begin("build",new Row { ["requestId"] = "once" });
             fail.Observe(null,"refused");
             Check(fail,"failed");

@@ -55,6 +55,7 @@ function connectorEnv(state, onlyLook) {
   const env = {};
   if (onlyLook) env.COLONYLINK_ONLY_LOOK = '1';
   if (state.scope) env.COLONYLINK_SCOPE = state.scope;
+  if (state.catalog) env.COLONYLINK_COMMANDS = state.catalog;
   if (state.metrics) env.COLONYLINK_METRICS = state.metrics;
   return env;
 }

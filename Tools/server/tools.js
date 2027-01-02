@@ -4,6 +4,7 @@ const { spawn } = require('child_process');
 const { send, tailLog, readPicture } = require('./link');
 const reference = require('./reference');
 const { validate } = require('./validate');
+const dispatch = require('./batch').batcher(send);
 
 const call = {
   type: 'object',
@@ -18,12 +19,13 @@ const call = {
 };
 
 const LOOK = `Read the RimWorld game without changing it. Use {cmd,args} or {cmds:[{cmd,args}]}. Use the smallest relevant query. Exact arguments: colony_help.
+Plans: starter-base-plan {}, stage-plan {stage}, freezer-plan {stage?}, training-plan {id?,skill?,level?}, resource-plan {what,need?}. In game propose-plan {steps:[{cmd,args}]} previews a pending plan. Only the player can execute it.
 Prefer compact reads: mechanics (live def), resource-report, train-skill, construction-plan, prepare-for-winter, diagnose-pawn, diagnose-production, diagnose-power, temperature-report, emergency-report, optimize-storage, haul-to-storage (plan only), order-status (receipt).
 Commands: checkup (how the colony is doing, worst first) food (stock, use, crops) ready (can this be built now) training (construction experience for least material) gear-best (stock against what people have) usage (tokens of the game chat) memory (your notes about this colony) standing (orders the mod carries out by itself) goal crew (best spread of work, gaps) stations (saved battle stations) trade-list (what to sell and buy with every trader) story (the history book and its facts) | designs (the open design and saved ones) design-spot (free places for a building) stages (the growing base plan) | overview status changes events letters deaths alert-info | pawns pawn care animals social mood gear | map cell things thing rooms heat (does a room hold heat, forecast with fires) power soil zones orders plans | stock bills recipes settings work schedule assign surgeries | combat aim sight cover (compare shooting spots: range, cover, hit chance) raid-plan (who attacks, how, and where to stand) raid-review (after a fight) raid-replay (who stood where, and what went wrong) raid-routes (where attackers would come in) menu gizmos | research factions quests quest-people ideo | buildable defs def | traders trade load-list | world world-tile world-find world-object world-info caravans | start new-game-options (new games) | windows panel (any open window or side panel as text) | wait (until something happens) | storyteller saves selected errors | mods (running, or installed) mod (one mod and what it adds) mod-search mod-info (Steam Workshop) mod-downloads mod-lists (of each colony, with changes) save-mods (does a save still fit) mod-errors (which mod is behind an error); these work at the main menu too
 Positions are x,z; north is larger z. Everything the player cannot see is left out.`;
 
 const ORDER = `Give orders in the RimWorld game, only what a player could do by hand. Exact arguments: colony_help.
-Use {cmd,args}. A receipt is not proof of completion. Use order-status before retry. haul-confirm {plan} only after explicit confirmation of a haul-to-storage plan.
+Use {cmd,args}. Send harvest-nearest previews here with preview:true. A receipt is not proof of completion. Use order-status before retry. haul-confirm {plan} only after explicit confirmation of a haul-to-storage plan.
 Commands: remember forget (notes about this colony for later sessions) speak-up (warnings on or off) link-settings (the mod's settings) goal-set | story-set story-add (the history book of the colony) | design (draw a room with cost and tips first) design-edit design-build design-save design-drop stage-add stage-open stage-remove (a base plan that grows in stages) | standing-set standing-remove (work the mod does by itself: keep a stock, chop, mine, hunt, cut blight, allow drops, warn) crew-set (spreads the work, also by itself) weapons-best | station-set station-go station-end station-clear station-remove raid-replay-show | pause play tick (runs, then pauses; until:[...] stops earlier) hold look-at select map-switch tab | harvest-nearest (finds and orders ripe plants) designate undo build build-area copy-area floor install zone-create zone-edit zone-set area-edit plan-set | draft move attack stop order (right-click menu) equip wear drop | gizmo target world-target | work-set schedule-set assign-set pawn-set policy-set owner-set prisoner surgery-set rename banish | bill-set bill-copy bill-move bill-remove storage-set storage-link slaughter-set | research-set quest-accept letter dialog | trade-list-set trade-fill trade-set trade-accept trade-cancel | caravan-form load-set caravan-menu caravan-go | role-set ritual | windows: press window-set window-close menu-choose | new-game new-game-set start-people world-pick load-game save storyteller-set quit | mod-install mod-remove mod-set save-delete (the player clicks yes for these) mod-list-save | practice (exact copy of the colony to try things on; the player clicks yes) practice-raid practice-keep practice-end | only while the player has testing tools on (status shows testing): test-event test-spawn test-person test-research test-build
 Confirm with the player first when something cannot be undone. Use preview:true where a command has it, and undo when a batch went wrong.`;
 
@@ -55,7 +57,11 @@ const need = (ok, message) => { if (!ok) throw new Error(message); };
 async function game(a, lookOnly) {
   a = validate(a, lookOnly);
   need(!onlyLook || lookOnly || (a.cmds ? a.cmds.map((c) => c && c.cmd) : [a.cmd]).every((c) => NOTES.includes(c)), 'The player has not asked for anything yet, so no orders now. Offer it, and do it when they say yes.');
-  return send(a);
+  const list = a.cmds || [a];
+  if (list.some(x => x.cmd === 'propose-plan'))
+    need(!onlyLook && !!process.env.COLONYLINK_METRICS && !!process.env.COLONYLINK_SCOPE && !a.cmds,
+      'Propose a single plan outside a batch, in a player-initiated chat turn.');
+  return dispatch(a);
 }
 
 const run = {

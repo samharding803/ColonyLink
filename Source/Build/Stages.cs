@@ -64,7 +64,13 @@ namespace ColonyLink
 
         static Piece Named(string name) => list.FirstOrDefault(p => p.Name.Equals(name, StringComparison.OrdinalIgnoreCase)) ?? throw new ArgumentException("no " + name + " in the base plan; see stages");
 
-        static List<string> Missing(Piece p)
+        internal static List<Piece> OnMap(Map map)
+        {
+            store.Need();
+            return list.Where(p => p.Draft.Map == map).OrderBy(p => p.Stage).ToList();
+        }
+
+        internal static List<string> Missing(Piece p)
         {
             var l = new List<string>();
             int people = p.Draft.Map.mapPawns.FreeColonistsSpawnedCount;
@@ -170,10 +176,15 @@ namespace ColonyLink
             Piece p = Named(Text(a, "name") ?? throw new ArgumentException("missing name"));
             if (p.State == "built")
                 throw new InvalidOperationException(p.Name + " is built already");
+            return Designs.OpenNow(Drawing(p));
+        }
+
+        internal static Draft Drawing(Piece p)
+        {
             Draft d = Designs.Copy(p.Draft);
             d.Stage = p.Name;
             d.From = p.Takes.Select(t => list.FirstOrDefault(q => q.Name == t)).Where(q => q != null && q.Draft.Map == d.Map).Select(q => q.Draft.Rect).ToList();
-            return Designs.OpenNow(d);
+            return d;
         }
 
         [Command("stage-remove", "take a room out of the base plan {name}; what is built stays", "Act")]
