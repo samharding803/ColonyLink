@@ -2,7 +2,7 @@
 
 Ask ChatGPT or Claude about your RimWorld colony from the **Chat** button in the game. Check food supplies, troubleshoot a workbench, plan a room or ask the assistant to give orders.
 
-**[Download Colony Link 1.10.3 for RimWorld 1.7](https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.3.zip)** · [Local reports](#local-reports) · [Troubleshooting](#troubleshooting) · [Multiplayer](#multiplayer)
+**[Download Colony Link 1.10.4 for RimWorld 1.7](https://github.com/samharding803/ColonyLink/raw/main/Download/ColonyLink-1.10.4.zip)** · [Local reports](#local-reports) · [Troubleshooting](#troubleshooting) · [Multiplayer](#multiplayer)
 
 This mod has had limited testing. Back up saves you care about and try it on a spare colony first.
 
@@ -11,7 +11,7 @@ This mod has had limited testing. Back up saves you care about and try it on a s
 ### 1. Put the mod in the right folder
 
 1. Close RimWorld. Subscribe to [Harmony on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) and let Steam finish downloading it.
-2. Download **ColonyLink-1.10.3.zip** using the link above. GitHub's green **Code → Download ZIP** button gives you source files without the compiled mod.
+2. Download **ColonyLink-1.10.4.zip** using the link above. GitHub's green **Code → Download ZIP** button gives you source files without the compiled mod.
 3. In Downloads, right-click the ZIP and choose **Extract All**. Open the extracted folder until you see a folder named `ColonyLink`.
 4. In your Steam Library, right-click **RimWorld** and choose **Manage → Browse local files**. Open the `Mods` folder.
 5. Copy the entire `ColonyLink` folder into `Mods`. If you're updating, move the old copy outside `Mods` first. Keep your `Tools\colony notes.md` file if you created one.
@@ -87,7 +87,7 @@ Use `/health` for mod versions, permissions and grouped log entries, `/mods` for
 
 ## Local reports
 
-Version 1.10.3 includes the local reports, shorter chat history and multiplayer preview checks. The shortcuts run in the local helper without calling the model or issuing game orders. Missing data is reported in chat.
+Version 1.10.4 includes the local reports, shorter chat history and multiplayer preview checks. The shortcuts run in the local helper without calling the model or issuing game orders. Missing data is reported in chat.
 
 | Shortcut | What you get |
 | --- | --- |
@@ -111,9 +111,9 @@ Version 1.10.3 includes the local reports, shorter chat history and multiplayer 
 - Reports use new reads. For consecutive reports in the same assistant session the helper can send just the changes twice before sending a full report again. It resets the comparison after a map or save change, a rewind, a new chat or a long gap. Up to three recent local replies can accompany a follow-up. Pending warnings stay visible.
 - Food days use current consumption and reachable food allowed for at least one resident. They exclude future harvests, nursing and cooking gains. A pooled estimate cannot guarantee enough food for every diet. The food report, checkup, winter plan and food warnings share the same calculation within a game frame and tick.
 
-### Planning and approvals on main
+### Planning and approvals
 
-These changes need a matching build of the mod and helper from source. The 1.10.3 download is unchanged.
+The 1.10.4 ZIP includes the matching mod and chat helper. Update both together.
 
 Ask “I just landed, help me set up a base”, “What does stage 2 need?”, “Plan a freezer with power”, “Are we short on wood?” or “Train Lee in construction to level 6”. The helper can gather the relevant facts in one local read before the assistant answers. Site samples still need placement checks. Freezer estimates cover one new cooler and an optional generator. Budget separately for walls, wiring and fuel. Resource estimates separate reserved stacks, loose stock, construction deliveries and pending yields. A projected yield can fall short.
 

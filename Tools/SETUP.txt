@@ -1,4 +1,4 @@
-COLONY LINK 1.10.3  |  RimWorld 1.7  |  Windows and Steam
+COLONY LINK 1.10.4  |  RimWorld 1.7  |  Windows and Steam
 ==========================================================
 
 Back up saves you care about and try the mod on a spare colony first.
@@ -9,8 +9,8 @@ For local reports, follow steps 1, 2 and 4. For AI answers, do step 3 too.
 Close RimWorld. Subscribe to Harmony on Steam and wait for it to download.
 https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077
 
-If you already extracted ColonyLink-1.10.3.zip, you have the right files.
-Use the same 1.10.3 ZIP on every computer.
+If you already extracted ColonyLink-1.10.4.zip, you have the right files.
+Use the same 1.10.4 ZIP on every computer.
 
 Right-click the ZIP in Downloads and choose Extract All. Open the extracted
 folder. The separate colony-link.mcpb file is only for Claude Desktop.
@@ -120,6 +120,18 @@ Run codex or claude in Command Prompt to check your sign-in.
 
 Orders blocked? Only the player can change "Look only" in the mod settings.
 Multiplayer also limits some orders. Everyone needs the same mod version.
+
+Planning and approvals
+----------------------
+Ask for a starter base, stage, freezer, training or resource plan.
+In single-player with orders enabled and god mode off, check the steps
+under Game preview only. Reply Yes or Approved immediately to the same
+assistant to order those steps. Use /cancel to discard the preview.
+Check /orders before retrying. Accepted work may still be unfinished.
+
+Use /track to watch the last inspected goal, /progress to check it now
+or /untrack to stop. Approving a trackable plan starts a local watch.
+These checks use no model calls and never issue orders.
 
 Local reports
 -------------
