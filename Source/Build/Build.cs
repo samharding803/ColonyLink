@@ -64,6 +64,7 @@ namespace ColonyLink
                 plan.Add((b, stuff, c, new Rot4(r)));
             }
 
+            WindSpacing.Check(m, plan.Select(p => (p.b.PlacingDef,p.c,p.rot)));
             var done = new Placing(m, preview);
             foreach (var(b, stuff, c, rot)in plan)
             {

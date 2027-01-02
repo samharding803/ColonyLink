@@ -35,6 +35,7 @@ namespace ColonyLink
             public readonly HashSet<string> Materials = new();
             public readonly HashSet<IntVec3> Cells = new();
             public readonly List<string> Ids = new();
+            public readonly List<WindSpacing.Site> Turbines = new();
         }
 
         static PlanGate.Offer<List<Step>> current;
@@ -134,6 +135,7 @@ namespace ColonyLink
                     var c = Kit.Cell(a, m);
                     var rot = new Rot4(Int(a, "rot", 0));
                     foreach (var cell in Draft.Covers(d, c, rot).Cells) step.Cells.Add(cell);
+                    if (d.defName == "WindTurbine") step.Turbines.Add(new WindSpacing.Site(c,rot,d.Size));
                     step.Summary = "Build " + d.defName + " at " + Kit.At(c) + ", rotation " + rot.AsInt;
                     step.Fingerprint = Json.Write(r["at"]);
                 }
@@ -141,6 +143,9 @@ namespace ColonyLink
                 {
                     r = Designs.InspectForApproval(m);
                     var draft = Designs.Now;
+                    step.Turbines.AddRange(draft.Parts.Where(p => !p.There && p.Def.defName=="WindTurbine")
+                        .Select(p => new WindSpacing.Site(draft.Cell(p),p.Rot,p.Def.Size)));
+                    WindSpacing.Check(m,draft.Parts.Where(p=>!p.There).Select(p=>(p.Def,draft.Cell(p),p.Rot)));
                     foreach (var p in draft.Parts)
                         foreach (var c in Draft.Covers(p.Def, draft.Cell(p), p.Rot).Cells) step.Cells.Add(c);
                     step.Summary = "Order open design " + r["size"] + " at " + r["corner"] + " (" + Counts((Row)r["kinds"]) + ")";
@@ -179,6 +184,9 @@ namespace ColonyLink
             foreach (var (cmd, args) in PlanGate.Parse(a))
             {
                 Step step = Preview(m, cmd, args);
+                foreach (var turbine in step.Turbines)
+                    foreach (var prior in steps.SelectMany(s=>s.Turbines))
+                        WindSpacing.CheckPair(prior,turbine);
                 // A roofing area may cover building sites, but never allow two conflicting work orders.
                 if (cmd != "area-edit" && step.Cells.Any(c => !used.Add(c)))
                     throw new ArgumentException("overlapping targets, split the plan");

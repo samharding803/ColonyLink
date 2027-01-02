@@ -130,6 +130,7 @@ namespace ColonyLink
             if (d.Map != Find.CurrentMap)
                 throw new InvalidOperationException("the design is on another map");
             Judge(d);
+            WindSpacing.Check(d.Map, d.Parts.Where(p => !p.There).Select(p => (p.Def,d.Cell(p),p.Rot)));
             var done = new Placing(d.Map, false);
             foreach (IntVec3 c in Dig(d))
                 if (d.Map.designationManager.DesignationAt(c, DesignationDefOf.Mine) == null)

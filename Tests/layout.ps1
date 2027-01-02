@@ -65,3 +65,29 @@ if ($env:RIMWORLD_LAYOUT_REFS) {
     if (@($paths.Values | Where-Object { $_ -eq 2 }).Count -ne 42) { throw 'Unexpected clearance overlap' }
     'RimWorld wind paths confirmed with 42 shared cells'
 }
+if ($env:RIMWORLD_LAYOUT_REFS) {
+    $source = Get-Content (Join-Path $PSScriptRoot '../Source/Build/WindSpacing.cs') -Raw
+    $refs = @('System.Collections','System.Linq','System.Runtime','System.Runtime.Extensions',
+        "$env:RIMWORLD_LAYOUT_REFS/Assembly-CSharp.dll","$env:RIMWORLD_LAYOUT_REFS/UnityStubs.dll")
+    Add-Type -CompilerOptions "/nowarn:1701" -ReferencedAssemblies $refs -TypeDefinition ($source + @"
+namespace ColonyLink {
+    static class Kit { public static bool Seen(Thing t) => throw new NotSupportedException(); }
+    public static class WindRegression {
+        public static void Run() {
+            var size = new IntVec2(7,2);
+            foreach (bool east in new[] { true, false }) {
+                var a = new WindSpacing.Site(new IntVec3(107,0,96),new Rot4(east ? 1:0),size);
+                foreach (int gap in new[] {12,13,17}) {
+                    var b = new WindSpacing.Site(new IntVec3(east ? 107+gap:107,0,east ? 96:96+gap),new Rot4(east ? 3:2),size);
+                    bool blocked = false;
+                    try { WindSpacing.CheckPair(a,b); } catch (ArgumentException) { blocked=true; }
+                    if (blocked != (gap==12)) throw new Exception("Wrong facing clearance at "+gap);
+                }
+            }
+        }
+    }
+}
+"@)
+    [ColonyLink.WindRegression]::Run()
+    'Facing wind turbine regression passed at 12, 13 and 17 tiles on both axes'
+}

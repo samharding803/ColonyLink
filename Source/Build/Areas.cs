@@ -91,6 +91,7 @@ namespace ColonyLink
         static object Place(Map map, List<Piece> pieces, bool preview)
         {
             var tools = new Dictionary<string, Designator_Build>();
+            WindSpacing.Check(map, pieces.Select(p => (p.Def,p.Cell,p.Rot)));
             var done = new Placing(map, preview);
             // Floors, then walls and doors, then the rest, and things that hang on a wall last.
             foreach (Piece p in pieces.OrderBy(p => p.Def is TerrainDef ? 0 : !(p.Def is ThingDef t) ? 1 : t.building != null && t.building.isAttachment ? 3 : t.passability == Traversability.Impassable || t.IsDoor ? 1 : 2))
